@@ -1,627 +1,1101 @@
 {
   "questions": [
     {
-      "question": "In a progress report, you should avoid being overly optimistic or pessimistic",
+      "question": "What does -r 10 do in ros2 topic pub -r 10 /turtle1/cmd_vel geometry_msgs/msg/Twist <message>?",
       "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "The primary goal of a resume is to obtain the job, not just an interview.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A well-organized, error-free resume conveys the hidden message that the applicant is Careful and Competent.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which piece of information is explicitly listed as something that should not be included in a resume?",
-      "options": [
-        "Dates of employment",
-        "Expected Graduation Date",
-        "Social Security Number (SSN)",
-        "Permanent address"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "When crafting an Objective Statement for a resume, which of the following questions must be answered?",
-      "options": [
-        "What are your career goals?",
-        "How can you help the company?",
-        "What position(s) are you applying for?",
-        "All of them"
+        "It retries the connection for 10 seconds",
+        "It publishes the message 10 times and then stops",
+        "It remaps the topic to the name 10",
+        "It publishes the message repeatedly at 10 Hz"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "If your cumulative GPA is 3.141, the recommended practice for displaying it on a resume is to:",
+      "question": "Which command estimates the bandwidth a topic consumes, for example /image_raw?",
       "options": [
-        "Display it as 3.141",
-        "Display it as 3.2 (rounding up)",
-        "Round down to the nearest tenth (3.1)",
-        "Omit it entirely"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "When listing responsibilities under the Experience section, if you are currently employed in that position, you should use:",
-      "options": [
-        "Past tense",
-        "Present tense",
-        "Future tense",
-        "Passive voice"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "When listing Professional Affiliations and Activities, it is recommended to emphasize your leadership roles.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "The main goal of technical writing is to:",
-      "options": [
-        "Be creative and interesting",
-        "Employ rich imagery and metaphors",
-        "Express emotions",
-        "Communicate complex information clearly and precisely"
+        "ros2 topic hz /image_raw",
+        "ros2 topic delay /image_raw",
+        "ros2 node info /image_raw",
+        "ros2 topic bw /image_raw"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Technical writing, in linguistic terms, displays a relatively low level of abstraction.",
+      "question": "What must an rclpy service callback with the signature def cb(self, request, response) do at the end?",
       "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "An unethical document disadvantages the reader by preventing him/her from making the best decision.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "A technical writer must never substitute speculation for facts, inject personal bias, or hide the truth with ambiguity.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Plagiarism is correctly defined as an act of theft where one steals another's idea, expression, work, images, or sounds, and represents them as their own work.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which type of plagiarism occurs when a writer changes some of the wording of a source, leaving 'chunks' of the original phrasing, but does not reword the entire passage?",
-      "options": [
-        "Word-for-word plagiarism",
-        "Lack of citation only",
-        "Poor paraphrasing",
-        "Text recycling"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Using an altered image in a technical report is acceptable only if:",
-      "options": [
-        "The changes are minor and technical",
-        "You obtained the image from a website",
-        "You indicate in the caption that the image is altered and describe the nature and purpose of the alteration",
-        "You are writing for an expert audience"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The measure of how well a technical writer has written something depends primarily on:",
-      "options": [
-        "The artistic merit of the prose",
-        "How well the reader understands the writer's intended meaning and how well that understanding fulfills the purpose",
-        "The sheer volume of numerical data provided",
-        "The length of the report"
+        "Return only True or False",
+        "Return the filled response object",
+        "Return the request unchanged",
+        "Publish the response on a topic"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In technical reports, data, conclusions, and judgments should always be supported by:",
+      "question": "Which command finds all services that use a given type such as std_srvs/srv/Empty?",
       "options": [
-        "Personal opinion",
-        "Evidence or established expertise and references",
-        "Emotional impact",
-        "High levels of abstraction"
+        "ros2 service find std_srvs/srv/Empty",
+        "ros2 service type std_srvs/srv/Empty",
+        "ros2 interface list std_srvs",
+        "ros2 topic find std_srvs/srv/Empty"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "An action server's execute callback returns a result without ever calling succeed(), abort() or canceled() on the goal handle. What does rclpy do?",
+      "options": [
+        "It logs a warning and treats the goal as aborted",
+        "It marks the goal as succeeded",
+        "It re-executes the callback",
+        "It blocks the client forever with no final state"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which terminal goal state does a server report when its own logic gives up, for example because IK fails, without any client request?",
+      "options": [
+        "CANCELED",
+        "ABORTED",
+        "ACCEPTED",
+        "REJECTED"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In large technical proposals, good ideas presented in an unprofessional manner are often interpreted as:",
+      "question": "Which part of an rclpy action server decides whether a newly received goal is accepted or rejected?",
       "options": [
-        "Revolutionary",
-        "Creative",
-        "Deficient",
-        "Profitable"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The format for a technical definition is straightforwardly expressed as:",
-      "options": [
-        "Term = Function + Purpose",
-        "Term = Classification + Differentiation",
-        "Term = Cause + Effect",
-        "Term = Etymology + Exemplification"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "What is the purpose of adding a Qualifier (e.g., 'In driving...') at the beginning of a definition statement?",
-      "options": [
-        "To simplify the Classification",
-        "To introduce a technical extension",
-        "To narrow the Differentiation",
-        "To supply the necessary context if the term has more than one meaning"
+        "The execute callback",
+        "The result callback",
+        "The client's feedback callback",
+        "The goal callback"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In the technical definition structure, Differentiation involves:",
+      "question": "Your Square action server must send four goToPose goals one after another. How does it know that the previous goal has finished?",
       "options": [
-        "Placing the term into a general category",
-        "Narrowing the meaning of the term to just one possibility within the chosen class",
-        "Providing the linguistic origin of the term",
-        "Using analogy to explain the concept"
+        "It waits until the result future of the previous goal completes",
+        "It reads the /clear service response",
+        "It checks the status topic once and assumes success",
+        "It waits one second per goal"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What does client.call_async(request) return in rclpy?",
+      "options": [
+        "A goal handle",
+        "A future that completes when the response arrives",
+        "A boolean saying whether the server exists",
+        "The response object immediately"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Choosing a classification that is too general (e.g., defining a Resistor as an 'electrical device') is a common mistake because:",
+      "question": "In while rclpy.ok():, what does rclpy.ok() report?",
       "options": [
-        "It requires too much data",
-        "It violates copyright laws",
-        "The general category may include things unrelated to the specific term being defined",
-        "The classification cannot be used with the abstraction ladder"
+        "True until shutdown has been requested, for example by Ctrl+C",
+        "True while at least one topic exists",
+        "True while the last service call succeeded",
+        "True only when all parameters are declared"
       ],
-      "correctOption": 2,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "When defining a term for a nontechnical audience, a writer may decide to sacrifice absolute correctness and precision to achieve effective communication. This is called:",
+      "question": "To which topic are messages logged with self.get_logger().info() published?",
       "options": [
-        "Abstraction",
-        "Etymology",
-        "Required Imprecision",
-        "Differentiation"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which type of extension should be used when the writer needs to help the audience build 'bridges' between what they know and what they do not know?",
-      "options": [
-        "Further Definition",
-        "Comparison and Contrast",
-        "Process",
-        "Exemplification"
+        "/parameter_events",
+        "/rosout",
+        "/diagnostics",
+        "/log"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "The extension used specifically to trace the linguistic origin of a term is called:",
+      "question": "Which topic announces that a parameter of some node has been changed?",
       "options": [
-        "Classification",
-        "Exemplification",
-        "Process",
-        "Etymology"
+        "/tf",
+        "/clock",
+        "/rosout",
+        "/parameter_events"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "If you define a technical term, you should avoid using other technical terms within that definition if they also require definition for the audience.",
+      "question": "Two computers on the same network run ROS 2 nodes, but neither sees the other's nodes in ros2 node list. Which setting should be compared first?",
       "options": [
-        "True",
-        "False"
+        "ROS_DOMAIN_ID",
+        "The URDF file path",
+        "The servo baud rate",
+        "The Fixed Frame in RViz2"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "A Mechanism Description focuses primarily on:",
+      "question": "You want to record everything that happens during a Lab 1 test run for later playback. Which command records all currently active topics into a bag?",
       "options": [
-        "An event occurring over time",
-        "The physical characteristics (size, shape, material) of an object in space",
-        "The cost volume",
-        "The history of the object"
+        "ros2 bag play -a",
+        "ros2 launch --record",
+        "ros2 bag record -a",
+        "ros2 topic echo -a"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which predefined QoS profile is intended for camera or sensor streams where low latency matters more than guaranteed delivery?",
+      "options": [
+        "A transient-local, keep-all profile",
+        "The sensor-data profile (best effort, small queue)",
+        "A reliable profile used for services",
+        "The parameter-events profile"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A Process Description is a short report designed to convey to the reader:",
+      "question": "Which command lists the executables provided by a package, for example turtlesim?",
       "options": [
-        "The physical attributes of a device",
-        "How a change takes place through a series of stages (an event over time)",
-        "The structural integrity of a machine",
-        "The organizational complexity of a team"
+        "ros2 pkg executables turtlesim",
+        "ros2 node list turtlesim",
+        "ros2 pkg list turtlesim",
+        "ros2 interface list turtlesim"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which command creates a Python package skeleton that depends on rclpy?",
+      "options": [
+        "ros2 pkg create --build-type ament_python --dependencies rclpy my_pkg",
+        "ros2 run create_package my_pkg rclpy",
+        "ros2 pkg create --language python rclpy my_pkg",
+        "colcon create ament_python my_pkg"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "You edit a Python node, but the old behavior still runs. Which colcon option lets edits to installed Python sources take effect without rebuilding?",
+      "options": [
+        "colcon test",
+        "colcon build --packages-select",
+        "colcon build --symlink-install",
+        "colcon list"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A node imports the custom interfaces package my_interfaces. Where should the dependency be declared so colcon builds in the right order?",
+      "options": [
+        "In the RViz2 configuration",
+        "In the node package's package.xml",
+        "In the turtlesim launch file only",
+        "In the .action file"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In a Mechanism Description, which step is completed in the Introduction section?",
+      "question": "PickAndPlace.action uses geometry_msgs/Pose, and the interface package fails to build with an unknown-type error. What is missing?",
       "options": [
-        "Describing the process steps",
-        "Summarizing the project cost",
-        "Defining the mechanism and listing the parts in order of description",
-        "Analyzing experimental data"
+        "A dependency on geometry_msgs in package.xml and in rosidl_generate_interfaces (DEPENDENCIES)",
+        "A Python entry point called Pose",
+        "A separate .msg file that redefines Pose",
+        "A launch file for geometry_msgs"
       ],
-      "correctOption": 2,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "When writing a Mechanism Description, spatially ordering the parts means arranging them by:",
+      "question": "Which two fields does std_msgs/msg/Header contain?",
       "options": [
-        "Importance to the overall function",
-        "From left to right, top to bottom, or inside out",
-        "By date of manufacture",
-        "Complexity of function"
+        "stamp and frame_id",
+        "seq and goal_id",
+        "name and position",
+        "sec and nanosec only"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which call yields a builtin_interfaces/msg/Time suitable for a header stamp in rclpy?",
+      "options": [
+        "self.get_clock().sleep_for()",
+        "self.get_clock().now().to_msg()",
+        "time.time()",
+        "rclpy.sleep()"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In a Process Description (such as the operation of an air conditioner), the Discussion section, describing each step, must include a transition statement.",
+      "question": "Which command checks the ROS 2 installation and network setup for common problems?",
       "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "A significant difference between visuals for mechanism descriptions and visuals for process descriptions is that process visuals usually need to show:",
-      "options": [
-        "Static representations",
-        "Extreme complexity",
-        "Movement through space and time (something happening)",
-        "Only numerical data"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The compound numbering system (e.g., Fig. 4.1) used for visuals in technical reports indicates that the first number (4) represents the:",
-      "options": [
-        "Sequence number of the visual",
-        "Chapter number",
-        "Page number",
-        "Number of tables in the report"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "According to general rules for technical reports, you should never include a visual without writing something about it in the text.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Laboratory reports are considered research-oriented documents because they typically start with a hypothesis or theory to be tested under controlled conditions.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "In a Laboratory Report, the Materials and Procedure section should typically be written in:",
-      "options": [
-        "Bulleted or numbered lists",
-        "Future tense",
-        "Paragraph style",
-        "The first person ('I' or 'we')"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "In a Laboratory Report, which section should contain both quantitative (numerical) data arranged in charts and qualitative (non-numerical) data or drawings?",
-      "options": [
-        "Introduction",
-        "Analysis and Discussion",
-        "Data",
-        "Conclusions"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "In a Lab Report, using past tense and third person (e.g., 'The experiment showed...') is generally required when referring to the experimental procedure.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What is one of the important auxiliary goals of writing a Progress Report?",
-      "options": [
-        "To request additional funding automatically",
-        "To substitute the final report",
-        "To force the writer to establish a work schedule to complete the project on time",
-        "To hide difficulties encountered during the project"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "When writing a Progress Report, the writer generally needs to perform three key actions related to the original plan: Review, Describe, and:",
-      "options": [
-        "Analyze",
-        "Predict",
-        "Evaluate",
-        "Document"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "In the Status section of a Progress Report, when listing tasks completed, the writer should describe the things accomplished, the difficulties encountered (if any), and:",
-      "options": [
-        "The final cost of the project",
-        "How long it took to accomplish them",
-        "The plan for the tasks remaining",
-        "The required materials"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Feasibility reports and Recommendation reports differ primarily because Feasibility reports:",
-      "options": [
-        "Are biased evaluations",
-        "Examine multiple approaches and recommend the best",
-        "Consider a single solution and determine whether or not it is feasible",
-        "Are shorter documents"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Both Feasibility and Recommendation reports must be objective evaluations of solutions based on a defined set of criteria.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "In a Feasibility Report, conclusions regarding the feasibility of the candidate solution must always be based on:",
-      "options": [
-        "The perceived benefit to the client",
-        "The data and interpretations presented within the report",
-        "Personal preference",
-        "New information not fully treated in the report"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A proposal is a technical business document whose primary purpose is to offer persuasive solutions to problems and request support (usually money) for work you want to do.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which type of informal proposal is submitted when the recipient has not asked for it and may not even realize that a problem exists?",
-      "options": [
-        "Solicited Proposal",
-        "Formal Proposal",
-        "Unsolicited Proposal",
-        "Feasibility Report"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "A homeowner asking a contractor for a proposal to replace a roof is an example of a(n):",
-      "options": [
-        "Solicited Proposal",
-        "Unsolicited Proposal",
-        "Formal Proposal",
-        "Resource Volume"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Formal proposals typically include five volumes. Which volume describes the organizational structure and key personnel who will implement the proposed solution?",
-      "options": [
-        "Technical volume",
-        "Cost volume",
-        "Executive Summary",
-        "Management volume"
+        "colcon doctor",
+        "ros2 bag info",
+        "ros2 launch --check",
+        "ros2 doctor"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Which section of a formal proposal is often the only part reviewed by senior decision-makers?",
+      "question": "Which command prints only the theta (yaw) value of turtlesim's pose messages?",
       "options": [
-        "Technical volume",
-        "Executive Summary",
-        "Resource volume",
-        "Management volume"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "In the Costs section of an Informal Proposal, it is crucial to:",
-      "options": [
-        "Keep the cost secret from the personnel",
-        "Only include the final, total cost",
-        "Break down the cost section into specifics",
-        "Ignore time constraints"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The Cover Letter (or Transmittal Letter) attached to a proposal:",
-      "options": [
-        "Replaces the proposal's title page",
-        "Is considered an official part of the proposal document",
-        "Ensures the proposal gets to the right place and is considered in the proper context",
-        "Must describe the problem in great detail"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "In Formal Government Proposals, the content, layout, procedures, deadlines, and delivery requirements are often:",
-      "options": [
-        "Flexible and adaptable",
-        "Determined by the submitting company",
-        "Precisely spelled out and must meet specifications",
-        "Optional"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Regarding the structure of a research paper, the Abstract section should typically be no more than:",
-      "options": [
-        "50 words",
-        "500 words",
-        "150 to 200 words",
-        "One full page"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The suggested title requirements for a research paper or thesis include being as short as possible but:",
-      "options": [
-        "Using all necessary abbreviations and acronyms",
-        "Broad enough to cover multiple topics",
-        "Without abbreviations unless they are commonly understood",
-        "Containing the full bibliography"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The primary purpose of the 'Related Work' section in a research paper is to:",
-      "options": [
-        "Summarize the conclusion",
-        "Outline the future work",
-        "Give credit to previous work and establish the originality of the current work",
-        "List the contact details of the authors"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The practice of 'Inside out writing' suggests that when structuring a research paper, you should write the Body of the paper first, and the Abstract last.",
-      "options": [
-        "True",
-        "False"
+        "ros2 topic echo /turtle1/pose --field theta",
+        "ros2 topic hz /turtle1/pose --field theta",
+        "ros2 topic get /turtle1/pose theta",
+        "ros2 param get /turtle1/pose theta"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "According to the general structure for a Thesis/Dissertation, the 'Literature Review' chapter is responsible for:",
+      "question": "Which pair of launch features lets ros2 launch pkg file.launch.py max_speed:=1.5 set a node parameter?",
       "options": [
-        "Explaining the findings of the project",
-        "Defining the research problem",
-        "Reviewing relevant literature and identifying gaps in knowledge",
-        "Outlining the resources and materials used"
+        "TimerAction and RegisterEventHandler",
+        "ExecuteProcess and EmitEvent",
+        "DeclareLaunchArgument and LaunchConfiguration",
+        "SetRemap and GroupAction"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which element of a thesis or research paper is typically found at the end of the Introduction section and describes the contents of the subsequent chapters?",
+      "question": "In a URDF material, which range do the rgba components use?",
       "options": [
-        "The Abstract",
-        "The Conclusion",
-        "Outline of the rest of the paper",
-        "The Acknowledgements"
+        "−1 to 1",
+        "0 to 255",
+        "0.0 to 1.0",
+        "0 to 100"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which of the following is identified as a characteristic of a 'Poor Thesis'?",
+      "question": "A box link is 4 cm in x, 6 cm in y and 8 cm in z. Which geometry line is correct?",
       "options": [
-        "Novelty/Originality",
-        "Clear & specific objectives",
-        "Elegance of design",
-        "Lack of coherence"
+        "<box length=\"0.04\" width=\"0.06\" height=\"0.08\"/>",
+        "<box size=\"0.08 0.06 0.04\"/>",
+        "<box size=\"0.04 0.06 0.08\"/>",
+        "<box size=\"4 6 8\"/>"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In a revolute joint's <limit> element, which units apply to effort and velocity?",
+      "options": [
+        "W and Hz",
+        "kg and degrees/s",
+        "N and m/s",
+        "N·m and rad/s"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "For an individual to be legitimately considered an 'Author' of a published paper, they must have made a significant intellectual contribution to the work, contributed to drafting/revising the paper, and approved the final version, including references.",
+      "question": "What is the purpose of the <mimic> element in a gripper URDF?",
       "options": [
-        "True",
-        "False"
+        "To make one finger joint follow another joint's value with a multiplier and offset",
+        "To copy a link's visual into its collision",
+        "To publish mirrored TF frames to RViz2",
+        "To duplicate a joint's name"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In URDF, the origin of a joint specifies the pose of which frame relative to the parent link frame?",
+      "options": [
+        "The camera optical frame",
+        "The child link frame (the joint frame)",
+        "The Gazebo model frame",
+        "The world frame"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which node lets you move a robot's joints with sliders to check the URDF in RViz2 without any simulator?",
+      "options": [
+        "ros_gz_bridge",
+        "joint_state_publisher_gui",
+        "rqt_image_view",
+        "static_transform_publisher"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Why can RViz2 not display a bare geometry_msgs/Pose as an arrow?",
+      "options": [
+        "It lacks a quaternion",
+        "RViz2 displays only images and URDF models",
+        "It has no header, so there is no reference frame or timestamp; a PoseStamped is needed",
+        "Poses can only be shown in Gazebo"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "RViz2 reports Frame [camera_link] does not exist. What does that mean?",
+      "options": [
+        "camera_link has too many children",
+        "The image encoding is wrong",
+        "The URDF uses meters",
+        "No node is publishing TF for camera_link"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What does buffer.lookup_transform('base_link', 'camera_link', Time()) return?",
+      "options": [
+        "The transform that converts points from base_link into camera_link",
+        "The URDF joint limits of camera_link",
+        "The transform at the first message ever received",
+        "The transform that converts points from camera_link into base_link, using the latest available data"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A TF lookup is called right after the TransformListener is created and fails with a missing-frame error. Why?",
+      "options": [
+        "Frame names must start with a slash",
+        "The buffer has not received any transforms yet; the listener needs time to spin and fill it",
+        "TF lookups are only valid in C++",
+        "Static transforms cannot be read"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Lab 2 sets the RViz2 Fixed Frame to base_link without any world frame. Why does this work?",
+      "options": [
+        "RViz2 creates base_link itself",
+        "Gazebo always publishes base_link as map",
+        "base_link is the only frame RViz2 allows",
+        "base_link is the root of the TF tree published by robot_state_publisher"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Why is /tf_static published with transient-local durability?",
+      "options": [
+        "To make them faster than /tf",
+        "Because they change at 1 kHz",
+        "Static transforms are sent once, so late subscribers must still receive the stored value",
+        "To allow them to be cancelled"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "To check whether Gazebo itself publishes joint data before involving ROS 2, which command lists Gazebo Transport topics rather than ROS 2 topics?",
+      "options": [
+        "ros2 topic list",
+        "gz sim --ros",
+        "gz topic -l",
+        "ros2 gz topics"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does the -r flag do in gz sim -r world.sdf?",
+      "options": [
+        "It records a video",
+        "It resets the arm joints",
+        "It starts the simulation running immediately instead of paused",
+        "It remaps topics to ROS 2"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The arm does not move in Gazebo even though the bridge and publisher are correct and the world loaded. Which simple cause should you check?",
+      "options": [
+        "BBox.msg has no pose field",
+        "The camera encoding is rgb8",
+        "RViz2's Fixed Frame is map",
+        "The simulation is paused (the play button was not pressed)"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "You are configuring ros_gz_bridge for the Lab 2 arm. In which direction must /arm_controller/joint_trajectory and /joint_states each be bridged?",
+      "options": [
+        "Command: ROS 2 → Gazebo; joint states: Gazebo → ROS 2",
+        "Both ROS 2 → Gazebo",
+        "Both Gazebo → ROS 2",
+        "Command: Gazebo → ROS 2; joint states: ROS 2 → Gazebo"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which statement about field names is correct?",
+      "options": [
+        "sensor_msgs/JointState uses position, while JointTrajectoryPoint uses positions",
+        "JointState uses angles and JointTrajectoryPoint uses poses",
+        "Both use position",
+        "Both use positions"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A joint should reach its target 1.5 seconds after the trajectory starts. Which time_from_start is correct?",
+      "options": [
+        "sec: 15, nanosec: 0",
+        "sec: 1, nanosec: 5",
+        "sec: 1, nanosec: 500000000",
+        "sec: 0, nanosec: 1500"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A JointTrajectory has two points with time_from_start of 2 s followed by 1 s. What is the problem?",
+      "options": [
+        "The second point needs a longer velocity list",
+        "Point times must increase, so the controller will reject or mishandle the trajectory",
+        "Only the first point is ever used",
+        "None; points are sorted automatically by position"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For the servo arm, how does Lab 2 say velocities, accelerations and effort should be handled?",
+      "options": [
+        "They are replaced by a quaternion",
+        "They are filled with zeros of the same length",
+        "They are filled with the servo's maximum speed",
+        "They are not needed and are left empty"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which RViz2 RobotModel option displays the collision geometry of the links?",
+      "options": [
+        "Description Topic",
+        "Collision Enabled",
+        "Alpha",
+        "Visual Enabled"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In Gazebo, a gripper passes straight through an object although the shapes visibly touch. Which URDF element is probably missing or too small?",
+      "options": [
+        "The collision geometry of the gripper or the object",
+        "The joint limit",
+        "The robot name",
+        "The visual material"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A node broadcasts a TransformStamped with frame_id set to /base_link, and TF2 raises an error. What is wrong?",
+      "options": [
+        "Only fixed joints may use base_link",
+        "Frame names must be uppercase",
+        "TF2 frame names must not start with a leading slash",
+        "The frame_id must be an integer"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In a TransformStamped, what do header.frame_id and child_frame_id denote?",
+      "options": [
+        "The source image and the annotated image",
+        "The joint name and the link name",
+        "The parent frame and the child frame",
+        "The child frame and the parent frame"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Parsing a URDF fails because two links are both named link2. Why?",
+      "options": [
+        "A URDF may contain only one box",
+        "Only collision shapes may repeat names",
+        "link2 is a reserved name",
+        "Link names must be unique within a URDF"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "L2 = 12.8 cm and L3 = 7 cm lie in a vertical plane, with angles measured from +x counter-clockwise. With θ1 = 90° and θ2 = −90° (relative), where is the tip relative to the shoulder in (x, z)?",
+      "options": [
+        "(7.0, 12.8) cm",
+        "(7.0, −12.8) cm",
+        "(12.8, 7.0) cm",
+        "(−7.0, 12.8) cm"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which expression gives the x-coordinate of the tip of a planar two-link arm with joint angles θ1 and θ2?",
+      "options": [
+        "(L2 + L3)·cos(θ1 + θ2)",
+        "L2·sin θ1 + L3·sin(θ1 + θ2)",
+        "L2·cos θ1 + L3·cos(θ1 + θ2)",
+        "L2·cos θ1 + L3·cos θ2"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A target lies at a distance r with r² = L2² + L3². Using the law of cosines, what is |θ2|?",
+      "options": [
+        "90°",
+        "180°",
+        "45°",
+        "0°"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why is atan2(y, x) preferred over atan(y / x) for the base rotation angle toward a target (x, y)?",
+      "options": [
+        "It returns degrees instead of radians",
+        "It is always faster",
+        "It also computes z",
+        "It returns the correct quadrant and handles x = 0"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "After the base rotation points the arm toward the target (x, y, z), the remaining IK problem is solved in which two variables?",
+      "options": [
+        "The radial distance r = √(x² + y²) and the height z",
+        "x and y only",
+        "Time and velocity",
+        "Roll and pitch"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Your Lab 3 server publishes distance feedback in millimeters. In the lab's example goal the arm is at the pick pose (0.1, 0.0, 0.2) m and the drop pose is (0.2, 0.1, 0.05) m. What is the initial distance feedback (int32, in mm) toward the drop pose?",
+      "options": [
+        "43",
+        "0.206",
+        "206",
+        "350"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Frame B lies at (3, 0, 0) in frame A, rotated 90° about z. Frame C lies at (2, 0, 0) in frame B with no extra rotation. Where is C's origin in frame A?",
+      "options": [
+        "(5, 0, 0)",
+        "(3, 2, 0)",
+        "(3, −2, 0)",
+        "(1, 0, 0)"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which matrix is the rotation R_z(θ) about the z-axis?",
+      "options": [
+        "[[cos θ, sin θ, 0], [−sin θ, cos θ, 0], [0, 0, 1]]",
+        "[[cos θ, −sin θ, 0], [sin θ, cos θ, 0], [0, 0, 1]]",
+        "[[cos θ, 0, sin θ], [0, 1, 0], [−sin θ, 0, cos θ]]",
+        "[[1, 0, 0], [0, cos θ, −sin θ], [0, sin θ, cos θ]]"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What relation does the manipulator Jacobian J(q) express?",
+      "options": [
+        "TF delay = frame rate",
+        "Pixel velocity = focal length × depth",
+        "End-effector velocity = J(q) · joint velocities",
+        "Joint torque = mass × acceleration"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A target lies 15 cm from the shoulder axis, between 5.8 cm and 19.8 cm, yet IK still fails. Which reason is plausible?",
+      "options": [
+        "The quaternion has w = 1",
+        "IK cannot handle the z coordinate",
+        "r must equal L2 + L3 exactly",
+        "The required joint angles violate the servos' joint limits, or the pose would lie below the working plane"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In the DH convention, along which axis is each frame's z-axis placed?",
+      "options": [
+        "Along the link's longest dimension",
+        "Along the joint's axis of motion",
+        "Along the previous frame's x-axis",
+        "Along gravity"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Two consecutive joint axes intersect at one point. What is the DH link length a between them?",
+      "options": [
+        "0",
+        "Undefined",
+        "Equal to d",
+        "Equal to the shorter link"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "The base rotates about a vertical axis and the shoulder rotates about a horizontal axis. What is the link twist α between these two joints?",
+      "options": [
+        "0°",
+        "±90°",
+        "180° exactly",
+        "±45°"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "The shoulder, elbow and wrist axes are all parallel. Which DH values describe the step from L2 to L3?",
+      "options": [
+        "α = 90° and a = 0",
+        "α = 0 and a = 0",
+        "α = 0 and a equal to the link length",
+        "α = 180° and d equal to the link length"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why does Lab 3 recommend an analytical (closed-form) IK for the 4-DOF arm?",
+      "options": [
+        "Its geometry is simple enough to solve by geometric decomposition",
+        "Numerical IK is impossible in ROS 2",
+        "Closed-form solutions never have singularities",
+        "It makes the action server unnecessary"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What should the interfaces package in Lab 1 contain?",
+      "options": [
+        "Only interface definitions: the custom message, the action and the service types",
+        "The turtlesim executable",
+        "The goToPose server code and the launch files",
+        "The bag file"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "How does Lab 1 suggest confirming that the speed service really changed the parameters?",
+      "options": [
+        "Call the service, then read the parameters again with the parameter get command",
+        "Reset the turtle",
+        "Run colcon build",
+        "Check the turtle's color"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "How does Lab 1 say to test that the launch files work without hidden manual steps?",
+      "options": [
+        "Start turtlesim by hand first",
+        "Skip sourcing the workspace",
+        "Launch from the build folder",
+        "Close every terminal, open a new one, source the workspace and run only the launch command"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which Lab 1 rubric criterion carries the most marks?",
+      "options": [
+        "Packages, GitHub and README (3 marks)",
+        "Custom message and interfaces (3 marks)",
+        "Turtlesim and launch files (3 marks)",
+        "goToPose action server (4 marks)"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which evidence shows that the Lab 1 Square server follows the required design?",
+      "options": [
+        "Four parameters are declared",
+        "Four launch files are started",
+        "Logs show the goToPose server received exactly four goals per square",
+        "Four turtles are spawned"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What are the maximum planar reaches L2 + L3 of the Lab 2 arm (L2 = 15 cm, L3 = 9 cm) and the Lab 3 arm (L2 = 12.8 cm, L3 = 7 cm)?",
+      "options": [
+        "24 cm and 17.8 cm",
+        "15 cm and 12.8 cm",
+        "24 cm and 19.8 cm",
+        "27 cm and 22.9 cm"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In the Lab 2 full pipeline demo, what is the single command source for the arm in Gazebo, RViz2 and the servos?",
+      "options": [
+        "The /image_raw topic",
+        "Separate commands sent to each of them",
+        "The servo firmware",
+        "Messages on /arm_controller/joint_trajectory published by the GUI tool"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A servo accepts 0–180° and its mid-position of 90° corresponds to joint angle 0. Joint1 is commanded to 0.5236 rad (30°). Which angle should the bridge send?",
+      "options": [
+        "90.5°",
+        "30°",
+        "60°",
+        "120°"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which item is NOT required in the Lab 2 README?",
+      "options": [
+        "The pin mapping table",
+        "A rosbag recording of the full run",
+        "Build and run instructions",
+        "The chosen transport and message format"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which feedback sequence matches a successful Lab 3 run?",
+      "options": [
+        "status 0, 2, 1, 3, then success = False",
+        "status 0 (distance shrinking), 1 (distance 0), 2 (distance shrinking), 3 (distance 0), then a result with success = True",
+        "status 0, 1, 2, 3 with the distance always 0",
+        "status 1, 0, 3, 2, then success = True"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In ros2 action send_goal /pick_and_place my_pkg/action/PickAndPlace <goal> --feedback, what are the three positional arguments?",
+      "options": [
+        "The package, the executable and the parameters",
+        "The action name, the action type and the goal written as YAML",
+        "The action type, the action name and the result",
+        "The node name, the topic type and the message"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which two items does Lab 3 list as bonuses?",
+      "options": [
+        "Pose estimation and a bag file",
+        "A rosbag and design patterns",
+        "A written explanation of the DH parameters and IK derivation, and using MoveIt 2",
+        "Using Gazebo and RViz2"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What proof of results does the Lab 4 checklist require?",
+      "options": [
+        "A rosbag of /tf",
+        "Screenshots or a short video of the detection results in rqt_image_view or RViz2",
+        "A printed copy of /image_raw",
+        "A Gazebo world file"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which choice is allowed by Lab 4?",
+      "options": [
+        "Using a Gazebo camera plugin only",
+        "A webcam only, never a video file",
+        "Writing the nodes in C++ with rclcpp and using any detection model",
+        "Python only, and only Haar cascades"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What may the GitHub repository for Lab 1 contain?",
+      "options": [
+        "The whole workspace including build, install and log",
+        "Only compiled binaries",
+        "Only the README",
+        "Only the package folders and the README"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "The detection node runs, but its annotated topic is missing from the topic list of rqt_image_view. What is a likely cause?",
+      "options": [
+        "The BBox message has no w field",
+        "The topic is not of type sensor_msgs/Image, or nothing is published on it",
+        "RViz2 is running at the same time",
+        "rqt_image_view lists only /image_raw"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which cv_bridge calls does a detection node use to receive and to publish images?",
+      "options": [
+        "imgmsg_to_cv2 when receiving and cv2_to_imgmsg when publishing",
+        "cv2_to_imgmsg for both",
+        "cv2_to_imgmsg when receiving and imgmsg_to_cv2 when publishing",
+        "imgmsg_to_cv2 for both"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "The Lab 4 publisher's constructor contains while cap.isOpened(): that reads and publishes frames. What problem arises?",
+      "options": [
+        "The frames are published in grayscale",
+        "The topic name changes",
+        "OpenCV closes the camera",
+        "The constructor never returns, so the node is never spun properly; a timer should be used instead"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A Haar-cascade face detector draws many false boxes on the background. Which setting reduces them?",
+      "options": [
+        "Set minNeighbors to 0",
+        "Publish with a lower QoS depth",
+        "Increase minNeighbors",
+        "Change BBox to int32"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The annotated stream lags further and further behind live video because detection takes longer than the frame interval. What helps?",
+      "options": [
+        "Reduce the resolution or frame rate, or keep only the newest frame with a small queue",
+        "Increase the queue depth to 1000",
+        "Set the BBox fields to float32",
+        "Change the topic name"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Your face detector finds no face in a frame. What should the detection node publish on /raw_detection?",
+      "options": [
+        "The previous frame's boxes",
+        "Nothing, and stop the node",
+        "A BBox with x = y = w = h = 0",
+        "A message whose boxes array is empty"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A box has x = 100, y = 60, w = 80 and h = 40, with (x, y) the top-left corner. Where is its centre?",
+      "options": [
+        "(180, 100)",
+        "(100, 60)",
+        "(140, 80)",
+        "(150, 80)"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "On a 640×480 image, which box (x, y, w, h) is impossible if (x, y) is the top-left corner?",
+      "options": [
+        "(0, 0, 640, 480)",
+        "(10, 10, 100, 100)",
+        "(320, 240, 10, 10)",
+        "(600, 100, 80, 50)"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Lab 4's bonus adds an estimated geometry_msgs/Pose to the detection. What does a single 2D box alone lack for this?",
+      "options": [
+        "A timestamp",
+        "A topic name",
+        "Larger w and h values",
+        "Depth information, such as a known object size with camera intrinsics, or a depth sensor"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In OpenCV, which call opens the default webcam instead of a video file?",
+      "options": [
+        "cv2.imread(0)",
+        "cv2.VideoCapture('webcam')",
+        "cv2.VideoCapture('face.mp4')",
+        "cv2.VideoCapture(0)"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A launch file loads max_linear_speed from a YAML file, yet ros2 param get returns the default value. Which cause is likely?",
+      "options": [
+        "The pose topic uses best-effort QoS",
+        "The turtle is at the wall",
+        "The node name used as the YAML key does not match the actual node name, or the parameter is not declared",
+        "BBox.msg is missing"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "ros2 action send_goal keeps printing that it is waiting for an action server, although the server node is running. Which command quickly compares the action's name and type?",
+      "options": [
+        "ros2 param dump",
+        "ros2 action list -t",
+        "ros2 topic hz",
+        "ros2 interface list"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In Gazebo the arm moves smoothly over 2 s, but the real servo jumps instantly to the final angle. What explains this?",
+      "options": [
+        "Gazebo bypasses ROS 2",
+        "The URDF limits are written in degrees",
+        "The servo ignores PWM signals",
+        "The bridge sends the final angle at once and ignores time_from_start; it must interpolate or step through waypoints"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A detection node throws a CvBridgeError because the incoming image has encoding mono8 while bgr8 was expected. What is the fix?",
+      "options": [
+        "Change BBox to int32",
+        "Request a matching encoding (or passthrough) and convert grayscale to BGR where needed",
+        "Add a joint to the URDF",
+        "Increase the servo baud rate"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "The arm visibly reaches the pick pose, but the pick-and-place server never moves from status 0 to status 1. What is a plausible cause?",
+      "options": [
+        "The gripper is not in the URDF",
+        "The result was declared as a float",
+        "The FK-based arrival test uses a tolerance that is too tight to ever be satisfied",
+        "The action file has no feedback section"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "ros2 node list shows /detector twice, with a warning, after two launch files were started. What does this indicate?",
+      "options": [
+        "The workspace was built twice",
+        "Two nodes share the same name; give them unique names or namespaces",
+        "The two nodes use different QoS",
+        "/image_raw was remapped"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A fresh clone of your repository fails at colcon build with a missing interface package error, although it builds on your machine. What is a likely cause?",
+      "options": [
+        "The dependency is not declared in package.xml, or the interface package is not in the repository",
+        "The README is too long",
+        "The bag file is missing",
+        "RViz2 is not installed"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A microcontroller resets whenever all servos move together, although commands arrive normally. What is the likely cause?",
+      "options": [
+        "The Fixed Frame is wrong",
+        "The servos draw power from the board's own supply; use a suitable external supply with a common ground",
+        "time_from_start is too long",
+        "BBox is declared as float64"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "self.get_parameter('max_angular_speed') raises ParameterNotDeclaredException. What is the fix?",
+      "options": [
+        "Give the node a namespace",
+        "Make the parameter a string",
+        "Declare the parameter with declare_parameter before reading it",
+        "Read parameters only from launch files"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A client cancels a pick-and-place goal, but the arm continues its motion. What is a plausible server-side cause?",
+      "options": [
+        "The cancel callback rejects the request, or the execute loop never checks whether a cancel was requested",
+        "The Gazebo world has no light",
+        "The feedback field is an int8",
+        "RViz2's configuration was not saved"
       ],
       "correctOption": 0,
       "points": 1

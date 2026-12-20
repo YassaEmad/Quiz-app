@@ -6,13 +6,17 @@ function StartScreen({ dispatch }) {
     value: "",
     label: "Select Exam",
   });
+  const [mins, setMins] = useState(30);
   const dropdownRef = useRef(null);
 
   const options = [
-    { value: "db3", label: "CH (11,12) NOTEBOOK LM" },
-    { value: "db4", label: "NOTEBOOK LM EXAM" },
-    { value: "db5", label: "NOTEBOOK LM EXAM-2" },
+    { value: "db1", label: "MECHATRONIC_MODEL1_Chat" },
+    { value: "db2", label: "MECHATRONIC_MODEL2_Chat" },
+    { value: "db3", label: "MECHATRONIC_MODEL3_Claude" },
+    { value: "db4", label: "MECHATRONIC_MODEL4_Claude" },
   ];
+
+  const times = [30, 60, 90, 120];
 
   useEffect(() => {
     function handleClickOutside(event) {
@@ -31,10 +35,13 @@ function StartScreen({ dispatch }) {
     setIsOpen(false);
   };
 
+  const handleTime = (time) => {
+    setMins(time);
+    dispatch({ type: "changeTime", payload: time });
+  };
+
   return (
     <div className="start">
-      <h2>Welcome to the quiz 💀</h2>
-
       <div className="custom-dropdown" ref={dropdownRef}>
         <button
           className="dropdown-button"
@@ -61,6 +68,19 @@ function StartScreen({ dispatch }) {
             ))}
           </div>
         )}
+      </div>
+
+      <div className="time-options">
+        {times.map((time) => (
+          <button
+            key={time}
+            className={`time-btn ${mins === time ? "selected" : ""}`}
+            onClick={() => handleTime(time)}
+            type="button"
+          >
+            {time} min
+          </button>
+        ))}
       </div>
 
       <button

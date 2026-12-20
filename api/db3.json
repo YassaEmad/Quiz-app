@@ -1,331 +1,1101 @@
 {
   "questions": [
     {
-      "question": "What is the correct sequence of the first three structural components listed for a research paper?",
+      "question": "Which command prints the QoS profiles of every publisher and subscriber connected to /turtle1/pose?",
       "options": [
-        "Title, Abstract, Introduction",
-        "Title, List of Authors, Abstract",
-        "Title, Introduction, Related work",
-        "Title, Abstract, List of Authors"
+        "ros2 interface show turtlesim/msg/Pose",
+        "ros2 topic info /turtle1/pose --verbose",
+        "ros2 topic hz /turtle1/pose --qos",
+        "ros2 node info /turtle1/pose --qos"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A research paper title should be as short as possible but without which element, unless it is commonly understood?",
+      "question": "Which command lists all active topics together with their message types in a single output?",
       "options": [
-        "Key phrases",
-        "Abbreviations",
-        "General concepts",
-        "Specific results"
+        "ros2 topic type --all",
+        "ros2 topic list -t",
+        "ros2 topic info --all",
+        "ros2 interface list --topics"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "According to the sources, for a research paper to include an individual as an author, they must have made a significant intellectual contribution to the work described in the paper and also done what?",
+      "question": "Node A publishes std_msgs/msg/String on /chatter. Node B subscribes to /chatter but declares the type std_msgs/msg/Int32. What is the outcome?",
       "options": [
-        "Provided all the external funding sources.",
-        "Conducted the data analysis only.",
-        "Approved the final version of the paper including references.",
-        "Shortened the abstract to 100 words."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "It is against ethical grounds to include which type of individual as an author on a paper?",
-      "options": [
-        "One who made a significant intellectual contribution.",
-        "One who made a contribution to drafting the paper.",
-        "One who has not made any contribution.",
-        "One who approved the final version of the paper."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What is the typical maximum word count suggested for the abstract of a research paper?",
-      "options": [
-        "Not more than 100 words.",
-        "Typically not more than 150 to 200 words.",
-        "Not more than 500 words.",
-        "Exactly one page in length."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The abstract of a research paper should aim to motivate people to read the paper and primarily highlight which two elements?",
-      "options": [
-        "The list of references and acknowledgements.",
-        "The future work and the methodology.",
-        "The problem and principal results.",
-        "The history of related work and ethical considerations."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which component should be kept to a minimum in the abstract?",
-      "options": [
-        "Key phrases for search engines.",
-        "Highlighted principal results.",
-        "Equations and other mathematical expressions.",
-        "Motivation for the topic."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Besides stating the general area of interest and introducing the problem, what should the Introduction section of a research paper outline?",
-      "options": [
-        "The comprehensive list of all references used.",
-        "The acknowledgement of anonymous referees.",
-        "The approach taken to solve the problem.",
-        "The details of sample storage/treatment."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The section on Related Work serves to give credit to previously existing work and also establishes what for the current paper?",
-      "options": [
-        "The readability of the text.",
-        "The originality of the current work.",
-        "The optimization of diagrams.",
-        "The factuality of the data."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Failure to give proper credit to related work can result in what negative outcome?",
-      "options": [
-        "Shortening of the title.",
-        "A bad evaluation and potentially kill your paper.",
-        "Placement of the related work at the end of the paper.",
-        "Increased interpretability."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Where can the Related Work section be placed within the structure of a research paper?",
-      "options": [
-        "Only as a standalone section immediately following the Abstract.",
-        "Only as part of the body of the paper before the Conclusion.",
-        "Either as part of your introduction section or can be placed at the end of the body of the paper.",
-        "Only as a footnote on the Title page."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The Outline of the rest of the paper is typically located where?",
-      "options": [
-        "At the beginning of the Abstract.",
-        "As part of the Acknowledgements.",
-        "Typically at the end of the introduction section.",
-        "As the final section before the List of references."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What defines the structure of the Body of the paper?",
-      "options": [
-        "It strictly follows the structure of a theoretical research paper.",
-        "It depends strongly on the subject area and the topic of the paper.",
-        "It must always include a new system architecture description.",
-        "It must not include applications or consequences of results."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A paper focused on theoretical research typically includes basic definitions, description of a new algorithm, and a sequence of theorems accompanied by what?",
-      "options": [
-        "Only evaluation metrics.",
-        "Proof or sketches.",
-        "A complete policy proposal.",
-        "A methodology chapter."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A computer science paper focused on applied research typically includes the architecture of a new system, description, and finally what major section?",
-      "options": [
-        "Sequence of theorems.",
-        "Application consequences.",
-        "Evaluation.",
-        "Literature review."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which writing hint suggests filling in the body first, then writing the introduction, related work, and conclusion, and finally the abstract?",
-      "options": [
-        "Top down Design.",
-        "Optimization.",
-        "Inside out writing.",
-        "Factuality."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The Conclusion and/or Future Work section summarizes the contribution and outlines what else?",
-      "options": [
-        "The external funding sources.",
-        "The future directions of the research.",
-        "The contradictory statements found in the literature.",
-        "The specific citation style used."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Who might be thanked in the Acknowledgements section, provided they gave an exceptional level of feedback or important insights?",
-      "options": [
-        "The authors listed on the paper.",
-        "Anonymous referees.",
-        "Search engines used for key phrases.",
-        "The university library."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "What is the fundamental definition of a Thesis/Dissertation?",
-      "options": [
-        "A short outline detailing future work.",
-        "A document submitted in support of candidature for a degree or professional qualification presenting the author's research and findings.",
-        "A published journal article.",
-        "An extended abstract of the work."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "In some academic contexts, which term is normally applied to a doctorate?",
-      "options": [
-        "Thesis (in all contexts).",
-        "Dissertation.",
-        "Literature Review.",
-        "Methodology Chapter."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "When defining the research problem in a thesis, sufficient background must be provided so the examiner appreciates the problem and highlights what shortage?",
-      "options": [
-        "Shortage in required page numbers.",
-        "Shortage in current knowledge.",
-        "Shortage of authors.",
-        "Shortage of mathematical expressions."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "According to the general structure provided, what follows the Title page and precedes the Table of contents in a thesis?",
-      "options": [
-        "Introduction.",
-        "Abstract.",
-        "Bibliography.",
-        "Findings chapter."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "For a thesis abstract, what is the typical length requirement mentioned?",
-      "options": [
-        "Typically not more than 150 to 200 words.",
-        "Typically not more than half-one page.",
-        "Must fit exactly on one page.",
-        "As long as necessary to cover all chapters."
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The Literature Review section must summarize the current state of knowledge and identify what crucial element?",
-      "options": [
-        "The required font size.",
-        "The details of the sample population.",
-        "Gaps in knowledge.",
-        "The formatting guidelines."
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What is the purpose of the Methodology chapter in a thesis body?",
-      "options": [
-        "To analyze results in the context of previous literature.",
-        "To introduce the research topic and rationale.",
-        "To outline the results of the research itself.",
-        "Explaining how the research has been designed and why the research methods being used have been chosen."
+        "B receives messages whose data field is empty",
+        "ROS 2 renames B's topic automatically so both work",
+        "B receives the strings converted to integers",
+        "The endpoints do not connect because the message types are incompatible, so B receives nothing"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Which specific detail is necessary to include in the Materials & Method section?",
+      "question": "Which command shows the clients and servers attached to an action named /go_to_pose?",
       "options": [
-        "The final analysis contribution.",
-        "Sample size, sample population, and sample storage/treatment.",
-        "The discussion and interpretation of all data.",
-        "The logical progression of ideas."
+        "ros2 node info /go_to_pose",
+        "ros2 action info /go_to_pose",
+        "ros2 topic info /go_to_pose",
+        "ros2 service type /go_to_pose"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In the Discussion & Interpretation section, the author should demonstrate the ability to recognize what?",
+      "question": "What does ros2 interface show print for an action type?",
       "options": [
-        "The use of common abbreviations.",
-        "The significance of the data.",
-        "The need for optimization.",
-        "The ethical grounds for authorship."
+        "The list of running servers for that action",
+        "Only the goal fields",
+        "The Python source of the action server",
+        "The goal, result and feedback definitions, separated by ---"
       ],
-      "correctOption": 1,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Regarding Data Analysis & Presentation, the author must ensure the solutions obtained relate to what?",
+      "question": "An action is built on top of which lower-level communication mechanisms?",
       "options": [
-        "The acknowledgements.",
-        "The questions posed.",
-        "The citation style.",
-        "The length of the bibliography."
+        "Parameters and the parameter-events topic",
+        "Only services with a long timeout",
+        "Only topics with reliable QoS",
+        "Services for goal, cancel and result handling, plus topics for feedback and status"
       ],
-      "correctOption": 1,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "What is listed as a major characteristic that makes a thesis poor?",
+      "question": "How does a client stop a goal that is already executing on an action server?",
       "options": [
-        "Novelty/originality.",
-        "Clear & specific objectives.",
-        "Lack of well-structured argument.",
-        "Elegance of design."
+        "It sends the same goal again with empty fields",
+        "It publishes zero velocities on /cmd_vel",
+        "It sends a cancel request; the server may accept it and finish the goal as canceled",
+        "It must kill the server node"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "A key point in the Final Analysis of a thesis is whether it has made a substantive original contribution to what?",
+      "question": "In self.create_subscription(Pose, '/turtle1/pose', self.cb, 10), what does the number 10 configure?",
       "options": [
-        "The author’s funding sources.",
-        "Our knowledge & understanding.",
-        "The length of the table of contents.",
-        "The order of components on the title page."
+        "A timeout of 10 seconds",
+        "The QoS history depth (queue size)",
+        "The maximum number of publishers allowed",
+        "The subscription frequency in Hz"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A subscription callback contains a while True: loop that waits for the turtle to arrive. In a single-threaded executor, what happens to the node's timers and other subscriptions?",
+      "options": [
+        "They keep running normally in parallel",
+        "They are starved because the executor is blocked inside that callback",
+        "ROS 2 stops the loop after one second",
+        "They run, but only at half rate"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A Lab 1 service type has the request fields float64 max_linear and float64 max_angular. Which command calls a service named /set_speed_limits of type my_interfaces/srv/SetSpeedLimits with 1.5 and 2.0?",
+      "options": [
+        "ros2 action send_goal /set_speed_limits my_interfaces/srv/SetSpeedLimits \"{max_linear: 1.5, max_angular: 2.0}\"",
+        "ros2 service call /set_speed_limits my_interfaces/srv/SetSpeedLimits max_linear=1.5 max_angular=2.0",
+        "ros2 service call /set_speed_limits my_interfaces/srv/SetSpeedLimits \"{max_linear: 1.5, max_angular: 2.0}\"",
+        "ros2 topic pub /set_speed_limits my_interfaces/srv/SetSpeedLimits \"{max_linear: 1.5, max_angular: 2.0}\""
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which command writes all parameters of a running node into a YAML file?",
+      "options": [
+        "ros2 param dump /node_name",
+        "ros2 param save /node_name",
+        "ros2 param list /node_name --yaml",
+        "ros2 launch --dump /node_name"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A node calls self.declare_parameter('max_linear_speed', 2.0). What does the value 2.0 provide?",
+      "options": [
+        "A read-only flag",
+        "A hard upper limit that rejects larger values",
+        "The unit, meters per second",
+        "The default value, from which the parameter type (double) is inferred"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which rclpy mechanism lets a node validate or react to a parameter change made externally, for example by ros2 param set?",
+      "options": [
+        "A timer created with create_timer",
+        "A subscription to /tf",
+        "A parameter callback registered with add_on_set_parameters_callback",
+        "A service client created with create_client"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In a Python launch file, which two arguments identify the program started by a Node action?",
+      "options": [
+        "topic and msg_type",
+        "workspace and distribution",
+        "namespace and name only",
+        "package and executable"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A launch file passes parameters=[{'max_angular_speed': 1.0}] to a node that never declares a parameter with that name. What is the practical effect?",
+      "options": [
+        "The override is never applied to any parameter the node can read, because the parameter was not declared",
+        "The value is written into the package's setup.py",
+        "ROS 2 declares it automatically as a string",
+        "The node crashes immediately at startup"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why must a package that defines .msg, .srv or .action files use ament_cmake rather than ament_python?",
+      "options": [
+        "Interfaces only work on Windows with CMake",
+        "Interface code generation is done by rosidl_generate_interfaces in CMake, which a pure Python package does not provide",
+        "ament_python cannot import rclpy",
+        "colcon builds .msg files only with CMake presets"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "After a clean build, ros2 launch my_pkg system.launch.py cannot find the launch file although it exists in the source tree. What is the most likely fix?",
+      "options": [
+        "Pass --qos-depth 10 to ros2 launch",
+        "Add the launch file name as an <exec_depend> in package.xml",
+        "Install the launch directory through the package's install rules (for example data_files in setup.py), rebuild and source again",
+        "Change the node's namespace in the launch file"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does -r turtle1/cmd_vel:=/robot/cmd_vel do when placed after --ros-args?",
+      "options": [
+        "It renames the message type",
+        "It rotates the turtle using the given velocity",
+        "It registers a new node called /robot",
+        "It remaps the node's topic name turtle1/cmd_vel to /robot/cmd_vel"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A node running in the namespace /robot publishes to the relative topic name cmd_vel. What is the resolved topic name?",
+      "options": [
+        "/cmd_vel",
+        "/robot/cmd_vel",
+        "/robot_cmd_vel",
+        "/cmd_vel/robot"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which publisher/subscriber QoS combination is incompatible, so no data flows?",
+      "options": [
+        "Publisher best effort, subscriber reliable",
+        "Publisher reliable, subscriber reliable",
+        "Publisher best effort, subscriber best effort",
+        "Publisher reliable, subscriber best effort"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which interface type does turtlesim's /clear service use?",
+      "options": [
+        "turtlesim/srv/Clear",
+        "std_msgs/msg/Empty",
+        "std_srvs/srv/Empty",
+        "std_srvs/srv/Trigger"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The Lab 1 reset service must return the turtle to its starting pose using only turtlesim's own services. Which request is appropriate for the teleport step?",
+      "options": [
+        "/kill with the name turtle1",
+        "/spawn with x = 0, y = 0 and theta = 0",
+        "/turtle1/teleport_absolute with x ≈ 5.54, y ≈ 5.54 and theta = 0",
+        "/turtle1/teleport_relative with x = 0, y = 0 and theta = 0"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which command lists a node's publishers, subscribers, service servers, service clients and action servers in one view?",
+      "options": [
+        "ros2 pkg executables node_name",
+        "ros2 node info /node_name",
+        "ros2 node list /node_name",
+        "ros2 topic info /node_name"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "You repeatedly publish a Twist with linear.x = 2.0 and angular.z = 1.8 to /turtle1/cmd_vel (for example with -r 10). What does the turtle do?",
+      "options": [
+        "It rotates in place",
+        "It moves in a straight line because angular.z is ignored",
+        "It drives forward while turning, tracing a circular arc",
+        "It does not move, because a Twist is not a valid turtle command"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which tool draws a graph of the running nodes and topics and their connections?",
+      "options": [
+        "rqt_graph",
+        "rqt_plot",
+        "rqt_image_view",
+        "rqt_console"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Lab 2 gives L1 = 12 cm. Which value belongs in the URDF geometry for that length?",
+      "options": [
+        "120",
+        "12",
+        "0.12, because URDF lengths are in meters",
+        "1.2"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A revolute joint must be limited to ±90°. Which limit values are correct in the URDF?",
+      "options": [
+        "lower=\"-3.1416\" and upper=\"3.1416\"",
+        "lower=\"0\" and upper=\"1.5708\"",
+        "lower=\"-1.5708\" and upper=\"1.5708\" (radians)",
+        "lower=\"-90\" and upper=\"90\""
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A URDF defines a revolute joint without a <limit> element. What happens when the file is parsed?",
+      "options": [
+        "Only Gazebo complains; check_urdf accepts it",
+        "Limits of ±π are assumed",
+        "The description is rejected as invalid, because revolute joints require a limit element",
+        "The joint silently becomes continuous"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does <axis xyz=\"0 0 1\"/> specify inside a joint?",
+      "options": [
+        "The axis, expressed in the joint frame, about which the joint rotates or along which it slides",
+        "The orientation of the parent link's collision box",
+        "The position of the joint relative to the world",
+        "The gravity direction used by Gazebo"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "You change <origin xyz=\"0 0 0.05\"/> inside a link's <visual> element only. What changes?",
+      "options": [
+        "The collision geometry and inertia shift as well",
+        "The joint axis shifts by 5 cm",
+        "Only the drawn shape moves relative to the link frame; joint frames and TF stay the same",
+        "All child links move up by 5 cm in TF"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why can a standard URDF not describe a four-bar linkage with a closed kinematic loop?",
+      "options": [
+        "A URDF is a tree: every link has exactly one parent joint",
+        "Closed loops need at least five revolute joints",
+        "RViz2 cannot display more than three links",
+        "URDF supports only prismatic joints"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the role of xacro in a ROS 2 robot description workflow?",
+      "options": [
+        "It compiles the URDF into a binary for Gazebo",
+        "It publishes the joint states",
+        "It converts a URDF into an SDF world automatically",
+        "It expands macros, properties and math expressions into a plain URDF"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What does running check_urdf robot.urdf do?",
+      "options": [
+        "It publishes the TF tree",
+        "It launches the robot in Gazebo",
+        "It converts the angles in the URDF from radians to degrees",
+        "It parses the file and reports errors or prints the link/joint tree"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "How does robot_state_publisher normally receive the robot's URDF?",
+      "options": [
+        "By subscribing to /image_raw",
+        "By calling the /clear service",
+        "As the robot_description parameter containing the URDF text",
+        "By reading the header of /joint_states"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which transforms does robot_state_publisher send on /tf_static?",
+      "options": [
+        "Those of every joint that has a limit",
+        "Those of continuous joints",
+        "None; /tf_static is used only by Gazebo",
+        "Those of fixed joints"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In RViz2 the Fixed Frame drop-down lists only map, although a robot model is loaded. Which cause is most plausible?",
+      "options": [
+        "The Fixed Frame can only ever be map in RViz2",
+        "No node is publishing the robot's TF frames such as base_link (for example robot_state_publisher is not running)",
+        "OpenCV is not installed",
+        "The URDF contains too many revolute joints"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which command generates a PDF diagram of the current TF tree?",
+      "options": [
+        "ros2 run tf2_ros tf2_echo --pdf",
+        "ros2 topic echo /tf --pdf",
+        "ros2 run tf2_tools view_frames",
+        "ros2 run rqt_graph view_frames"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does ros2 run tf2_ros tf2_echo base_link link3 print?",
+      "options": [
+        "The pose of link3 expressed in the base_link frame",
+        "The mass and inertia of link3",
+        "The pose of base_link expressed in the link3 frame",
+        "The velocity of the joint that drives link3"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A camera is bolted to the robot at a fixed offset. What is the simplest way to put camera_link into the TF tree without editing the URDF?",
+      "options": [
+        "Set the RViz2 Fixed Frame to camera_link",
+        "Run static_transform_publisher with the offset from base_link to camera_link",
+        "Publish a JointTrajectory with time_from_start",
+        "Publish the offset on /joint_states"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Two different nodes both broadcast a transform whose child frame is link2, but with different parents. What is the likely result?",
+      "options": [
+        "TF averages the two transforms",
+        "The TF tree becomes inconsistent and the frame jumps between two positions",
+        "The first publisher permanently wins and the second is rejected at startup",
+        "ROS 2 renames one of the frames"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A node using the default wall clock looks up a transform while Gazebo publishes TF with simulation time, and the lookup fails with an extrapolation error. What should be set?",
+      "options": [
+        "The Fixed Frame to base_link",
+        "A longer time_from_start in the trajectory",
+        "The image encoding to bgr8",
+        "use_sim_time:=true, so the node follows the /clock topic"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which topic and message type are typically bridged so that ROS 2 nodes follow Gazebo's simulated time?",
+      "options": [
+        "/joint_states with sensor_msgs/msg/JointState",
+        "/clock with rosgraph_msgs/msg/Clock",
+        "/parameter_events with rcl_interfaces/msg/ParameterEvent",
+        "/tf_static with tf2_msgs/msg/TFMessage"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "According to Lab 2, what is the role of the world SDF file?",
+      "options": [
+        "It defines the Gazebo world and spawns the robot's URDF in it",
+        "It converts JointTrajectory messages into servo PWM",
+        "It replaces the URDF for RViz2",
+        "It publishes /joint_states to RViz2"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In a ros_gz_bridge argument, which symbol marks a topic bridged only from Gazebo to ROS 2?",
+      "options": [
+        "[",
+        "]",
+        "@",
+        ">"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why does Lab 2 require an <inertial> block in every link even though RViz2 ignores it?",
+      "options": [
+        "robot_state_publisher needs it to compute TF",
+        "RViz2 needs it to choose a Fixed Frame",
+        "Gazebo's physics engine needs mass and inertia to simulate the links",
+        "JointTrajectory messages require it to be present"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "How many links and joints are in the Lab 2 chain base_link → joint1 → L1 → joint2 → L2 → joint3 → L3 → joint4 → end_effector?",
+      "options": [
+        "4 links and 4 joints",
+        "5 links and 4 joints",
+        "4 links and 5 joints",
+        "9 links and 4 joints"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In that Lab 2 chain, which parent and child links does joint2 connect?",
+      "options": [
+        "Parent L2, child L3",
+        "Parent base_link, child L1",
+        "Parent L1, child L2",
+        "Parent L3, child end_effector"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Lab 2 drives hobby servos with a limited angular range. Which URDF joint type does the lab associate with servo joints?",
+      "options": [
+        "prismatic",
+        "revolute",
+        "fixed",
+        "continuous"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In Gazebo the arm collapses under its own weight, while in RViz2 the same model simply hangs in the air. Why do the two tools behave differently?",
+      "options": [
+        "Only Gazebo simulates physics such as gravity; RViz2 just draws the transforms it receives",
+        "RViz2 ignores joint limits while Gazebo ignores TF",
+        "RViz2 uses the visual tag while Gazebo uses the axis tag",
+        "RViz2 cannot display revolute joints"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Each time you open RViz2 you must re-add the RobotModel and TF displays and reset the Fixed Frame. What avoids this?",
+      "options": [
+        "Add a static_transform_publisher for each display",
+        "Rebuild the workspace with colcon",
+        "Save the configuration to a .rviz file and start with rviz2 -d <file>",
+        "Set use_sim_time to true"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A planar arm has L2 = 12.8 cm and L3 = 7 cm. Joint 1 = 0° (L2 along +x) and joint 2 = +90° (L3 turned counter-clockwise relative to L2). Where is the tip of L3 relative to the shoulder in the (x, z) plane?",
+      "options": [
+        "(12.8, −7.0) cm",
+        "(7.0, 12.8) cm",
+        "(12.8, 7.0) cm",
+        "(19.8, 0) cm"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "For a planar two-link chain with L2 = 12.8 cm and L3 = 7 cm, what is the largest distance the tip can reach from the shoulder axis?",
+      "options": [
+        "9.9 cm",
+        "12.8 cm",
+        "5.8 cm",
+        "19.8 cm"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "For the same chain, a target at r = 4 cm from the shoulder axis is:",
+      "options": [
+        "Unreachable only if z is negative",
+        "Reachable with θ2 = 0",
+        "Reachable by folding L3 completely back onto L2",
+        "Unreachable, because it is closer than |L2 − L3| = 5.8 cm"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Using cos θ2 = (r² − L2² − L3²) / (2·L2·L3), what is θ2 when the target is exactly at r = L2 + L3?",
+      "options": [
+        "0° (arm fully stretched)",
+        "180°",
+        "45°",
+        "90°"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why is a fully stretched planar two-link arm a singular configuration?",
+      "options": [
+        "The DH parameter d becomes negative",
+        "Forward kinematics has no solution there",
+        "The joint torques become infinite for every pose",
+        "The tip cannot move along the direction of the arm, so the Jacobian loses rank"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Frame B is rotated 90° about z and located at (2, 0, 0) relative to frame A. What are the coordinates in A of the point (1, 0, 0) expressed in B?",
+      "options": [
+        "(2, −1, 0)",
+        "(2, 1, 0)",
+        "(1, 2, 0)",
+        "(3, 0, 0)"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "If a homogeneous transform is T = [R p; 0 1], what is T⁻¹?",
+      "options": [
+        "[−R −p; 0 1]",
+        "[R −p; 0 1]",
+        "[Rᵀ p; 0 1]",
+        "[Rᵀ −Rᵀp; 0 1]"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Why must the factors in T01·T12·T23·T34·T4E be multiplied in exactly that order?",
+      "options": [
+        "The product is commutative, but the lab insists on one order for readability",
+        "Matrix multiplication is not commutative, so a different order gives a different pose",
+        "ROS 2 evaluates TF from the end effector to the base, so the order is reversed",
+        "Only the translation parts depend on the order"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In the DH convention each link is described by four parameters. For a revolute joint, how many of them are constant?",
+      "options": [
+        "Two",
+        "Four",
+        "One",
+        "Three (a, α and d); θ is the variable"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Why can the 4-DOF arm of Lab 3 not reach an arbitrary full 6-DOF pose (position and orientation)?",
+      "options": [
+        "The gripper has no length",
+        "A general 3D pose needs at least six independent joints, while the arm has four",
+        "geometry_msgs/Pose has no orientation field",
+        "Analytical IK can never produce more than three angles"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For a target strictly inside the annular workspace of a planar two-link arm, how many joint solutions exist in general?",
+      "options": [
+        "Two (elbow-up and elbow-down)",
+        "None unless θ1 = 0",
+        "Exactly one",
+        "Infinitely many"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A student checks IK by computing IK(FK(θ)) and gets joint angles that differ from the original θ, yet FK of the result equals the original pose. What explains this?",
+      "options": [
+        "The DH parameters were not constant",
+        "FK is wrong, because poses never repeat",
+        "IK ignored the position and used only the orientation",
+        "IK returned the other valid solution (for example elbow-down instead of elbow-up) for the same pose"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A square Jacobian J(θ) is singular when:",
+      "options": [
+        "trace J(θ) = 0",
+        "det J(θ) = 1",
+        "J(θ) is the identity matrix",
+        "det J(θ) = 0"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which property holds for every valid 3×3 rotation matrix R?",
+      "options": [
+        "All entries are non-negative",
+        "R = Rᵀ and det R = −1",
+        "Rᵀ = −R and det R = 0",
+        "Rᵀ = R⁻¹ and det R = +1"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which quaternion (x, y, z, w) represents a 90° rotation about the z-axis?",
+      "options": [
+        "(0.707, 0, 0, 0.707)",
+        "(0, 0, 1, 0)",
+        "(0, 0, 0.707, 0.707)",
+        "(0, 0, 0.707, 0)"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Besides checking the final pose, which test does Lab 1 list for the reset service?",
+      "options": [
+        "Calling it twice in a row and when the turtle is already at the start",
+        "Calling it with a negative speed limit",
+        "Calling it only while the turtle is moving",
+        "Calling it only once after a clean build"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why does Lab 1 insist that no pen line is drawn while the reset service teleports the turtle?",
+      "options": [
+        "Otherwise a line from the old position to the start would appear on the screen that was just cleared",
+        "The TF tree would break",
+        "The pen line would be used as the next goal",
+        "Teleporting is impossible while the pen is down"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why does the Square action server call the reset service before sending the four corner goals?",
+      "options": [
+        "To create the four goals automatically",
+        "To reload the speed parameters",
+        "To start from a clean screen and a known starting position",
+        "Because goToPose cannot accept goals otherwise"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The turtle starts at (5.54, 5.54). A Square goal asks for a side length of 7 and the server drives toward (12.54, 5.54) first. What goes wrong?",
+      "options": [
+        "The Square server rejects it because 7 is not an integer",
+        "The turtle teleports to each corner",
+        "The corner lies outside the 0–11 window, so the turtle can never reach it and the goal does not finish",
+        "Nothing; turtlesim has no limits"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "After the position is reached within tolerance, what does the Lab 1 goToPose procedure do next?",
+      "options": [
+        "It rotates to the final yaw and then returns the result",
+        "It calls the reset service",
+        "It spawns a new turtle",
+        "It publishes the goal back on the pose topic"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which example tolerances does Lab 1 suggest for goToPose?",
+      "options": [
+        "About 0.1 for position and 0.05 rad for angle",
+        "About 1.0 for position and 1 rad for angle",
+        "Exactly zero error in both",
+        "About 0.001 for position and 0.001 rad for angle"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "You lower max_linear_speed with the service while the turtle is moving, but the speed does not change until the next run. Which mistake from Lab 1's problem list does this point to?",
+      "options": [
+        "The parameter is read only once at startup instead of every time a command is computed",
+        "The pose topic is published too slowly",
+        "The workspace has not been built",
+        "The action feedback is defined incorrectly"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which set of services does Lab 1 Step 1 expect to find in the service list after starting turtlesim?",
+      "options": [
+        "clear, reset, spawn and teleport",
+        "spawn, describe, bag and teleport",
+        "goToPose, square, reset_speed and teleport",
+        "clear, record, play and spawn"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A Lab 1 bonus bag contains only /turtle1/cmd_vel from a square run. Why must the turtle be reset before the bag is played back?",
+      "options": [
+        "ros2 bag play requires a new workspace",
+        "Velocity commands only reproduce the same path when they start from the same pose",
+        "Bag playback only works when the pen is up",
+        "The bag stores TF frames that must be cleared first"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the minimum hardware that Lab 2 requires for the hardware part?",
+      "options": [
+        "At least two servos and one microcontroller board; a complete physical arm is not required",
+        "One servo and a camera",
+        "Six servos and a fully assembled arm",
+        "One servo and a Raspberry Pi running Gazebo"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which sequence describes the Lab 2 hardware architecture?",
+      "options": [
+        "RViz2 sends the angles directly to the servos",
+        "The microcontroller publishes the JointTrajectory and the PC generates the PWM",
+        "A ROS 2 node subscribes to the joint trajectory topic and sends converted angles; the microcontroller parses them and drives the servos with PWM",
+        "Gazebo's physics engine outputs the PWM signals"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which statement about the Lab 2 transport and message format is correct?",
+      "options": [
+        "Only UDP is allowed",
+        "Any transport and format may be used, provided the student writes both the ROS 2 sender and the firmware that parses it",
+        "USB serial with JSON is mandatory",
+        "micro-ROS is mandatory"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What do the Lab 2 modelling instructions say about link shapes?",
+      "options": [
+        "Simple boxes or cylinders are enough; meshes are optional",
+        "Links need no collision geometry",
+        "STL meshes are mandatory",
+        "Only spheres are allowed"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A Lab 3 feedback message shows status = 2 and distance = 35. What is the arm doing?",
+      "options": [
+        "Carrying the gripped object toward the drop pose, with 35 mm remaining",
+        "Releasing the object at the drop pose",
+        "Approaching the pick pose, with 35 mm remaining",
+        "Closing the gripper on the object"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "During status 3 of the Lab 3 state machine, which feedback is published?",
+      "options": [
+        "status = 3 with the distance to the pick pose",
+        "status = 0 and distance = 0",
+        "status = 3 and distance = 0 while the gripper opens",
+        "status = 1 and distance = 0"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A 640×480 frame is published as sensor_msgs/Image with encoding bgr8. How many bytes should its data field hold?",
+      "options": [
+        "307,200",
+        "1,228,800",
+        "614,400",
+        "921,600"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the job of cv_bridge in a Lab 4 style node?",
+      "options": [
+        "Bridging Gazebo topics to ROS 2",
+        "Converting between sensor_msgs/Image messages and OpenCV image arrays",
+        "Compressing frames into a video file",
+        "Publishing the camera's TF frame"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A detection node publishes annotated frames with encoding rgb8, although the pixel data came from OpenCV unchanged. What appears in rqt_image_view?",
+      "options": [
+        "A black image",
+        "An image with red and blue channels swapped, because OpenCV stores pixels as BGR",
+        "A grayscale image",
+        "An upside-down image"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A detection node crashes with AssertionError: The 'x' field must be of type 'float' while filling a BBox from OpenCV results. What is the fix?",
+      "options": [
+        "Publish the box as a string",
+        "Set the QoS to reliable",
+        "Convert each value with float() before assigning it",
+        "Change BBox.msg to use int32 fields"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which OpenCV call draws a bounding box described by BBox fields x, y, w, h (x, y = top-left corner)?",
+      "options": [
+        "cv2.rectangle(img, (x, y), (x + w, y + h), color, thickness)",
+        "cv2.rectangle(img, (x − w, y − h), (x, y), color, thickness)",
+        "cv2.rectangle(img, (x, y), (w, h), color, thickness)",
+        "cv2.circle(img, (x, y), w + h, color, thickness)"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A detector runs on a 320×240 copy of a 640×480 frame and finds a box (x, y, w, h) = (50, 40, 30, 30). Which box matches the original frame?",
+      "options": [
+        "(25, 20, 15, 15)",
+        "(100, 80, 30, 30)",
+        "(50, 40, 30, 30)",
+        "(100, 80, 60, 60)"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which command checks that frames are arriving on /image_raw at the expected rate without printing the pixel data?",
+      "options": [
+        "ros2 interface show sensor_msgs/msg/Image",
+        "ros2 param get /image_raw rate",
+        "ros2 topic hz /image_raw",
+        "ros2 topic echo /image_raw"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The Lab 4 publisher reads a video file. After the last frame it crashes inside cv_bridge with a NoneType error. What causes this?",
+      "options": [
+        "cap.read() returns (False, None) at the end of the file and the code does not check it",
+        "cv_bridge supports at most 1000 frames",
+        "The file contains an audio track",
+        "/image_raw can be published only once"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "How can the annotated stream be viewed in RViz2?",
+      "options": [
+        "Add an Image display and select /image_with_detection",
+        "Add a RobotModel display whose description topic is /image_with_detection",
+        "Set the Fixed Frame to /image_raw",
+        "Add a TF display and select /raw_detection"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "How does Lab 4 suggest publishing several detections at once on /raw_detection?",
+      "options": [
+        "A sensor_msgs/Image with the boxes drawn on it",
+        "A single BBox with a list of strings",
+        "Several separate topics, one per box",
+        "An array message that contains BBox[] boxes"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Your Lab 1 reset service calls turtlesim's /clear with a blocking call inside its own callback, and the service call hangs forever. Which fix does Lab 1 suggest?",
+      "options": [
+        "Call /reset instead of the teleport service",
+        "Use asynchronous calls or a suitable callback group so the node can keep spinning",
+        "Increase the max linear speed parameter",
+        "Delete the /clear call"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "RViz2 shows the arm jittering between two positions while it moves smoothly in Gazebo, and ros2 topic info /joint_states reports two publishers. What should you do?",
+      "options": [
+        "Set the Fixed Frame to map",
+        "Increase the QoS depth to 100",
+        "Change all joints to continuous",
+        "Remove one publisher, because the bridge and a converter node are publishing conflicting joint states"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Joint1 is commanded to 1.0 rad, but the servo moves only about 1°. What was forgotten in the hardware bridge?",
+      "options": [
+        "The conversion from radians to degrees (1 rad ≈ 57.3°)",
+        "Clamping to the 0–180° range",
+        "Setting time_from_start",
+        "The inertial block of the link"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "ros2 action send_goal /pick_and_place ... --feedback ends at once with status ABORTED and success: false, without any feedback. What is the most plausible reason?",
+      "options": [
+        "The goal was cancelled by RViz2",
+        "The gripper was already open",
+        "The image topic was missing",
+        "The server's IK found the target outside the workspace and aborted the goal"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "During pick-and-place the feedback distance stays at 150 mm although the arm visibly moves in Gazebo. Which cause fits Lab 3's design?",
+      "options": [
+        "The result was defined as a bool",
+        "The server is not receiving updated /joint_states, so FK always computes the same end-effector position",
+        "The status was set to 3",
+        "The distance field overflowed because it is an int8"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Boxes are drawn in /image_with_detection, but ros2 topic echo /raw_detection prints nothing. What should you check first?",
+      "options": [
+        "The robot's DH table",
+        "The servo clamping range",
+        "The Fixed Frame of RViz2",
+        "Whether a publisher with the BBox type actually exists on /raw_detection, using ros2 topic info"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "ros2 run vision_pkg detector answers that no executable was found, although the Python file exists. What is the most likely cause?",
+      "options": [
+        "The BBox message has too many fields",
+        "The executable is not registered as an entry point of the package, or the workspace was not rebuilt and sourced",
+        "The URDF has no base_link",
+        "Gazebo is not running"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "After a successful colcon build, a new terminal cannot find my_interfaces/msg/BBox with ros2 interface show. What was forgotten?",
+      "options": [
+        "Opening RViz2",
+        "Changing the fields to int32",
+        "Sourcing the workspace's install/setup.bash in the new terminal",
+        "Adding a header to the message"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A trajectory with joint_names: ['joint_1', 'joint_2'] is published, but the arm does not move. The URDF names are joint1 and joint2. What is the problem?",
+      "options": [
+        "time_from_start is too large",
+        "The positions must be given in degrees",
+        "The velocities must be filled in",
+        "The names must match the URDF exactly, so the controller cannot map the positions to joints"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which final check best proves that a Lab 1 submission will run for other people?",
+      "options": [
+        "Check that the README exists without running it",
+        "Clone the repository into the src folder of a fresh workspace on another account, build it, and run the README commands exactly as written",
+        "Push the build, install and log folders so nothing is missing",
+        "Run the system once on your own machine"
       ],
       "correctOption": 1,
       "points": 1

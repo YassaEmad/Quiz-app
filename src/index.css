@@ -121,6 +121,18 @@ h4 {
   align-items: center;
 }
 
+.timer {
+  font-size: 2.4rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--color-theme);
+}
+
+.timer.low {
+  color: var(--color-accent);
+}
+
 .progress {
   margin-bottom: 4rem;
   display: grid;
@@ -184,6 +196,16 @@ progress {
 
 .btn-ui {
   float: right;
+}
+
+.btn-prev {
+  float: left;
+}
+
+.btn-end {
+  clear: both;
+  display: block;
+  margin: 4rem auto 0;
 }
 
 .options {
@@ -372,9 +394,42 @@ progress {
   border-bottom: 1px solid var(--color-medium);
 }
 
+.time-options {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.time-btn {
+  font-family: inherit;
+  font-size: 1.6rem;
+  color: var(--color-light);
+  background-color: var(--color-dark);
+  border: 2px solid var(--color-dark);
+  padding: 0.8rem 1.6rem;
+  border-radius: 10rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.time-btn:hover {
+  background-color: var(--color-darkest);
+}
+
+.time-btn.selected {
+  background-color: var(--color-theme);
+  border: 2px solid var(--color-theme);
+}
+
 @media (max-width: 768px) {
-  .custom-dropdown {
+  .custom-dropdown,
+  .time-options {
     margin-bottom: 2rem;
+  }
+
+  .time-btn {
+    font-size: 1.4rem;
+    padding: 0.8rem 1.2rem;
   }
 
   .dropdown-button,

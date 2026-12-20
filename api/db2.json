@@ -1,333 +1,1103 @@
 {
   "questions": [
     {
-      "question": "What is the main purpose of an abstract in a research paper?",
+      "question": "What is the main purpose of a ROS 2 Node?",
       "options": [
-        "To describe the methodology in detail",
-        "To motivate readers to read the paper",
-        "To list all references",
-        "To explain equations"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "What is the typical length of an abstract?",
-      "options": [
-        "50–100 words",
-        "100–120 words",
-        "150–200 words",
-        "More than 300 words"
+        "To simulate physical materials",
+        "To replace the operating system",
+        "To perform a specific computation or function",
+        "To store robot CAD files"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which section establishes the originality of the research?",
+      "question": "Which ROS 2 communication mechanism is primarily used for continuous data streaming?",
       "options": [
-        "Abstract",
-        "Related Work",
-        "Conclusion",
-        "Acknowledgements"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Where is the outline of the paper usually placed?",
-      "options": [
-        "Abstract",
-        "At the end of the introduction",
-        "Conclusion",
-        "References"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A good research paper title should be:",
-      "options": [
-        "Long and detailed",
-        "Short and self-explanatory",
-        "Full of abbreviations",
-        "Very technical"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Who qualifies as an author of a research paper?",
-      "options": [
-        "Anyone who typed the paper",
-        "Anyone who funded the research",
-        "Anyone who made a significant intellectual contribution",
-        "Anyone from the same department"
+        "Parameter",
+        "Service",
+        "Topic",
+        "Action"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Including a non-contributing author is considered:",
+      "question": "Which command displays all active ROS 2 nodes?",
       "options": [
-        "Acceptable",
-        "Optional",
-        "Ethical",
-        "Unethical"
+        "ros2 interface list",
+        "ros2 node list",
+        "ros2 service list",
+        "ros2 topic list"
       ],
-      "correctOption": 3,
+      "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which section should NOT contain many references?",
+      "question": "A publisher sends velocity commands to a robot. Which communication mechanism is most suitable?",
       "options": [
-        "Abstract",
-        "Related work",
-        "Body",
-        "Introduction"
+        "Action",
+        "Topic",
+        "Service",
+        "Parameter"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the primary difference between a ROS 2 Service and an Action?",
+      "options": [
+        "Services support continuous feedback, while actions do not",
+        "Services only work with sensors",
+        "Actions support long-running tasks with feedback and cancellation",
+        "Actions cannot return results"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which command displays information about a specific topic?",
+      "options": [
+        "ros2 interface show /topic_name",
+        "ros2 node info /topic_name",
+        "ros2 topic info /topic_name",
+        "ros2 service info /topic_name"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does rclpy provide?",
+      "options": [
+        "Python client library for ROS 2",
+        "Robot simulation physics",
+        "Image compression",
+        "3D visualization"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "What is the main role of the introduction section?",
+      "question": "Which command displays the message type of a topic?",
       "options": [
-        "List references",
-        "Present raw data",
-        "Introduce the problem and approach",
-        "Summarize future work"
+        "ros2 topic echo",
+        "ros2 topic type /topic_name",
+        "ros2 interface list",
+        "ros2 node info"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of colcon build?",
+      "options": [
+        "To compile and build ROS 2 packages in a workspace",
+        "To create a TF tree",
+        "To launch Gazebo",
+        "To publish messages"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why do we source install/setup.bash?",
+      "options": [
+        "To install Python",
+        "To start the ROS master",
+        "To delete old packages",
+        "To make built packages and their environment available"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which command sends a message manually to a ROS 2 topic?",
+      "options": [
+        "ros2 topic type",
+        "ros2 topic pub",
+        "ros2 topic echo",
+        "ros2 node list"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is a ROS 2 Parameter?",
+      "options": [
+        "A configurable value associated with a node",
+        "A communication channel",
+        "A sensor measurement only",
+        "A physical robot joint"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which command displays the parameters of a node?",
+      "options": [
+        "ros2 node parameters",
+        "ros2 topic list /node_name",
+        "ros2 param list /node_name",
+        "ros2 action list /node_name"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Failure to cite related work may:",
+      "question": "What happens when a ROS 2 subscriber subscribes to a topic?",
       "options": [
-        "Increase originality",
-        "Improve evaluation",
-        "Kill the paper",
-        "Reduce paper length"
+        "It receives messages published on that topic",
+        "It requests a service",
+        "It automatically starts Gazebo",
+        "It creates a new robot"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of a ROS 2 Launch File?",
+      "options": [
+        "To create image filters",
+        "To calculate inverse kinematics",
+        "To draw robot trajectories",
+        "To start and configure multiple nodes and processes"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which command displays available ROS 2 services?",
+      "options": [
+        "ros2 action list",
+        "ros2 service list",
+        "ros2 interface show",
+        "ros2 node list"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What does QoS stand for in ROS 2?",
+      "options": [
+        "Quantity of Services",
+        "Queue of Subscribers",
+        "Quality of Simulation",
+        "Quality of Service"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which QoS policy determines whether previously published messages are made available to late-joining subscribers?",
+      "options": [
+        "Reliability",
+        "Deadline",
+        "Liveliness",
+        "Durability"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of a ROS 2 Custom Interface?",
+      "options": [
+        "To visualize a robot model",
+        "To replace Python libraries",
+        "To define application-specific messages, services, or actions",
+        "To create a Gazebo world"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which section summarizes contributions and future directions?",
+      "question": "Which command shows the definition of a message interface?",
       "options": [
-        "Body",
-        "Related work",
-        "Conclusion / Future work",
-        "Abstract"
+        "ros2 node show",
+        "ros2 service echo",
+        "ros2 topic show",
+        "ros2 interface show package_name/msg/MessageName"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In a ROS 2 Action, which component is sent from the server to the client during execution?",
+      "options": [
+        "Parameter",
+        "Request",
+        "Goal",
+        "Feedback"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of an Action Result?",
+      "options": [
+        "To define the robot's coordinate frame",
+        "To continuously update the client",
+        "To report the final outcome of an action",
+        "To publish sensor data"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Acknowledgements are used to:",
+      "question": "Which command sends a goal to an action server from the terminal?",
       "options": [
-        "Explain results",
-        "Thank contributors and funding sources",
-        "Describe methodology",
-        "List references"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Top-down design means:",
-      "options": [
-        "Writing abstract first",
-        "Starting with an outline",
-        "Writing conclusion first",
-        "Writing references first"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Inside-out writing suggests starting with:",
-      "options": [
-        "Abstract",
-        "Introduction",
-        "Body",
-        "Conclusion"
+        "ros2 topic pub",
+        "ros2 service call",
+        "ros2 action send_goal",
+        "ros2 node run"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Diagrams and tables in a paper should be:",
+      "question": "What is the main purpose of a ROS 2 Timer?",
       "options": [
-        "Decorative",
-        "Complex",
-        "Readable and understandable",
-        "Optional"
+        "To execute a callback periodically",
+        "To calculate robot mass",
+        "To synchronize Gazebo physics",
+        "To create a new topic automatically"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A node needs to continuously read the robot's current joint positions. Which approach is most appropriate?",
+      "options": [
+        "Subscribe to /joint_states",
+        "Read a parameter",
+        "Call a service once",
+        "Send an action goal"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the primary purpose of RViz2?",
+      "options": [
+        "Physical robot manufacturing",
+        "Motor PWM generation",
+        "Compiling ROS packages",
+        "Visualization of robot models, sensor data and coordinate frames"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What does Gazebo primarily provide?",
+      "options": [
+        "Only 2D plotting",
+        "ROS package compilation",
+        "Image classification",
+        "Robot physics simulation and environment interaction"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What does URDF stand for?",
+      "options": [
+        "Unified ROS Development Framework",
+        "Universal Robot Dynamic File",
+        "Universal Robotics Data Function",
+        "Unified Robot Description Format"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which file format is used to describe a robot's links and joints in URDF?",
+      "options": [
+        "JSON",
+        "YAML",
+        "CSV",
+        "XML"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In URDF, what is a Link?",
+      "options": [
+        "A rigid body of the robot",
+        "A motor controller",
+        "A communication topic",
+        "A coordinate transformation command"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of a Joint in URDF?",
+      "options": [
+        "To define the Gazebo world",
+        "To connect two links and define their relative motion",
+        "To publish camera images",
+        "To store robot parameters"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which joint type allows rotation around an axis with specified limits?",
+      "options": [
+        "Floating",
+        "Fixed",
+        "Prismatic",
+        "Revolute"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which joint type allows unlimited rotation around an axis?",
+      "options": [
+        "Continuous",
+        "Fixed",
+        "Prismatic",
+        "Planar"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which joint type allows linear sliding motion?",
+      "options": [
+        "Prismatic",
+        "Fixed",
+        "Continuous",
+        "Revolute"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which joint type is used when two links cannot move relative to each other?",
+      "options": [
+        "Continuous",
+        "Fixed",
+        "Revolute",
+        "Prismatic"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of robot_state_publisher?",
+      "options": [
+        "To detect objects from images",
+        "To publish the robot's TF transforms based on its description and joint states",
+        "To control Gazebo physics",
+        "To publish robot joint commands"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the role of /joint_states?",
+      "options": [
+        "To publish the robot's current joint positions and possibly velocities and efforts",
+        "To publish camera images",
+        "To send action goals",
+        "To describe the Gazebo environment"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In RViz2, what does the Fixed Frame represent?",
+      "options": [
+        "The frame rate of Gazebo",
+        "The robot's maximum joint angle",
+        "The camera resolution",
+        "The frame used as the reference for displaying data"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "If the Fixed Frame in RViz2 is set to base_link, what does it mean?",
+      "options": [
+        "The robot cannot move",
+        "Visualized data is referenced relative to the robot base frame",
+        "All robot joints become fixed",
+        "Gazebo is disabled"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of TF in ROS 2?",
+      "options": [
+        "To compress images",
+        "To compile URDF files",
+        "To control motor speed directly",
+        "To manage coordinate frame relationships over time"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A robot model is not visible in RViz2, even though its URDF is correct. Which issue could be responsible?",
+      "options": [
+        "Incorrect PWM frequency",
+        "Missing OpenCV installation only",
+        "Incorrect image resolution",
+        "Incorrect Fixed Frame or missing TF transforms"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the main difference between the Visual and Collision elements in URDF?",
+      "options": [
+        "Both define only joint limits",
+        "Collision defines the robot's name",
+        "Visual defines appearance, while Collision defines geometry for collision checking and physics",
+        "Visual defines mass, while Collision defines color"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "A thesis is best described as:",
+      "question": "What is the purpose of the Inertial element in a URDF link?",
       "options": [
-        "A short essay",
-        "A product of scholarly research",
-        "A lecture summary",
-        "A magazine article"
+        "To define its visual color",
+        "To describe mass and inertia properties",
+        "To set the TF publishing frequency",
+        "To define its parent joint"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In many universities, a dissertation is usually associated with:",
+      "question": "Why is ros_gz_bridge used?",
       "options": [
-        "Bachelor degree",
-        "Master degree",
-        "Doctorate degree",
-        "Diploma"
+        "To generate inverse kinematics",
+        "To connect ROS 2 communication with Gazebo Transport topics",
+        "To replace RViz2",
+        "To convert URDF into STL"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In a simulated robotic arm, what happens when a JointTrajectory command is published to the controller topic?",
+      "options": [
+        "The URDF is deleted",
+        "The robot's joints are commanded to move toward specified positions",
+        "The TF tree is reset",
+        "The camera starts recording"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which message type is commonly used to command multiple joint positions through a trajectory controller?",
+      "options": [
+        "sensor_msgs/msg/Image",
+        "std_msgs/msg/String",
+        "geometry_msgs/msg/Point",
+        "trajectory_msgs/msg/JointTrajectory"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In a JointTrajectory message, what does joint_names contain?",
+      "options": [
+        "Names of the robot's links",
+        "Names of Gazebo models",
+        "Names of the joints being commanded",
+        "Names of ROS packages"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "The research problem section explains:",
+      "question": "What is the purpose of time_from_start inside a JointTrajectoryPoint?",
       "options": [
-        "Font size",
-        "Why the research was undertaken",
-        "Citation style",
-        "Paper layout"
+        "To specify the simulation duration",
+        "To define the ROS node startup time",
+        "To define the joint's maximum angle",
+        "To define the time at which the trajectory point should be reached relative to trajectory start"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "If RViz2 displays a static robotic arm while Gazebo shows movement, what is a likely reason?",
+      "options": [
+        "OpenCV is not installed",
+        "Gazebo has no physics engine",
+        "The URDF contains too many links",
+        "RViz2 is not receiving updated joint states"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of base_link in a robot's URDF?",
+      "options": [
+        "It is the camera image topic",
+        "It is normally the root reference link of the robot's kinematic structure",
+        "It is the joint controller",
+        "It is always the end effector"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Research objectives should be:",
+      "question": "What does Forward Kinematics calculate?",
       "options": [
-        "Vague",
-        "Unmeasurable",
-        "Achievable and measurable",
-        "Very long"
+        "Joint angles from a desired end-effector position",
+        "End-effector pose from known joint variables",
+        "Motor voltage from torque",
+        "Robot mass from link lengths"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What does Inverse Kinematics calculate?",
+      "options": [
+        "Camera position from pixel intensity",
+        "End-effector position from joint angles",
+        "Link mass from inertia",
+        "Joint variables required to achieve a desired end-effector pose"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Why is Inverse Kinematics generally more difficult than Forward Kinematics?",
+      "options": [
+        "It only works for mobile robots",
+        "Multiple solutions, unreachable poses and singularities may occur",
+        "It never uses mathematical equations",
+        "It does not depend on joint variables"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What is a homogeneous transformation matrix used for?",
+      "options": [
+        "Storing image pixels",
+        "Defining motor current",
+        "Representing position and orientation transformations between coordinate frames",
+        "Calculating robot mass only"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "The scope of a thesis defines:",
+      "question": "What is the size of a 3D homogeneous transformation matrix?",
       "options": [
-        "Font type",
-        "Research limits",
-        "Number of references",
-        "Writing style"
+        "4 × 4",
+        "3 × 3",
+        "6 × 6",
+        "2 × 2"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In a homogeneous transformation matrix, where is the translation vector usually located?",
+      "options": [
+        "Last row, first three entries",
+        "Last column, first three entries",
+        "First row",
+        "Main diagonal only"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which of the following is part of the thesis body?",
+      "question": "What does the 3 × 3 rotation submatrix represent?",
       "options": [
-        "Abstract",
-        "Literature review",
-        "Title page",
-        "References"
+        "Orientation",
+        "Mass",
+        "Joint velocity",
+        "Translation"
       ],
-      "correctOption": 1,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "The literature review should:",
+      "question": "What is the main purpose of Denavit-Hartenberg parameters?",
       "options": [
-        "Copy previous studies",
-        "Summarize current knowledge and gaps",
-        "Ignore conflicts",
-        "Include opinions only"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The methodology chapter explains:",
-      "options": [
-        "Results",
-        "Why methods were chosen",
-        "Future work",
-        "Conclusion"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Data analysis should check whether:",
-      "options": [
-        "Font is correct",
-        "Hypotheses were tested",
-        "Title is short",
-        "References are many"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The discussion chapter focuses on:",
-      "options": [
-        "Listing data",
-        "Formatting",
-        "Interpreting results",
-        "Acknowledgements"
+        "To configure ROS topics",
+        "To define camera image resolution",
+        "To systematically describe the geometric relationship between consecutive robot joint frames",
+        "To calculate electrical resistance"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "A good conclusion should:",
+      "question": "Which of the following is a standard Denavit-Hartenberg parameter?",
       "options": [
-        "Introduce new data",
-        "Repeat the abstract",
-        "Link conclusions to results",
-        "Add references"
+        "Image width",
+        "Link length (a)",
+        "Link temperature",
+        "Motor voltage"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In standard DH convention, what does theta generally represent?",
+      "options": [
+        "Joint angle",
+        "Link offset",
+        "Link length",
+        "Link twist"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In standard DH convention, what does d represent?",
+      "options": [
+        "Joint velocity",
+        "Link mass",
+        "Link offset along the previous joint axis",
+        "Link color"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "An outstanding thesis is characterized by:",
+      "question": "What is a singularity in robot kinematics?",
       "options": [
-        "Length",
-        "Novelty and originality",
-        "Number of figures",
-        "Formatting only"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Lack of originality leads to:",
-      "options": [
-        "Outstanding thesis",
-        "Poor thesis",
-        "High evaluation",
-        "Acceptance without revision"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Which item belongs to Materials & Methods?",
-      "options": [
-        "Abstract",
-        "Sample size and instrumentation",
-        "Conclusion",
-        "References"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A thesis is successful if it:",
-      "options": [
-        "Is very long",
-        "Uses complex language",
-        "Makes an original contribution",
-        "Has many tables"
+        "A situation where ROS nodes stop communicating",
+        "A point where all joint angles are zero",
+        "A configuration where the robot loses one or more effective motion capabilities",
+        "A condition where the robot has maximum mass"
       ],
       "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does the robot workspace represent?",
+      "options": [
+        "The physical size of the computer",
+        "The robot's communication network",
+        "The number of ROS nodes",
+        "The region that the end effector can reach"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is an unreachable pose in Inverse Kinematics?",
+      "options": [
+        "A pose with all joint angles equal to zero",
+        "A pose inside the robot's workspace",
+        "A pose that has been published to a topic",
+        "A pose outside the robot's reachable workspace"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "If FK is applied to the joint angles calculated by IK, what should ideally happen?",
+      "options": [
+        "The joint angles must all become zero",
+        "The robot must return to its home position",
+        "The robot must stop publishing TF",
+        "The resulting end-effector pose should match the desired pose within numerical tolerance"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In Lab 1, which simulator was used to control a turtle?",
+      "options": [
+        "MATLAB Simulink",
+        "Turtlesim",
+        "Gazebo",
+        "Webots"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In the goToPose action server, what information does the goal contain?",
+      "options": [
+        "Target x, y and yaw",
+        "Joint names only",
+        "Camera resolution",
+        "Robot mass and inertia"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the turtlesim goToPose implementation, which information is required to calculate movement toward the target?",
+      "options": [
+        "Current pose and target pose",
+        "Image brightness and contrast",
+        "Joint torque only",
+        "Robot temperature"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of the reset service in Lab 1?",
+      "options": [
+        "To restart the ROS 2 operating system",
+        "To clear the drawing and return the turtle to its original position",
+        "To change the turtle's color only",
+        "To create four new turtles"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which turtlesim service is used to clear the drawing?",
+      "options": [
+        "/clear",
+        "/reset",
+        "/teleport_absolute",
+        "/spawn"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "How many goToPose action calls are required to draw a square using four corners?",
+      "options": [
+        "4",
+        "8",
+        "3",
+        "2"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Why should the Square Action Server wait for each goToPose goal to finish before sending the next?",
+      "options": [
+        "To reduce the number of ROS packages",
+        "To delete previous messages",
+        "To ensure the turtle reaches each corner in sequence",
+        "To change the simulator resolution"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of setting maximum linear and angular speed parameters in Lab 1?",
+      "options": [
+        "To change the action message type",
+        "To change the screen resolution",
+        "To limit the turtle's movement speed",
+        "To control the number of turtles"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why should negative or zero speed limits be handled carefully?",
+      "options": [
+        "They increase image resolution",
+        "They automatically create a new action",
+        "They may cause invalid or unsafe movement behavior",
+        "They change the turtle's starting position"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In Lab 2, which file format was used to describe the robotic arm?",
+      "options": [
+        "TXT",
+        "HTML",
+        "URDF",
+        "CSV"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which message type is commonly used to command the robotic arm's joint trajectories?",
+      "options": [
+        "std_msgs/msg/String",
+        "trajectory_msgs/msg/JointTrajectory",
+        "geometry_msgs/msg/Point",
+        "sensor_msgs/msg/Image"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In the robotic arm hardware architecture, what does the microcontroller do?",
+      "options": [
+        "Calculates image bounding boxes",
+        "Receives joint commands and generates control signals for the servos",
+        "Replaces the ROS 2 computer",
+        "Generates the URDF automatically"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Why must joint angles be converted from radians to degrees when controlling typical hobby servos?",
+      "options": [
+        "Servo commands commonly use an angular range expressed in degrees",
+        "ROS 2 cannot process radians",
+        "Gazebo only supports degrees",
+        "TF requires degrees"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of clamping servo angles?",
+      "options": [
+        "To keep commands within the permitted servo range",
+        "To remove joint limits from URDF",
+        "To increase the robot's workspace",
+        "To change the number of joints"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In a pick-and-place task, what is the correct high-level sequence?",
+      "options": [
+        "Move to drop → Release → Pick → Grip",
+        "Grip → Release → Move to pick → Drop",
+        "Move to pick → Grip → Move to drop → Release",
+        "Drop → Pick → Grip → Move"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is the main purpose of OpenCV?",
+      "options": [
+        "Motor control only",
+        "ROS package management",
+        "Image processing and computer vision",
+        "Robot mechanical design"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of the Image Publisher Node in Lab 4?",
+      "options": [
+        "To control a servo motor",
+        "To calculate robot joint angles",
+        "To publish image frames from a camera or video",
+        "To create a TF tree"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which topic is specified as the input image topic in Lab 4?",
+      "options": [
+        "/image_raw",
+        "/tf",
+        "/raw_detection",
+        "/joint_states"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which message type is commonly used to transmit images in ROS 2?",
+      "options": [
+        "std_msgs/msg/Bool",
+        "geometry_msgs/msg/Pose",
+        "sensor_msgs/msg/Image",
+        "trajectory_msgs/msg/JointTrajectory"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is a Bounding Box used for in object detection?",
+      "options": [
+        "To define the rectangular region containing a detected object",
+        "To calculate the robot's torque",
+        "To describe a joint's rotation",
+        "To define a camera's physical mounting"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which fields are required in the custom BBox message in Lab 4?",
+      "options": [
+        "r, g, b, a",
+        "x, y, z, yaw",
+        "position, velocity, effort, time",
+        "x, y, w, h"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of /image_with_detection?",
+      "options": [
+        "To publish raw camera calibration values",
+        "To publish original joint positions",
+        "To publish an image annotated with detected objects",
+        "To publish robot velocity commands"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of /raw_detection?",
+      "options": [
+        "To publish robot TF frames",
+        "To control the camera motor",
+        "To publish bounding box detection information",
+        "To publish the original video file"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which tool can be used to visualize image topics in ROS 2?",
+      "options": [
+        "URDF Parser",
+        "rqt_image_view",
+        "ros2 bag record only",
+        "colcon"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Why might a detection node publish both an annotated image and raw bounding boxes?",
+      "options": [
+        "To replace ROS 2 messages with files",
+        "To provide visual results and structured detection data",
+        "To eliminate the need for a camera",
+        "To reduce the number of detected objects"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A ROS 2 node publishes messages, but another node does not receive them. Which could be a possible cause?",
+      "options": [
+        "The URDF contains XML tags",
+        "The robot has too many links",
+        "The computer has a graphics card",
+        "Incompatible QoS settings"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A robot's TF tree contains base_link and link1, but RViz2 reports that it cannot transform data into the Fixed Frame. What should you investigate first?",
+      "options": [
+        "Whether servo angles are in degrees",
+        "Whether OpenCV is installed",
+        "Whether the camera resolution is correct",
+        "Whether the required TF relationship is being published"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A robotic arm moves in Gazebo but not in RViz2. Which topic is particularly important to check?",
+      "options": [
+        "/joint_states",
+        "/raw_detection",
+        "/image_raw",
+        "/cmd_vel"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A robot receives a target pose outside its reachable workspace. What should an IK-based controller ideally do?",
+      "options": [
+        "Return an unsuccessful result or reject the goal",
+        "Move randomly until it reaches the pose",
+        "Increase all joint angles indefinitely",
+        "Delete the URDF"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which field represents orientation in geometry_msgs/msg/Pose?",
+      "options": [
+        "Vector3",
+        "Quaternion",
+        "Point",
+        "JointTrajectory"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In a custom ROS 2 action definition, what separates the Goal, Result and Feedback sections?",
+      "options": [
+        "A comma",
+        "###",
+        "---",
+        "A semicolon"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why is feedback useful in a pick-and-place action?",
+      "options": [
+        "It disables the action result",
+        "It allows the client to monitor the current phase and progress",
+        "It automatically creates new joints",
+        "It replaces the URDF"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A single JointTrajectory command should move the robot in both Gazebo and RViz2. What is the most important requirement for synchronization?",
+      "options": [
+        "Both systems must receive consistent joint state updates and robot descriptions/TF",
+        "Gazebo must be closed during execution",
+        "Both systems must use different joint names",
+        "RViz2 must publish camera images"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In Lab 4, which standard ROS message type carries an image frame?",
+      "options": [
+        "sensor_msgs/msg/Image",
+        "trajectory_msgs/msg/JointTrajectory",
+        "std_msgs/msg/Float64",
+        "geometry_msgs/msg/Pose"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of the optional geometry_msgs/Pose field mentioned for a BBox extension?",
+      "options": [
+        "To store the image's RGB values",
+        "To define the bounding-box color",
+        "To specify a robot joint's velocity",
+        "To estimate a detected object's 3D position and orientation"
+      ],
+      "correctOption": 3,
       "points": 1
     }
   ]
