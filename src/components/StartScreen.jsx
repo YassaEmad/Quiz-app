@@ -10,10 +10,10 @@ function StartScreen({ dispatch }) {
   const dropdownRef = useRef(null);
 
   const options = [
-    { value: "db1", label: "MECHATRONIC_MODEL1_Chat" },
-    { value: "db2", label: "MECHATRONIC_MODEL2_Chat" },
-    { value: "db3", label: "MECHATRONIC_MODEL3_Claude" },
-    { value: "db4", label: "MECHATRONIC_MODEL4_Claude" },
+    { value: "db1", label: "MODEL1_Chatgpt" },
+    { value: "db2", label: "MODEL2_Chatgpt" },
+    { value: "db3", label: "MODEL3_Claude" },
+    { value: "db4", label: "MODEL4_Claude" },
   ];
 
   const times = [30, 60, 90, 120];
