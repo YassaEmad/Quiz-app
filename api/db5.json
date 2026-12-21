@@ -1,0 +1,719 @@
+{
+  "questions": [
+    {
+      "question": "Which of the following statements about the ROS Parameter Server are TRUE?",
+      "options": [
+        "It stores global configuration parameters accessible by all nodes",
+        "It is designed for high-frequency data exchange",
+        "Parameters cannot persist even if the node that set them terminates",
+        "Parameters are exchanged using the same mechanism as topics",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which command is used to list all active nodes in a running ROS system?",
+      "options": [
+        "rosnode list",
+        "rosnode info",
+        "roslaunch",
+        "rostopic list",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What happens when a ROS node publishes to a topic with no active subscribers?",
+      "options": [
+        "The publisher throws an error",
+        "Messages are buffered automatically",
+        "Messages are dropped unless the topic is latched",
+        "The publisher blocks until a subscriber connects",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which command displays publishers, subscribers, and message type of a topic?",
+      "options": [
+        "rosnode info",
+        "rostopic info <topic_name>",
+        "rosservice list",
+        "rosmsg show",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which statement best describes a ROS service?",
+      "options": [
+        "Continuous asynchronous data stream",
+        "High-frequency sensor data channel",
+        "Request-response communication (RPC)",
+        "Parameter synchronization mechanism",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which statements correctly compare ROS topics and services?",
+      "options": [
+        "Topics are suitable for streaming sensor data",
+        "Services support feedback during execution",
+        "Services are not blocking by default",
+        "Topics guarantee message delivery acknowledgment",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the primary role of a .launch file in ROS?",
+      "options": [
+        "Compiling ROS packages",
+        "Starting multiple nodes and setting parameters",
+        "Defining message types",
+        "Visualizing sensor data",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which function is required to initialize a ROS Python node?",
+      "options": [
+        "rospy.start_node()",
+        "rospy.create_node()",
+        "rospy.init_node()",
+        "rospy.Node()",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In which situations is rospy.spin() REQUIRED?",
+      "options": [
+        "A node only contains subscribers",
+        "A node publishes data inside a while-loop",
+        "A node does not rely solely on callbacks",
+        "A node provides only services",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A single-threaded ROS node publishes data and also provides a service. Under heavy service calls, publishing stops. What are valid explanations?",
+      "options": [
+        "Service callbacks block the main execution thread",
+        "ROS Master prioritizes services over topics",
+        "The node does not lack multi-threaded spinning",
+        "Topics cannot operate while services are active",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which ROS communication mechanism is best suited for high-frequency sensor data such as LiDAR or IMU?",
+      "options": [
+        "Parameters",
+        "Topics",
+        "Services",
+        "(a) and (b)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which of the following is TRUE about roscore?",
+      "options": [
+        "It only runs on Windows",
+        "It is required before running any ROS nodes",
+        "It handles robot motion planning",
+        "It compiles ROS packages",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which file describes the dependencies and metadata of a ROS package?",
+      "options": [
+        "CMakeLists.txt",
+        "rosdep.yaml",
+        "package.xml",
+        "launch.launch",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which command is used to create a new ROS package in a catkin workspace?",
+      "options": [
+        "roscreate",
+        "rosmake",
+        "catkin_create_pkg",
+        "roslaunch new_package",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Where is the ROS Master initialized?",
+      "options": [
+        "rosrun",
+        "roscd",
+        "roscore",
+        "rviz",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What is rosparam primarily used for?",
+      "options": [
+        "Compiling ROS packages",
+        "Setting and reading parameters on the Parameter Server",
+        "Recording topic data",
+        "Launching nodes",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which command shows detailed information about a specific running node?",
+      "options": [
+        "rosnode info",
+        "rosrun list",
+        "rosbag show",
+        "roscd",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which statement best describes the role of rospy.Rate.sleep()?",
+      "options": [
+        "Terminates the node",
+        "Maintains a desired loop frequency",
+        "Stops all callbacks",
+        "Restarts the node",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which of the following statements about ROS nodes is FALSE?",
+      "options": [
+        "Each node must have a unique name",
+        "A node can both publish and subscribe",
+        "Nodes can communicate via topics",
+        "Nodes can run on different machines",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 5,
+      "points": 1
+    },
+    {
+      "question": "What does a rosbag file contain?",
+      "options": [
+        "Launch configuration",
+        "Recorded messages from ROS topics",
+        "Parameter server logs",
+        "Active node list",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which of the following can cause a ROS subscriber to receive no messages even though the topic exists?",
+      "options": [
+        "Message type mismatch",
+        "Different topic names or namespaces",
+        "Subscriber callback never returns",
+        "Publisher queue size is large",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which statement about ROS topic communication flow is correct?",
+      "options": [
+        "Publisher -> ROS Master -> Subscriber",
+        "Subscriber -> ROS Master -> Publisher",
+        "Publisher connects directly to subscriber after negotiation via Master",
+        "Publisher -> rosbag -> Subscriber",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which ROS communication mechanism is synchronous and blocks until a response is received?",
+      "options": [
+        "Topics",
+        "Services",
+        "Parameters",
+        "rosbag",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which statements about ROS services are TRUE?",
+      "options": [
+        "Services do not follow a request-response model",
+        "Service calls are not blocking by default",
+        "Services are suitable for high-frequency streaming data",
+        "A service server can handle multiple sequential requests",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What must be true for two ROS nodes to communicate over a topic?",
+      "options": [
+        "They must use the same programming language",
+        "They must be in the same workspace",
+        "They must use the same topic name and message type",
+        "They must run on the same machine",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which of the following is NOT an officially supported ROS client library?",
+      "options": [
+        "rospy (Python)",
+        "roscpp (C++)",
+        "rosjava",
+        "roslisp",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which ROS tool is primarily used to visualize sensor data and robot state in real time?",
+      "options": [
+        "Gazebo",
+        "rosbag",
+        "rviz",
+        "rosparam",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "[accel_sensor_node publishes /accel at 100 Hz; velocity_estimator_node integrates it and publishes /velocity; pose_estimator_node integrates /velocity and publishes /position] Which communication mechanism MUST be used between these nodes to support continuous data flow?",
+      "options": [
+        "Parameters",
+        "Topics",
+        "Services",
+        "rosbag",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "[accel_sensor_node publishes /accel at 100 Hz; velocity_estimator_node integrates it and publishes /velocity; pose_estimator_node integrates /velocity and publishes /position] Which message type is MOST appropriate for the /accel, /velocity, and /position topics?",
+      "options": [
+        "std_msgs/Int32",
+        "std_msgs/Float32",
+        "geometry_msgs/Twist",
+        "sensor_msgs/Imu",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "[accel_sensor_node publishes /accel at 100 Hz; velocity_estimator_node integrates it and publishes /velocity; pose_estimator_node integrates /velocity and publishes /position] Which statements about velocity_estimator_node are TRUE?",
+      "options": [
+        "It must subscribe to /accel",
+        "It must publish to /velocity",
+        "It must call rospy.init_node()",
+        "(a) and (b)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "[accel_sensor_node publishes /accel at 100 Hz; velocity_estimator_node integrates it and publishes /velocity; pose_estimator_node integrates /velocity and publishes /position] If velocity_estimator_node runs correctly but /velocity is never published, what is the MOST likely cause?",
+      "options": [
+        "The subscriber callback is never triggered",
+        "The publisher queue size is too large",
+        "The ROS Master is not running",
+        "The topic name /velocity is latched",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "[accel_sensor_node publishes /accel at 100 Hz; velocity_estimator_node integrates it and publishes /velocity; pose_estimator_node integrates /velocity and publishes /position] Which issues could cause pose_estimator_node to receive no data even though /velocity exists?",
+      "options": [
+        "Message type mismatch on /velocity",
+        "Different topic namespace (e.g., velocity vs /velocity)",
+        "pose_estimator_node never calls rospy.spin() or runs a loop",
+        "(a) or (b)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "[reset_pose_server provides /reset_pose; pose_estimator_node is the client] Which condition MUST be satisfied before pose_estimator_node can successfully call /reset_pose?",
+      "options": [
+        "The service server node must be running",
+        "The service callback must return a value",
+        "roscore must be restarted",
+        "The service must be latched",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which of the following are REQUIRED steps to define and use a custom ROS service?",
+      "options": [
+        "Define the .srv file in the srv/ directory",
+        "Add the service to CMakeLists.txt",
+        "Declare the service dependency in package.xml",
+        "Rebuild the catkin workspace",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "[reset_pose_server provides /reset_pose; pose_estimator_node is the client] What happens if pose_estimator_node calls /reset_pose while the service server callback is blocking for a long time?",
+      "options": [
+        "The call returns immediately",
+        "The client blocks until the service responds",
+        "The ROS Master cancels the service call",
+        "The node crashes automatically",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "accel_sensor_node:\ndef main():\n    [BLANK_A1]\n    pub = rospy.Publisher('/accel', Float32, queue_size=10)\nChoose the correct line for [BLANK_A1].",
+      "options": [
+        "rospy.init_node('accel_sensor_node')",
+        "rospy.Node('accel_sensor_node')",
+        "rospy.start_node('accel_sensor_node')",
+        "rosnode.init('accel_sensor_node')",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "velocity_estimator_node:\ndef cb_accel(msg):\n    ...\n    v = v + msg.data * dt\n    [BLANK_B1]\nChoose the correct line for [BLANK_B1].",
+      "options": [
+        "pub.publish(Float32(data=v))",
+        "rospy.publish('/velocity', v)",
+        "pub.send(v)",
+        "rospy.Publisher('/velocity', Float32).publish(v)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "velocity_estimator_node:\ndef main():\n    ...\n    rospy.Subscriber('/accel', proper_msg_type, cb_accel)\n    [BLANK_B2]\nChoose the correct line for [BLANK_B2].",
+      "options": [
+        "rospy.spin()",
+        "rospy.Rate(100).sleep()",
+        "roscore.spin()",
+        "roslaunch.spin()",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "pose_estimator_node:\ndef main():\n    global pub\n    [BLANK_C1]\n    pub = rospy.Publisher('/position', proper_msg_type, queue_size=10)\nChoose the correct line for [BLANK_C1].",
+      "options": [
+        "rospy.init_node('pose_estimator_node')",
+        "rospy.init_node('/pose_estimator_node')",
+        "rospy.init_node('pose_estimator_node', anonymous=True) only",
+        "rostopic.init_node('pose_estimator_node')",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "reset_pose_server:\nrospy.init_node('reset_pose_server')\n[BLANK_D1]\nrospy.spin()\nChoose the correct line for [BLANK_D1].",
+      "options": [
+        "rospy.Service('/reset_pose', ResetPose, handle_reset)",
+        "rospy.Subscriber('/reset_pose', ResetPose, handle_reset)",
+        "rospy.Publisher('/reset_pose', ResetPose, queue_size=10)",
+        "rosservice.create('/reset_pose', ResetPose, handle_reset)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Client:\ndef do_reset():\n    [BLANK_D2]\n    proxy = rospy.ServiceProxy('/reset_pose', ResetPose)\nChoose the correct line for [BLANK_D2].",
+      "options": [
+        "rospy.wait_for_service('/reset_pose')",
+        "rospy.spin('/reset_pose')",
+        "roscore.wait('/reset_pose')",
+        "rostopic.wait_for_service('/reset_pose')",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "[camera_node -> /camera/image_raw -> yolo_detector_node -> /detections -> decision_node] What is the MOST appropriate ROS message type for /camera/image_raw?",
+      "options": [
+        "std_msgs/Image",
+        "sensor_msgs/Image",
+        "geometry_msgs/Image",
+        "vision_msgs/Detection2DArray",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "[camera_node -> /camera/image_raw -> yolo_detector_node -> /detections -> decision_node] Which message type is MOST suitable for publishing YOLO 2D detections?",
+      "options": [
+        "std_msgs/Float32MultiArray",
+        "geometry_msgs/Point",
+        "vision_msgs/Detection2DArray",
+        "sensor_msgs/Image",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "YOLO outputs bounding boxes in pixel coordinates. What additional information is REQUIRED to convert these boxes into 3D positions using a pinhole camera model?",
+      "options": [
+        "Camera intrinsic parameters",
+        "ROS Master URI",
+        "YOLO confidence score",
+        "Topic publishing rate",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "[camera_node -> /camera/image_raw -> yolo_detector_node -> /detections -> decision_node] Which issues could cause decision_node to receive no detections even though YOLO is running?",
+      "options": [
+        "Message type mismatch on /detections",
+        "YOLO node publishes on a different topic name",
+        "(a) or (b)",
+        "decision_node did not subscribe to /detections",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "In a YOLO-based ROS pipeline, why is it important to copy the header from the input image to the detection message?",
+      "options": [
+        "To reduce message size",
+        "To preserve timestamp and frame_id consistency",
+        "To improve YOLO accuracy",
+        "To enable rosbag recording",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which parameter MOST directly affects the number of false-positive detections produced by YOLO?",
+      "options": [
+        "Input image resolution",
+        "Confidence threshold",
+        "ROS publishing rate",
+        "Queue size",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which of the following are common preprocessing steps before running YOLO inference?",
+      "options": [
+        "Image resizing to network input size",
+        "Pixel value normalization",
+        "(a) and (b)",
+        "Channel reordering (BGR <-> RGB)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "If the camera publishes images at 60 Hz but YOLO runs at only 10 Hz (subscriber has no queue_size set), what is the MOST likely outcome?",
+      "options": [
+        "ROS will automatically drop old images",
+        "YOLO will process images with increasing latency",
+        "The camera node will slow down to 10 Hz",
+        "ROS Master will resynchronize the nodes",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which ROS tool is MOST useful for visualizing YOLO bounding boxes overlaid on images?",
+      "options": [
+        "rosbag",
+        "rviz",
+        "rqt_graph",
+        "rosnode",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which mistakes could lead to incorrect bounding box visualization in RViz?",
+      "options": [
+        "Wrong image encoding used in cv_bridge",
+        "Missing or incorrect frame_id",
+        "Using normalized coordinates instead of pixel coordinates",
+        "(a) and (b)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "YOLO outputs bounding boxes as (x_min, y_min, x_max, y_max). How do you compute the center (x_c, y_c)?",
+      "options": [
+        "(x_max - x_min, y_max - y_min)",
+        "((x_min + x_max)/2, (y_min + y_max)/2)",
+        "(x_min * x_max, y_min * y_max)",
+        "(x_max/2, y_max/2)",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which factor MOST strongly impacts YOLO inference speed on an embedded robot?",
+      "options": [
+        "ROS topic name length",
+        "Model size and backbone complexity",
+        "Message queue size",
+        "Number of ROS nodes",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which approaches can be used to reduce YOLO inference latency in a ROS system?",
+      "options": [
+        "Lower input image resolution",
+        "Use a smaller YOLO model variant",
+        "(a) and (b)",
+        "Run inference on GPU instead of CPU",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 4,
+      "points": 1
+    },
+    {
+      "question": "Why is Non-Maximum Suppression (NMS) applied in YOLO post-processing?",
+      "options": [
+        "To normalize image intensities",
+        "To remove duplicate overlapping detections",
+        "To convert 2D detections to 3D",
+        "To synchronize ROS topics",
+        "All of the answers are correct",
+        "None of the answers fit"
+      ],
+      "correctOption": 1,
+      "points": 1
+    }
+  ]
+}
