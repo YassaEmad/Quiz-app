@@ -14,6 +14,7 @@ function StartScreen({ dispatch }) {
     { value: "db2", label: "MODEL2_Chatgpt" },
     { value: "db3", label: "MODEL3_Claude" },
     { value: "db4", label: "MODEL4_Claude" },
+    { value: "db5", label: "final_lab_2024" }
   ];
 
   const times = [30, 60, 90, 120];
