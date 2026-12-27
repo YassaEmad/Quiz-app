@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 
-function StartScreen({ dispatch }) {
+function StartScreen({ dispatch, showAnswers, changeAnswer }) {
   const [isOpen, setIsOpen] = useState(false);
   const [selectedOption, setSelectedOption] = useState({
     value: "",
@@ -82,6 +82,27 @@ function StartScreen({ dispatch }) {
             {time} min
           </button>
         ))}
+      </div>
+
+      <div className="quiz-options">
+        <label>
+          <input
+            type="checkbox"
+            checked={showAnswers}
+            onChange={(event) => dispatch({ type: "showAnswers", payload: event.target.checked })}
+          />
+          Show correct answers at the end
+        </label>
+        {showAnswers && (
+          <label>
+            <input
+              type="checkbox"
+              checked={changeAnswer}
+              onChange={(event) => dispatch({ type: "changeAnswer", payload: event.target.checked })}
+            />
+            Allow changing my answer
+          </label>
+        )}
       </div>
 
       <button

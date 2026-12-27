@@ -1,4 +1,4 @@
-function Options({ question, dispatch, answer }) {
+function Options({ question, dispatch, answer, showAnswers, changeAnswer }) {
   const hans = answer !== null;
   return (
     <div className="options">
@@ -6,13 +6,13 @@ function Options({ question, dispatch, answer }) {
         return (
           <button
             className={`btn btn-option  ${index == answer ? "answer" : ""} ${
-              hans
+              hans && !showAnswers
                 ? index == question.correctOption
                   ? "correct"
                   : "wrong"
                 : ""
             }`}
-            disabled={hans}
+            disabled={hans && !changeAnswer}
             key={option}
             onClick={() => dispatch({ type: "newAnswer", payload: index })}
           >

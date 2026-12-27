@@ -22,3 +22,117 @@ select option {
   color: var(--color-light);
   border-radius: 1rem;
 } */
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+  font-size: 1.8rem;
+}
+
+.quiz-options label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.quiz-options input {
+  width: 1.8rem;
+  height: 1.8rem;
+  accent-color: var(--color-theme);
+}
+
+.finish-summary {
+  display: flow-root;
+}
+
+.report {
+  clear: both;
+  margin-top: 4rem;
+  font-size: 1.8rem;
+}
+
+.report.print-only {
+  display: none;
+}
+
+.report-question {
+  border-top: 1px solid var(--color-medium);
+  padding: 1.6rem 0;
+}
+
+.report-question h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  white-space: pre-wrap;
+}
+
+.report-question p {
+  margin-bottom: 0.6rem;
+}
+
+@media print {
+  html,
+  body,
+  #root,
+  .app,
+  .app .main,
+  .app .report,
+  .app .report * {
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  html,
+  body,
+  #root,
+  .app,
+  .app .main {
+    display: block;
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  .app > .app-header,
+  .app .finish-summary {
+    display: none !important;
+  }
+
+  .app .report {
+    display: block;
+    margin: 0;
+    font-size: 11pt;
+  }
+
+  .app .report h2 {
+    font-family: inherit;
+    font-size: 18pt;
+    margin-bottom: 8pt;
+  }
+
+  .app .report > p {
+    margin-bottom: 14pt;
+  }
+
+  .app .report-question {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-top: 1px solid #aaa;
+    padding: 8pt 0;
+  }
+
+  .app .report-question h3 {
+    font-size: 12pt;
+    margin-bottom: 4pt;
+  }
+
+  .app .report-question p {
+    margin-bottom: 3pt;
+  }
+}

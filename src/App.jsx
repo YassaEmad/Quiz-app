@@ -25,23 +25,41 @@ const inital = {
   mins: 30,
   end: null,
   secs: total,
+  showAnswers: false,
+  changeAnswer: false,
 };
+function getPoints(questions, answers) {
+  return questions.reduce(
+    (sum, quest, index) =>
+      sum + (answers[index] === quest.correctOption ? quest.points : 0),
+    0
+  );
+}
 function getSaved() {
   const saved = JSON.parse(localStorage.getItem("quiz"));
-  if (!saved) return inital;
+  const settings = JSON.parse(localStorage.getItem("quizSettings"));
+  if (!saved) return { ...inital, ...settings };
+  const points = getPoints(saved.questions, saved.answers);
+  if (saved.status === "finish")
+    return {
+      ...inital,
+      ...saved,
+      points,
+      highScore: Math.max(points, saved.highScore),
+    };
   const secs = Math.round((saved.end - Date.now()) / 1000);
   if (secs <= 0)
     return {
       ...inital,
       ...saved,
+      points,
       secs: 0,
       status: "finish",
-      highScore: Math.max(saved.points, saved.highScore),
+      highScore: Math.max(points, saved.highScore),
     };
-  return { ...inital, ...saved, secs, status: "active" };
+  return { ...inital, ...saved, points, secs, status: "active" };
 }
 function reducer(state, action) {
-  const quest = state.questions.at(state.index);
   switch (action.type) {
     case "daRe":
       return {
@@ -56,15 +74,13 @@ function reducer(state, action) {
     case "start":
       return { ...state, status: "loading" };
     case "newAnswer": {
+      if (state.answers[state.index] != null && !state.changeAnswer) return state;
       const answers = [...state.answers];
       answers[state.index] = action.payload;
       return {
         ...state,
         answers,
-        points:
-          action.payload === quest.correctOption
-            ? state.points + quest.points
-            : state.points,
+        points: getPoints(state.questions, answers),
       };
     }
     case "nextQuest":
@@ -99,11 +115,17 @@ function reducer(state, action) {
         mins: 30,
         end: null,
         secs: total,
+        showAnswers: false,
+        changeAnswer: false,
       };
     case "changeApi":
       return { ...state, api: action.payload };
     case "changeTime":
       return { ...state, mins: action.payload };
+    case "showAnswers":
+      return { ...state, showAnswers: action.payload, changeAnswer: false };
+    case "changeAnswer":
+      return { ...state, changeAnswer: action.payload };
 
     default:
       throw new Error("action unknown");
@@ -112,9 +134,16 @@ function reducer(state, action) {
 
 function App() {
   const [
-    { questions, status, index, answers, points, highScore, api, end, secs },
+    { questions, status, index, answers, points, highScore, api, end, secs, mins, showAnswers, changeAnswer },
     dispatch,
   ] = useReducer(reducer, null, getSaved);
+
+  useEffect(
+    function () {
+      localStorage.setItem("quizSettings", JSON.stringify({ showAnswers, changeAnswer }));
+    },
+    [showAnswers, changeAnswer]
+  );
 
   useEffect(
     function () {
@@ -139,7 +168,7 @@ function App() {
 
   useEffect(
     function () {
-      if (status !== "active") {
+      if (status !== "active" && status !== "finish") {
         localStorage.removeItem("quiz");
         return;
       }
@@ -153,10 +182,14 @@ function App() {
           highScore,
           api,
           end,
+          mins,
+          showAnswers,
+          changeAnswer,
+          status,
         })
       );
     },
-    [status, questions, index, answers, points, highScore, api, end]
+    [status, questions, index, answers, points, highScore, api, end, mins, showAnswers, changeAnswer]
   );
 
   const answer = answers[index] ?? null;
@@ -169,7 +202,7 @@ function App() {
         <Main>
           {status === "loading" && <Loader />}
           {status === "error" && <Error />}
-          {status === "ready" && <StartScreen dispatch={dispatch} />}
+          {status === "ready" && <StartScreen dispatch={dispatch} showAnswers={showAnswers} changeAnswer={changeAnswer} />}
 
           {status === "active" && (
             <>
@@ -180,11 +213,14 @@ function App() {
                 points={points}
                 max={max}
                 answer={answer}
+                showAnswers={showAnswers}
               />
               <Question
                 question={questions[index]}
                 answer={answer}
                 dispatch={dispatch}
+                showAnswers={showAnswers}
+                changeAnswer={changeAnswer}
               />
               <PrevBtn dispatch={dispatch} index={index} />
               <NextBtn
@@ -202,6 +238,9 @@ function App() {
               max={max}
               highScore={highScore}
               dispatch={dispatch}
+              questions={questions}
+              answers={answers}
+              showAnswers={showAnswers}
             />
           )}
         </Main>

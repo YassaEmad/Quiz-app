@@ -1,4 +1,4 @@
-function Progress({ index, num, points, max, answer }) {
+function Progress({ index, num, points, max, answer, showAnswers }) {
   return (
     <header className="progress">
       <progress max={num} value={index + Number(answer !== null)}></progress>
@@ -8,11 +8,13 @@ function Progress({ index, num, points, max, answer }) {
           {index + 1}/{num}
         </strong>
       </p>
-      <p>
-        <strong>
-          {points}/{max}
-        </strong>
-      </p>
+      {!showAnswers && (
+        <p>
+          <strong>
+            {points}/{max}
+          </strong>
+        </p>
+      )}
     </header>
   );
 }
