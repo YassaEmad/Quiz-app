@@ -119,53 +119,71 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
 
   return (
     <div className="start">
-      <div className={`custom-dropdown ${selectError ? "dropdown-error" : ""}`} ref={dropdownRef}>
-        <button
-          className="dropdown-button"
-          onClick={() => setIsOpen(!isOpen)}
-          type="button"
-        >
-          {selectedOption.label}
-          <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>▼</span>
-        </button>
+      <div className="exam-select">
+        <div className="exam-row">
+          <div className={`custom-dropdown ${selectError ? "dropdown-error" : ""}`} ref={dropdownRef}>
+            <button
+              className="dropdown-button"
+              onClick={() => setIsOpen(!isOpen)}
+              type="button"
+            >
+              {selectedOption.label}
+              <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>▼</span>
+            </button>
 
+            {isOpen && (
+              <div className="dropdown-menu">
+                {options.map((option) => (
+                  <button
+                    key={option.value}
+                    className={`dropdown-item ${
+                      selectedOption.value === option.value ? "selected" : ""
+                    }`}
+                    onClick={() => handleSelect(option)}
+                    type="button"
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <input ref={fileRef} type="file" accept=".json,application/json" hidden onChange={handleUpload} />
+          <button
+            className="exam-icon"
+            type="button"
+            title="Upload exam"
+            aria-label="Upload exam"
+            onClick={() => fileRef.current.click()}
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4" />
+            </svg>
+          </button>
+          <button
+            className="exam-icon"
+            type="button"
+            title="File format"
+            aria-label="File format"
+            aria-expanded={showFormat}
+            onClick={() => setShowFormat(!showFormat)}
+          >
+            ?
+          </button>
+        </div>
         {selectError && <p className="select-error">Please select an exam first</p>}
-
-        {isOpen && (
-          <div className="dropdown-menu">
-            {options.map((option) => (
-              <button
-                key={option.value}
-                className={`dropdown-item ${
-                  selectedOption.value === option.value ? "selected" : ""
-                }`}
-                onClick={() => handleSelect(option)}
-                type="button"
-              >
-                {option.label}
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
-
-      <div className="upload-exam">
-        <input ref={fileRef} type="file" accept=".json,application/json" hidden onChange={handleUpload} />
-        <button className="time-btn" type="button" onClick={() => fileRef.current.click()}>
-          Upload exam
-        </button>
-        {upload && <p className="file-name">{upload.name}</p>}
-        {fileError && <p className="select-error">{fileError}</p>}
-        <button className="format-link" type="button" aria-expanded={showFormat} onClick={() => setShowFormat(!showFormat)}>
-          File format
-        </button>
-        {showFormat && (
-          <div className="file-format">
-            <p>Use a questions array with question text, options, correctOption and points. correctOption starts from 0.</p>
-            <pre>{JSON.stringify(template, null, 2)}</pre>
-            <button className="time-btn" type="button" onClick={downloadTemplate}>Download template</button>
-          </div>
-        )}
+        <div className="upload-exam">
+          {upload && <p className="file-name">{upload.name}</p>}
+          {fileError && <p className="select-error">{fileError}</p>}
+          {showFormat && (
+            <div className="file-format">
+              <p>Use a questions array with question text, options, correctOption and points. correctOption starts from 0.</p>
+              <pre>{JSON.stringify(template, null, 2)}</pre>
+              <button className="time-btn" type="button" onClick={downloadTemplate}>Download template</button>
+            </div>
+          )}
+        </div>
       </div>
 
       <div className="time-options">
