@@ -43,6 +43,8 @@ body {
 
 .main {
   width: 56rem;
+  max-width: 100%;
+  margin-inline: auto;
 }
 @media (max-width: 768px) {
   .main {
@@ -51,10 +53,17 @@ body {
 }
 .app-header {
   width: 66rem;
+  max-width: 100%;
+  margin-inline: auto;
   margin-bottom: 4rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+.start {
+  width: 100%;
+  margin-inline: auto;
 }
 @media (max-width: 768px) {
   .app-header {
@@ -309,6 +318,7 @@ progress {
 .custom-dropdown {
   position: relative;
   width: 30rem;
+  max-width: 100%;
   margin-bottom: 3rem;
 }
 
