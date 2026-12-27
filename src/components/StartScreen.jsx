@@ -91,7 +91,7 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
             checked={showAnswers}
             onChange={(event) => dispatch({ type: "showAnswers", payload: event.target.checked })}
           />
-          Show correct answers at the end
+          Hide correct answers during the quiz
         </label>
         {showAnswers && (
           <label>

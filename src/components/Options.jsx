@@ -5,7 +5,7 @@ function Options({ question, dispatch, answer, showAnswers, changeAnswer }) {
       {question.options.map((option, index) => {
         return (
           <button
-            className={`btn btn-option  ${index == answer ? "answer" : ""} ${
+            className={`btn btn-option  ${index == answer ? "answer" : ""} ${showAnswers && index === answer ? "selected" : ""} ${
               hans && !showAnswers
                 ? index == question.correctOption
                   ? "correct"

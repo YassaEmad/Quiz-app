@@ -240,7 +240,6 @@ function App() {
               dispatch={dispatch}
               questions={questions}
               answers={answers}
-              showAnswers={showAnswers}
             />
           )}
         </Main>

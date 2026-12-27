@@ -1,4 +1,4 @@
-function Finish({ points, max, highScore, dispatch, questions, answers, showAnswers }) {
+function Finish({ points, max, highScore, dispatch, questions, answers }) {
   const prec = max ? (points / max) * 100 : 0;
   let emo;
 
@@ -16,17 +16,17 @@ function Finish({ points, max, highScore, dispatch, questions, answers, showAnsw
         </p>
         <p className="highscore">(Highscore : {highScore})</p>
 
+        <button className="btn" onClick={() => window.print()}>
+          Download PDF
+        </button>
         <button
           className="btn btn-ui"
           onClick={() => dispatch({ type: "reset" })}
         >
           Restart Quiz
         </button>
-        <button className="btn" onClick={() => window.print()}>
-          Download PDF
-        </button>
       </div>
-      <section className={`report ${showAnswers ? "" : "print-only"}`}>
+      <section className="report print-only">
         <h2>Quiz Report</h2>
         <p>Final score: {points} out of {max} ({Math.ceil(prec)}%)</p>
         {questions.map((question, index) => {
