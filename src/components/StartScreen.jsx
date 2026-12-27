@@ -127,7 +127,7 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
               onClick={() => setIsOpen(!isOpen)}
               type="button"
             >
-              {selectedOption.label}
+              <span className="dropdown-label">{selectedOption.label}</span>
               <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>▼</span>
             </button>
 
