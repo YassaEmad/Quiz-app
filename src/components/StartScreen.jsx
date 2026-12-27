@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from "react";
 
 function StartScreen({ dispatch, showAnswers, changeAnswer }) {
   const [isOpen, setIsOpen] = useState(false);
+  const [selectError, setSelectError] = useState(false);
   const [selectedOption, setSelectedOption] = useState({
     value: "",
     label: "Select Exam",
@@ -32,6 +33,7 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
 
   const handleSelect = (option) => {
     setSelectedOption(option);
+    setSelectError(false);
     dispatch({ type: "changeApi", payload: option.value });
     setIsOpen(false);
   };
@@ -41,9 +43,17 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
     dispatch({ type: "changeTime", payload: time });
   };
 
+  const handleStart = () => {
+    if (!selectedOption.value) {
+      setSelectError(true);
+      return;
+    }
+    dispatch({ type: "start" });
+  };
+
   return (
     <div className="start">
-      <div className="custom-dropdown" ref={dropdownRef}>
+      <div className={`custom-dropdown ${selectError ? "dropdown-error" : ""}`} ref={dropdownRef}>
         <button
           className="dropdown-button"
           onClick={() => setIsOpen(!isOpen)}
@@ -52,6 +62,8 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
           {selectedOption.label}
           <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>▼</span>
         </button>
+
+        {selectError && <p className="select-error">Please select an exam first</p>}
 
         {isOpen && (
           <div className="dropdown-menu">
@@ -107,7 +119,7 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
 
       <button
         className="btn"
-        onClick={() => dispatch({ type: "start" })}
+        onClick={handleStart}
         type="button"
       >
         lets start

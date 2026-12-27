@@ -16,15 +16,14 @@ function Finish({ points, max, highScore, dispatch, questions, answers }) {
         </p>
         <p className="highscore">(Highscore : {highScore})</p>
 
-        <button className="btn" onClick={() => window.print()}>
-          Download PDF
-        </button>
-        <button
-          className="btn btn-ui"
-          onClick={() => dispatch({ type: "reset" })}
-        >
-          Restart Quiz
-        </button>
+        <div className="finish-buttons">
+          <button className="btn" onClick={() => window.print()}>
+            Download PDF
+          </button>
+          <button className="btn" onClick={() => dispatch({ type: "reset" })}>
+            Restart Quiz
+          </button>
+        </div>
       </div>
       <section className="report print-only">
         <h2>Quiz Report</h2>

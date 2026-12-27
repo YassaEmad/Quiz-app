@@ -97,6 +97,39 @@ select option {
   display: flow-root;
 }
 
+.finish-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.finish-buttons .btn {
+  margin: 0;
+  padding: 1.2rem 2.4rem;
+  font-size: 2rem;
+}
+
+.dropdown-error .dropdown-button {
+  border-color: #d98282;
+}
+
+.select-error {
+  margin-top: 0.6rem;
+  color: #f0a0a0;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 480px) {
+  .finish-buttons {
+    flex-direction: column;
+  }
+
+  .finish-buttons .btn {
+    width: 100%;
+  }
+}
+
 .report {
   clear: both;
   margin-top: 4rem;
