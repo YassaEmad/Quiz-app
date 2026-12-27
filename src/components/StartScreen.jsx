@@ -1,14 +1,29 @@
 import { useState, useRef, useEffect } from "react";
 
-function StartScreen({ dispatch, showAnswers, changeAnswer }) {
+const template = {
+  questions: [
+    {
+      question: "What does PLC stand for?",
+      options: ["Programmable Logic Controller", "Power Line Control", "Process Loop Counter", "Pulse Level Circuit"],
+      correctOption: 0,
+      points: 1,
+    },
+  ],
+};
+
+function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
   const [isOpen, setIsOpen] = useState(false);
   const [selectError, setSelectError] = useState(false);
+  const [fileError, setFileError] = useState("");
+  const [showFormat, setShowFormat] = useState(false);
   const [selectedOption, setSelectedOption] = useState({
     value: "",
     label: "Select Exam",
   });
   const [mins, setMins] = useState(30);
   const dropdownRef = useRef(null);
+  const fileRef = useRef(null);
+  const fileRead = useRef(0);
 
   const options = [
     { value: "db1", label: "MODEL1_Chatgpt" },
@@ -32,10 +47,56 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
   }, []);
 
   const handleSelect = (option) => {
+    fileRead.current++;
     setSelectedOption(option);
     setSelectError(false);
+    setFileError("");
     dispatch({ type: "changeApi", payload: option.value });
     setIsOpen(false);
+  };
+
+  const handleUpload = async (event) => {
+    const file = event.target.files[0];
+    if (!file) return;
+    event.target.value = "";
+    const read = ++fileRead.current;
+    setSelectedOption({ value: "", label: "Select Exam" });
+    setSelectError(false);
+    setFileError("");
+    dispatch({ type: "changeApi", payload: "" });
+
+    try {
+      if (!file.name.toLowerCase().endsWith(".json")) throw new Error();
+      const data = JSON.parse(await file.text());
+      if (read !== fileRead.current) return;
+      if (
+        !Array.isArray(data?.questions) ||
+        !data.questions.length ||
+        !data.questions.every(
+          (q) =>
+            q &&
+            typeof q.question === "string" && q.question.trim() &&
+            Array.isArray(q.options) && q.options.length >= 2 &&
+            q.options.every((option) => typeof option === "string" && option.trim()) &&
+            Number.isInteger(q.correctOption) && q.correctOption >= 0 && q.correctOption < q.options.length &&
+            Number.isFinite(q.points)
+        )
+      ) throw new Error();
+      setSelectError(false);
+      dispatch({ type: "upload", payload: { name: file.name, questions: data.questions } });
+    } catch {
+      if (read === fileRead.current) setFileError("Invalid exam file. Check the file format.");
+    }
+  };
+
+  const downloadTemplate = () => {
+    const file = new Blob([JSON.stringify(template, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "exam-template.json";
+    link.click();
+    URL.revokeObjectURL(url);
   };
 
   const handleTime = (time) => {
@@ -44,7 +105,12 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
   };
 
   const handleStart = () => {
+    if (upload) {
+      dispatch({ type: "daRe", payload: upload.questions });
+      return;
+    }
     if (!selectedOption.value) {
+      if (fileError) return;
       setSelectError(true);
       return;
     }
@@ -79,6 +145,25 @@ function StartScreen({ dispatch, showAnswers, changeAnswer }) {
                 {option.label}
               </button>
             ))}
+          </div>
+        )}
+      </div>
+
+      <div className="upload-exam">
+        <input ref={fileRef} type="file" accept=".json,application/json" hidden onChange={handleUpload} />
+        <button className="time-btn" type="button" onClick={() => fileRef.current.click()}>
+          Upload exam
+        </button>
+        {upload && <p className="file-name">{upload.name}</p>}
+        {fileError && <p className="select-error">{fileError}</p>}
+        <button className="format-link" type="button" aria-expanded={showFormat} onClick={() => setShowFormat(!showFormat)}>
+          File format
+        </button>
+        {showFormat && (
+          <div className="file-format">
+            <p>Use a questions array with question text, options, correctOption and points. correctOption starts from 0.</p>
+            <pre>{JSON.stringify(template, null, 2)}</pre>
+            <button className="time-btn" type="button" onClick={downloadTemplate}>Download template</button>
           </div>
         )}
       </div>

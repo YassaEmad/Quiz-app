@@ -120,6 +120,47 @@ select option {
   font-size: 1.4rem;
 }
 
+.upload-exam {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 30rem;
+  max-width: 100%;
+  gap: 0.8rem;
+  margin-top: -1.8rem;
+  margin-bottom: 3rem;
+}
+
+.file-name {
+  font-size: 1.6rem;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.format-link {
+  font: inherit;
+  font-size: 1.4rem;
+  color: var(--color-medium);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.file-format {
+  width: 100%;
+  padding: 1.2rem 1.6rem;
+  background-color: var(--color-dark);
+  border-radius: 2rem;
+  font-size: 1.4rem;
+}
+
+.file-format pre {
+  margin: 1rem 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 480px) {
   .finish-buttons {
     flex-direction: column;

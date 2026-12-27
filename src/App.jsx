@@ -27,6 +27,7 @@ const inital = {
   secs: total,
   showAnswers: false,
   changeAnswer: false,
+  upload: null,
 };
 function getPoints(questions, answers) {
   return questions.reduce(
@@ -43,6 +44,7 @@ function getSaved() {
   if (saved.status === "finish")
     return {
       ...inital,
+      ...settings,
       ...saved,
       points,
       highScore: Math.max(points, saved.highScore),
@@ -51,13 +53,14 @@ function getSaved() {
   if (secs <= 0)
     return {
       ...inital,
+      ...settings,
       ...saved,
       points,
       secs: 0,
       status: "finish",
       highScore: Math.max(points, saved.highScore),
     };
-  return { ...inital, ...saved, points, secs, status: "active" };
+  return { ...inital, ...settings, ...saved, points, secs, status: "active" };
 }
 function reducer(state, action) {
   switch (action.type) {
@@ -117,9 +120,12 @@ function reducer(state, action) {
         secs: total,
         showAnswers: false,
         changeAnswer: false,
+        upload: null,
       };
     case "changeApi":
-      return { ...state, api: action.payload };
+      return { ...state, api: action.payload, upload: null };
+    case "upload":
+      return { ...state, api: "", upload: action.payload };
     case "changeTime":
       return { ...state, mins: action.payload };
     case "showAnswers":
@@ -134,15 +140,15 @@ function reducer(state, action) {
 
 function App() {
   const [
-    { questions, status, index, answers, points, highScore, api, end, secs, mins, showAnswers, changeAnswer },
+    { questions, status, index, answers, points, highScore, api, end, secs, mins, showAnswers, changeAnswer, upload },
     dispatch,
   ] = useReducer(reducer, null, getSaved);
 
   useEffect(
     function () {
-      localStorage.setItem("quizSettings", JSON.stringify({ showAnswers, changeAnswer }));
+      localStorage.setItem("quizSettings", JSON.stringify({ showAnswers, changeAnswer, upload }));
     },
-    [showAnswers, changeAnswer]
+    [showAnswers, changeAnswer, upload]
   );
 
   useEffect(
@@ -202,7 +208,7 @@ function App() {
         <Main>
           {status === "loading" && <Loader />}
           {status === "error" && <Error />}
-          {status === "ready" && <StartScreen dispatch={dispatch} showAnswers={showAnswers} changeAnswer={changeAnswer} />}
+          {status === "ready" && <StartScreen dispatch={dispatch} showAnswers={showAnswers} changeAnswer={changeAnswer} upload={upload} />}
 
           {status === "active" && (
             <>
