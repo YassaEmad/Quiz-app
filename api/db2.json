@@ -254,12 +254,12 @@
       "points": 1
     },
     {
-      "question": "A carpet plot is used to present:",
+      "question": "In the lecture convention, cornering stiffness Cs multiplies which quantity in the linear model?",
       "options": [
-        "engine torque against speed",
-        "relations between cornering force, load and slip angle",
-        "suspension travel against time",
-        "the tire manufacturing date"
+        "Longitudinal slip",
+        "Slip angle",
+        "Normal load",
+        "Yaw rate"
       ],
       "correctOption": 1,
       "points": 1
@@ -320,14 +320,14 @@
       "points": 1
     },
     {
-      "question": "The gain in lateral stiffness with inflation pressure diminishes because:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. The peak slip angle is:",
       "options": [
-        "the rim becomes wider",
-        "the contact patch becomes smaller",
-        "camber becomes zero",
-        "the load index changes"
+        "0.075 rad",
+        "0.05 rad",
+        "0.15 rad",
+        "0.30 rad"
       ],
-      "correctOption": 1,
+      "correctOption": 2,
       "points": 1
     },
     {
@@ -375,14 +375,14 @@
       "points": 1
     },
     {
-      "question": "A friction ellipse is used instead of a circle when:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = +0.05 rad. Cornering force with sign is:",
       "options": [
-        "the tire is not rotating",
-        "the slip angle is zero",
-        "the force limits differ with direction",
-        "camber is positive only"
+        "-2.00 kN",
+        "+2.00 kN",
+        "+1.67 kN",
+        "-1.67 kN"
       ],
-      "correctOption": 2,
+      "correctOption": 3,
       "points": 1
     },
     {
@@ -397,14 +397,14 @@
       "points": 1
     },
     {
-      "question": "Increasing normal load raises self-aligning torque mainly because:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = -0.05 rad. Cornering force with sign is:",
       "options": [
-        "the contact patch and pneumatic trail become longer",
-        "the slip angle becomes zero",
-        "the inflation pressure rises",
-        "the friction circle shrinks to zero"
+        "-2.33 kN",
+        "+1.67 kN",
+        "-1.67 kN",
+        "+2.33 kN"
       ],
-      "correctOption": 0,
+      "correctOption": 1,
       "points": 1
     },
     {
@@ -485,25 +485,25 @@
       "points": 1
     },
     {
-      "question": "μ0 = 0.9, As = 0.01 s/m, Vs = 8 m/s. Friction coefficient is:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 1.8 kN, α = 0.05 rad. Force magnitude is:",
       "options": [
-        "0.828",
-        "0.892",
-        "0.972",
-        "0.820"
+        "1.67 kN",
+        "2.40 kN",
+        "1.07 kN",
+        "1.33 kN"
       ],
-      "correctOption": 0,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In μ = μ0(1 - As Vs), increasing slip velocity makes μ:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = 0.20 rad. Cornering force with sign is:",
       "options": [
-        "stay constant",
-        "increase linearly",
-        "vary sinusoidally",
-        "decrease linearly"
+        "0 kN",
+        "+3.0 kN",
+        "-3.0 kN",
+        "-8.0 kN"
       ],
-      "correctOption": 3,
+      "correctOption": 2,
       "points": 1
     },
     {
@@ -518,14 +518,14 @@
       "points": 1
     },
     {
-      "question": "Friction ellipse: maximum FC = 4 kN, maximum FT = 5 kN, FT = 3 kN. Available FC is:",
+      "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, required force magnitude 1.667 kN. Slip angle magnitude is:",
       "options": [
-        "1.6 kN",
-        "3.2 kN",
-        "2.4 kN",
-        "2.0 kN"
+        "0.05 rad",
+        "0.10 rad",
+        "0.042 rad",
+        "0.25 rad"
       ],
-      "correctOption": 1,
+      "correctOption": 0,
       "points": 1
     },
     {
@@ -639,14 +639,14 @@
       "points": 1
     },
     {
-      "question": "A 6-DOF vehicle body description includes bounce, pitch, roll, fore-aft, side slip and:",
+      "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of front wheel 1 (u - r tf/2 side) is about:",
       "options": [
-        "yaw",
-        "camber",
-        "caster",
-        "toe"
+        "-0.0065 rad",
+        "0.0335 rad",
+        "-0.0465 rad",
+        "-0.0400 rad"
       ],
-      "correctOption": 0,
+      "correctOption": 2,
       "points": 1
     },
     {
@@ -661,78 +661,78 @@
       "points": 1
     },
     {
-      "question": "In the body-fixed frame Cxyz, the origin is at:",
+      "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of front wheel 2 (u + r tf/2 side) is about:",
       "options": [
-        "the center of gravity",
-        "a fixed point on the road",
-        "the front axle midpoint",
-        "the rear left contact patch"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "The heading angle of the vehicle is obtained by integrating:",
-      "options": [
-        "the steering angle",
-        "the yaw rate r",
-        "the lateral velocity v",
-        "the longitudinal velocity u"
+        "0.0463 rad",
+        "-0.0463 rad",
+        "-0.0063 rad",
+        "0.0337 rad"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "u = 15 m/s, v = 2 m/s, heading 60°. Road-frame dX/dt is about:",
+      "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of rear wheel 3 (u - r tr/2 side) is about:",
       "options": [
-        "13.99 m/s",
-        "7.50 m/s",
-        "5.77 m/s",
-        "9.23 m/s"
+        "-0.0886 rad",
+        "-0.0486 rad",
+        "0.0486 rad",
+        "-0.0065 rad"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of rear wheel 4 (u + r tr/2 side) is about:",
+      "options": [
+        "0.0474 rad",
+        "-0.0063 rad",
+        "-0.0474 rad",
+        "-0.0874 rad"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "u = 15 m/s, v = 2 m/s, heading 60°. Road-frame dY/dt is about:",
+      "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Pitch shift 90 kg per tire and roll shift 130 kg per tire. Static loads per tire (front, rear) are:",
       "options": [
-        "16.00 m/s",
-        "13.99 m/s",
-        "5.77 m/s",
-        "11.99 m/s"
+        "4000 N, 4000 N",
+        "4480 N, 3520 N",
+        "8960 N, 7040 N",
+        "3520 N, 4480 N"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "du/dt = 1 m/s², v = 0.8 m/s, r = 0.25 rad/s. Longitudinal acceleration is:",
+      "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Pitch shift 90 kg per tire and roll shift 130 kg per tire. Braking in a turn, loads (front inner, front outer, rear inner, rear outer) in N are:",
       "options": [
-        "1.00 m/s²",
-        "1.20 m/s²",
-        "0.20 m/s²",
-        "0.80 m/s²"
+        "6680, 4080, 3920, 1320",
+        "2280, 4880, 3120, 5720",
+        "1320, 3920, 4080, 6680",
+        "4080, 6680, 1320, 3920"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "dv/dt = -0.2 m/s², u = 25 m/s, r = 0.12 rad/s. Lateral acceleration is:",
+      "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Pitch shift 90 kg per tire and roll shift 130 kg per tire. Accelerating in a turn, loads (front inner, front outer, rear inner, rear outer) in N are:",
       "options": [
-        "-0.20 m/s²",
-        "2.80 m/s²",
-        "3.00 m/s²",
-        "3.20 m/s²"
+        "4080, 6680, 1320, 3920",
+        "4880, 2280, 5720, 3120",
+        "2280, 4880, 3120, 5720",
+        "3120, 5720, 2280, 4880"
       ],
-      "correctOption": 1,
+      "correctOption": 2,
       "points": 1
     },
     {
-      "question": "u = 20 m/s, r = 0.4 rad/s, front track 1.5 m. Longitudinal velocity of front wheel 2 is:",
+      "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Pitch shift 90 kg per tire and roll shift 130 kg per tire. The load difference between the front outer and front inner tire is:",
       "options": [
-        "19.7 m/s",
-        "20.3 m/s",
-        "19.4 m/s",
-        "20.6 m/s"
+        "1300 N",
+        "2600 N",
+        "1800 N",
+        "4400 N"
       ],
       "correctOption": 1,
       "points": 1

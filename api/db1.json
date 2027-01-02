@@ -309,14 +309,14 @@
       "points": 1
     },
     {
-      "question": "Within the normal operating range, raising inflation pressure:",
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. The peak slip angle is:",
       "options": [
-        "decreases lateral stiffness",
-        "has no effect",
-        "increases lateral stiffness with diminishing gain",
-        "increases lateral stiffness without limit"
+        "0.128 rad",
+        "0.064 rad",
+        "0.256 rad",
+        "0.080 rad"
       ],
-      "correctOption": 2,
+      "correctOption": 0,
       "points": 1
     },
     {
@@ -375,36 +375,36 @@
       "points": 1
     },
     {
-      "question": "Friction ellipse: maximum F_C = 3 kN and F_T / F_T,max = 0.8. Available F_C is:",
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. FT = 0, α = 0.064 rad. Force magnitude is:",
       "options": [
-        "0.6 kN",
-        "2.4 kN",
-        "1.8 kN",
-        "1.08 kN"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "As slip angle grows large (about 15°), self-aligning torque:",
-      "options": [
-        "keeps rising linearly",
-        "falls and may become negative",
-        "stays at its peak",
-        "equals μW"
+        "3.20 kN",
+        "2.40 kN",
+        "1.60 kN",
+        "0.80 kN"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "At a fixed load, increasing inflation pressure makes self-aligning torque:",
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. FT = 1.92 kN, α = 0.064 rad. Force magnitude is:",
       "options": [
-        "increase, because trail increases",
-        "stay constant",
-        "reverse sign",
-        "decrease, because trail decreases"
+        "1.92 kN",
+        "2.56 kN",
+        "1.44 kN",
+        "2.40 kN"
       ],
-      "correctOption": 3,
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. FT = 0, α = 0.20 rad. Force magnitude is:",
+      "options": [
+        "2.40 kN",
+        "4.00 kN",
+        "3.20 kN",
+        "10.0 kN"
+      ],
+      "correctOption": 2,
       "points": 1
     },
     {
@@ -474,14 +474,14 @@
       "points": 1
     },
     {
-      "question": "μ0 = 0.85, As = 0.012 s/m, Vs = 6 m/s. μ is:",
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. FT = 0, required force 2.4 kN. The slip angle magnitude is:",
       "options": [
-        "0.850",
-        "0.789",
-        "0.778",
-        "0.911"
+        "0.048 rad",
+        "0.192 rad",
+        "0.064 rad",
+        "0.128 rad"
       ],
-      "correctOption": 1,
+      "correctOption": 2,
       "points": 1
     },
     {
@@ -507,14 +507,14 @@
       "points": 1
     },
     {
-      "question": "In the Dugoff model curves, as longitudinal slip increases at a fixed slip angle, the lateral force:",
+      "question": "Simple nonlinear model: μ = 0.8, W = 4 kN, Cs = 50 kN/rad. The coefficient A in FC = Cs α + Aα² has magnitude:",
       "options": [
-        "increases without limit",
-        "stays exactly constant",
-        "decreases",
-        "is always zero"
+        "50 kN/rad²",
+        "391 kN/rad²",
+        "98 kN/rad²",
+        "195 kN/rad²"
       ],
-      "correctOption": 2,
+      "correctOption": 3,
       "points": 1
     },
     {
@@ -529,14 +529,14 @@
       "points": 1
     },
     {
-      "question": "Compared with measurements, the Dugoff model is notably weak at:",
+      "question": "In the simple nonlinear model, a traction force FT affects the cornering force by multiplying it by:",
       "options": [
-        "zero slip",
-        "low load only",
-        "zero camber",
-        "high longitudinal slip"
+        "1 - (FT/μW)²",
+        "√(1 - (FT/μW)²)",
+        "FT/μW",
+        "1 + FT/μW"
       ],
-      "correctOption": 3,
+      "correctOption": 1,
       "points": 1
     },
     {
@@ -661,80 +661,80 @@
       "points": 1
     },
     {
-      "question": "The correct expression for the road-frame velocity dX/dt is:",
+      "question": "Car: u = 20 m/s, v = 0.5 m/s, r = 0.3 rad/s, a = 1.2 m, b = 1.4 m, front and rear track 1.5 m, front steer 0.06 rad, no rear steer. Slip angle of front wheel 1 (u - r tf/2 side) is about:",
       "options": [
-        "u sin λ + v cos λ",
-        "u cos λ + v sin λ",
-        "u - v λ",
-        "u cos λ - v sin λ"
+        "0.0435 rad",
+        "0.0165 rad",
+        "-0.0600 rad",
+        "-0.0165 rad"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "u = 20 m/s, v = 1 m/s, λ = 30°. dY/dt is about:",
+      "question": "Car: u = 20 m/s, v = 0.5 m/s, r = 0.3 rad/s, a = 1.2 m, b = 1.4 m, front and rear track 1.5 m, front steer 0.06 rad, no rear steer. Slip angle of front wheel 2 (u + r tf/2 side) is about:",
       "options": [
-        "10.87 m/s",
-        "16.82 m/s",
-        "17.82 m/s",
-        "9.13 m/s"
+        "0.0425 rad",
+        "-0.0165 rad",
+        "0.0175 rad",
+        "-0.0175 rad"
       ],
-      "correctOption": 0,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Longitudinal acceleration in the body frame is:",
+      "question": "Car: u = 20 m/s, v = 0.5 m/s, r = 0.3 rad/s, a = 1.2 m, b = 1.4 m, front and rear track 1.5 m, front steer 0.06 rad, no rear steer. Slip angles of rear wheels 3 and 4 are about:",
       "options": [
-        "du/dt + vr",
-        "du/dt - vr",
-        "dv/dt + ur",
-        "du/dt"
+        "-0.004 and -0.004 rad",
+        "0.004 and 0.004 rad",
+        "0.043 and 0.042 rad",
+        "-0.056 and -0.056 rad"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "dv/dt = 0.4 m/s², u = 20 m/s, r = 0.15 rad/s. Lateral acceleration is:",
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Pitch shift 80 kg per tire and roll shift 120 kg per tire. Static loads per tire (front, rear) are:",
       "options": [
-        "0.40 m/s²",
-        "2.60 m/s²",
-        "3.40 m/s²",
-        "3.00 m/s²"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "du/dt = 2 m/s², v = 0.5 m/s, r = 0.3 rad/s. Longitudinal acceleration is:",
-      "options": [
-        "2.15 m/s²",
-        "2.00 m/s²",
-        "1.50 m/s²",
-        "1.85 m/s²"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "The longitudinal velocity of wheel 1 in the four-wheel model is:",
-      "options": [
-        "u - r tf/2",
-        "u + a r",
-        "v - b r",
-        "u - a r"
+        "3120 N, 2880 N",
+        "6240 N, 5760 N",
+        "2880 N, 3120 N",
+        "3000 N, 3000 N"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "The lateral velocity at the rear wheels is:",
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Pitch shift 80 kg per tire and roll shift 120 kg per tire. Accelerating in a turn, loads (front inner, front outer, rear inner, rear outer) in N are:",
       "options": [
-        "v + ar",
-        "u - br",
-        "v - br",
-        "v + br"
+        "2480, 4880, 1120, 3520",
+        "1120, 3520, 2480, 4880",
+        "3520, 1120, 4880, 2480",
+        "2720, 5120, 880, 3280"
       ],
-      "correctOption": 2,
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Pitch shift 80 kg per tire and roll shift 120 kg per tire. Braking in a turn, loads (front inner, front outer, rear inner, rear outer) in N are:",
+      "options": [
+        "880, 3280, 2720, 5120",
+        "2720, 5120, 880, 3280",
+        "1120, 3520, 2480, 4880",
+        "5120, 2720, 3280, 880"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Pitch shift 80 kg per tire and roll shift 120 kg per tire. The sum of the four tire loads during any of these manoeuvres is:",
+      "options": [
+        "14400 N",
+        "8000 N",
+        "16000 N",
+        "12000 N"
+      ],
+      "correctOption": 3,
       "points": 1
     },
     {
@@ -1200,12 +1200,12 @@
       "points": 1
     },
     {
-      "question": "In the bumpy-road plots, the active system compared with passive shows:",
+      "question": "Which actuation type in the lecture gives more accurate force control than pneumatic?",
       "options": [
-        "higher acceleration peaks",
-        "lower sprung-mass acceleration and suspension travel peaks",
-        "no difference",
-        "lower acceleration but larger travel peaks"
+        "Vacuum spring",
+        "Hydraulic",
+        "Leaf spring",
+        "Rubber bushing"
       ],
       "correctOption": 1,
       "points": 1
