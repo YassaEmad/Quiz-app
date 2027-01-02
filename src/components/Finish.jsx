@@ -28,6 +28,11 @@ function Finish({ points, max, highScore, dispatch, questions, answers }) {
       <section className="report print-only">
         <h2>Quiz Report</h2>
         <p>Final score: {points} out of {max} ({Math.ceil(prec)}%)</p>
+        <div className="report-legend">
+          <p className="report-option chosen"><span>Yellow</span> — Your correct answer</p>
+          <p className="report-option missed"><span>Red</span> — Your incorrect answer</p>
+          <p className="report-option right"><span>Blue</span> — Correct answer if you were wrong or unanswered</p>
+        </div>
         {questions.map((question, index) => {
           const answer = answers[index];
           const correct = answer === question.correctOption;

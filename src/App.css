@@ -325,6 +325,11 @@ select option {
     margin-bottom: 14pt;
   }
 
+  .app .report-legend {
+    margin-bottom: 12pt;
+    break-inside: avoid;
+  }
+
   .app .report-question {
     break-inside: avoid;
     page-break-inside: avoid;
