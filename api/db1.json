@@ -1,1101 +1,1211 @@
 {
   "questions": [
     {
-      "question": "A node must command a robot to move to a target, report progress, and allow cancellation. Which ROS 2 interface is the best fit?",
+      "question": "Vehicle dynamics is formally the study, measurement, analysis and ______ of vehicle motion.",
       "options": [
-        "Service",
-        "Parameter",
-        "Action",
-        "Topic"
+        "optimization",
+        "simulation",
+        "prediction",
+        "control"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "A node publishes sensor readings at 30 Hz. Which communication pattern is most appropriate for consumers that need ongoing updates?",
+      "question": "Which is NOT one of the three customary areas for road vehicles?",
       "options": [
-        "Service",
-        "Action",
-        "Launch argument",
-        "Topic"
+        "Aerodynamics",
+        "Performance",
+        "Handling",
+        "Ride"
       ],
-      "correctOption": 3,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "Which command shows the nodes currently running in the ROS 2 graph?",
+      "question": "Fuel consumption over a specified driving cycle belongs to:",
       "options": [
-        "ros2 topic list",
-        "ros2 node list",
-        "ros2 interface list",
-        "ros2 pkg list"
+        "handling",
+        "performance",
+        "ride",
+        "passive safety"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "You need to inspect the publishers and subscribers connected to /image_raw. Which command should you use?",
+      "question": "Directional control and stability in response to steering commands describes:",
       "options": [
-        "ros2 service type /image_raw",
-        "ros2 param get /image_raw",
-        "ros2 topic info /image_raw",
-        "ros2 node list /image_raw"
+        "ride",
+        "performance",
+        "comfort",
+        "handling"
       ],
-      "correctOption": 2,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Which command prints messages arriving on a topic?",
+      "question": "Ride is excited mainly by:",
       "options": [
-        "ros2 action list",
-        "ros2 topic echo",
-        "ros2 topic pub",
-        "ros2 pkg prefix"
+        "steering inputs",
+        "road irregularities",
+        "braking torque",
+        "driver feedback"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which command publishes one or more messages manually to a topic?",
+      "question": "To simplify a handling study, one usually assumes:",
       "options": [
-        "ros2 node info",
-        "ros2 topic pub",
-        "ros2 topic echo",
-        "ros2 topic type"
+        "no control inputs",
+        "no tire forces",
+        "a flat road without irregularities",
+        "zero speed"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A ride study is commonly done in the absence of:",
+      "options": [
+        "control inputs",
+        "environmental inputs",
+        "road inputs",
+        "vertical motion"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "High-speed vehicles in the lecture travel at maximum speeds above:",
+      "options": [
+        "60 km/h",
+        "80 km/h",
+        "150 km/h",
+        "100 km/h"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In the man-vehicle system, which quantities feed back to the driver?",
+      "options": [
+        "Pedal forces only",
+        "Position, velocity and acceleration",
+        "Road surface and environment",
+        "Tire temperature and pressure"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A service is expected to perform a short request-response operation. Which CLI command invokes it?",
+      "question": "Which is a passive safety feature?",
       "options": [
-        "ros2 topic pub",
-        "ros2 param set",
-        "ros2 service call",
-        "ros2 action send_goal"
+        "ABS",
+        "Traction control",
+        "Side-impact beams",
+        "Four-wheel steering"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "What is the key benefit of an action over a service for a long robot movement?",
+      "question": "Which is an active safety feature?",
       "options": [
-        "An action has no server",
-        "An action only transfers images",
-        "An action cannot return a result",
-        "An action supports feedback and goal cancellation"
+        "Anti-lock braking system",
+        "Airbag",
+        "Seat belt",
+        "Shatterproof glass"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Rotation of the vehicle body about its longitudinal axis is:",
+      "options": [
+        "pitch",
+        "yaw",
+        "bounce",
+        "roll"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In an action definition, which section describes information sent by the client to request execution?",
+      "question": "For a 225/45R17 tire the nominal section height is:",
       "options": [
-        "Result",
-        "Goal",
-        "Feedback",
-        "Header"
+        "45 mm",
+        "101.25 mm",
+        "180 mm",
+        "225 mm"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which action section carries periodic progress information from server to client?",
+      "question": "In P215/65R15 95H, the number 95 is the:",
       "options": [
-        "Request",
-        "Result",
-        "Goal",
-        "Feedback"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "Which action section reports the final outcome when execution ends?",
-      "options": [
-        "Parameter",
-        "Goal",
-        "Feedback",
-        "Result"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "A client wants to know whether an action server is available before sending a goal. What should it do?",
-      "options": [
-        "Publish to /tf_static",
-        "Read the URDF file",
-        "Call /clear",
-        "Wait for the action server"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "Which ROS 2 feature allows runtime configuration of maximum linear speed?",
-      "options": [
-        "TF frame",
-        "URDF material",
-        "Message definition",
-        "Parameter"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "Lab 1 requires speed limits to be changed while the system is running. Which design best matches this requirement?",
-      "options": [
-        "Rebuild the workspace for every change",
-        "Edit the turtle image",
-        "Expose a service that updates the node's speed parameters",
-        "Restart the computer"
+        "speed symbol",
+        "aspect ratio",
+        "load index",
+        "inflation pressure"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Why are custom interfaces commonly placed in a dedicated ROS 2 package?",
+      "question": "In P215/65R15 95H, the letter R means:",
       "options": [
-        "To separate interface definitions and allow other packages to depend on them",
-        "To avoid using colcon",
-        "To store Gazebo textures only",
-        "To make nodes run without ROS"
+        "radial construction",
+        "rim diameter",
+        "rain tire",
+        "load rating"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "After adding a custom message definition, what is required before another package can use it?",
+      "question": "Which dimension is never stated directly in the tire designation?",
       "options": [
-        "Rename the message to std_msgs",
-        "Run ros2 topic echo",
-        "Build the interface package and source the resulting workspace",
-        "Open RViz2 once"
+        "NSW",
+        "NRD",
+        "Aspect ratio",
+        "NSH"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Moving cords toward the circumferential direction gives:",
+      "options": [
+        "softer ride, worse stability",
+        "softer ride, better stability",
+        "harsher ride, better stability",
+        "harsher ride, worse stability"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which command displays the fields of a custom message type?",
+      "question": "Early cross-ply tires used a crown angle of about:",
       "options": [
-        "ros2 interface show package_name/msg/MessageName",
-        "ros2 topic echo package_name",
-        "ros2 node list package_name",
-        "ros2 service call package_name"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What is the role of a launch file in the Lab 1 system?",
-      "options": [
-        "Start turtlesim, action servers and related nodes in a coordinated way",
-        "Draw the square without nodes",
-        "Replace the custom action",
-        "Calculate the turtle's yaw only"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What does sourcing a workspace setup file make available in a new terminal?",
-      "options": [
-        "The built packages and environment overlays from that workspace",
-        "The Gazebo physics engine source code",
-        "Only the current directory's images",
-        "The robot's physical motors"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "A subscriber never receives data although the topic name looks correct. Which check is useful first?",
-      "options": [
-        "Check the topic type and QoS compatibility",
-        "Change the URDF link color",
-        "Increase the robot link length",
-        "Delete the package.xml"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which QoS policy concerns whether a publisher attempts reliable delivery or best-effort delivery?",
-      "options": [
-        "History",
-        "Reliability",
-        "Liveliness",
-        "Durability"
+        "25°",
+        "45°",
+        "60°",
+        "90°"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A late-joining subscriber should receive the last published state message. Which durability setting is relevant?",
+      "question": "The key idea of the radial-ply tire is to:",
       "options": [
-        "Keep all",
-        "Transient local",
-        "Best effort",
-        "Volatile"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "What is the purpose of an executor in rclpy?",
-      "options": [
-        "To create URDF meshes",
-        "To run callbacks for nodes, subscriptions, timers and other entities",
-        "To render images in RViz2",
-        "To calculate DH parameters"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "A timer callback is configured for a 0.1-second period. Approximately how often should it execute?",
-      "options": [
-        "100 times per second",
-        "10 times per second",
-        "Once per minute",
-        "Once every 10 seconds"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Which statement about ROS 2 topics is correct?",
-      "options": [
-        "A topic supports asynchronous publish-subscribe communication",
-        "A topic can only carry strings",
-        "A topic is a type of URDF joint",
-        "A topic always has exactly one publisher"
+        "divide ride and handling tasks between parts of the carcass",
+        "remove the belts to save mass",
+        "set every ply at 45°",
+        "replace the bead with fabric"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "In a URDF kinematic chain, what does a joint connect?",
+      "question": "The three primary components of a pneumatic tire are:",
       "options": [
-        "A parent link to a child link",
-        "Two ROS nodes",
-        "A camera to an image topic",
-        "Two Gazebo worlds"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which URDF element describes the shape used to display a link?",
-      "options": [
-        "visual",
-        "inertial",
-        "collision",
-        "limit"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which URDF element describes geometry used for collision checking?",
-      "options": [
-        "visual",
-        "origin",
-        "material",
-        "collision"
+        "tread, rim, valve",
+        "liner, belt, rim",
+        "carcass, hub, tread",
+        "tread, carcass, bead and bead wires"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Which URDF element contains mass and inertia information?",
+      "question": "Tire slip angle is the angle between:",
       "options": [
-        "visual",
-        "inertial",
-        "joint",
-        "transmission"
+        "the wheel plane and the vertical",
+        "the direction of motion and the wheel plane",
+        "the chassis axis and the road X-axis",
+        "the steering wheel and front wheel"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A gripper finger is rigidly attached to the wrist and never moves relative to it. Which joint type should model this connection?",
+      "question": "Cornering force acts:",
       "options": [
-        "Fixed",
-        "Revolute",
-        "Continuous",
-        "Prismatic"
+        "along the direction of motion",
+        "vertically at the contact patch",
+        "at right angles to the tire plane",
+        "along the wheel plane"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Pneumatic trail is the distance between the lateral force line of action and:",
+      "options": [
+        "the projection of the wheel rotation axis on the road",
+        "the rim edge",
+        "the vehicle center of gravity",
+        "the front of the contact patch"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "A robot's shoulder rotates through a limited angular range. Which joint type is suitable?",
+      "question": "Self-aligning torque tends to:",
       "options": [
-        "Prismatic",
-        "Revolute",
-        "Planar",
-        "Fixed"
+        "increase the slip angle",
+        "lock the wheel",
+        "increase camber",
+        "reduce the slip angle"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "The three main parameters of cornering behavior are cornering force, slip angle and:",
+      "options": [
+        "camber angle",
+        "normal load",
+        "traction force",
+        "wheel speed"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A linear actuator extends and retracts along one axis. Which URDF joint type represents this motion?",
+      "question": "On a linear curve, cornering force changes by 1.8 kN when slip angle changes by 2°. Cornering stiffness is about:",
       "options": [
-        "Continuous",
-        "Fixed",
-        "Floating",
-        "Prismatic"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "Which joint type is appropriate for a wheel that can rotate continuously around its axis?",
-      "options": [
-        "Fixed",
-        "Prismatic",
-        "Continuous",
-        "Revolute with a small range"
+        "0.9 kN/rad",
+        "25.8 kN/rad",
+        "51.6 kN/rad",
+        "103 kN/rad"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "What is the purpose of the parent and child attributes in a URDF joint?",
+      "question": "For a cornering stiffness magnitude of 50 kN/rad and slip angle 3°, the linear model force is about:",
       "options": [
-        "They select the Gazebo world",
-        "They define the ROS publisher and subscriber",
-        "They define the two links connected by that joint",
-        "They set image width and height"
+        "2.62 kN",
+        "150 kN",
+        "1.31 kN",
+        "5.24 kN"
       ],
-      "correctOption": 2,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "What does the origin element inside a URDF joint specify?",
+      "question": "In the sign convention where a negative slip angle gives positive lateral force:",
       "options": [
-        "The node namespace",
-        "The link's RGB color",
-        "The joint frame's position and orientation relative to the parent link",
-        "The image topic name"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What is the primary function of robot_state_publisher?",
-      "options": [
-        "Bridge every Gazebo topic automatically",
-        "Compute and publish link transforms using the robot description and joint states",
-        "Detect objects in camera frames",
-        "Send joint trajectory commands to motors"
+        "Cs > 0",
+        "Cs < 0",
+        "Cs = 0",
+        "Cs changes sign with load"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "For a movable joint, which data source normally provides the current joint position to robot_state_publisher?",
+      "question": "Within the normal operating range, raising inflation pressure:",
       "options": [
-        "/image_raw",
-        "/raw_detection",
-        "/joint_states",
-        "/cmd_vel"
+        "decreases lateral stiffness",
+        "has no effect",
+        "increases lateral stiffness with diminishing gain",
+        "increases lateral stiffness without limit"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "What is the purpose of the Fixed Frame setting in RViz2?",
+      "question": "Positive camber means the top of the wheel leans:",
       "options": [
-        "It sets the robot's maximum speed",
-        "It defines the reference coordinate frame for visualized data",
-        "It locks all joints in place",
-        "It selects the Gazebo physics step"
+        "outward",
+        "inward",
+        "forward",
+        "rearward"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Dynamic camber results from:",
+      "options": [
+        "the factory setting only",
+        "inflation pressure only",
+        "tire compound",
+        "body roll or wheel travel"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Under lateral load transfer on an axle, total cornering force at a given slip angle usually:",
+      "options": [
+        "rises, since the outer gain exceeds the inner loss",
+        "falls, since the outer gain does not make up the inner loss",
+        "is unchanged",
+        "doubles"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "RViz2 reports that a frame does not exist. Which tool can help inspect the available coordinate frames and their relationships?",
+      "question": "The friction circle limit is:",
       "options": [
-        "TF display in RViz2 or TF inspection tools",
-        "OpenCV thresholding",
-        "rqt_image_view only",
-        "colcon list"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "A sensor message is stamped in camera_link, but RViz2 uses base_link as Fixed Frame. What is needed to display it correctly?",
-      "options": [
-        "A different image encoding",
-        "A second camera",
-        "A fixed joint command",
-        "A valid transform between camera_link and base_link at the message timestamp"
+        "F_T + F_C ≤ μW",
+        "F_T × F_C ≤ μW",
+        "F_T² + F_C² ≤ μW",
+        "√(F_T² + F_C²) ≤ μW"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "What is the difference between /tf and /tf_static?",
+      "question": "μ = 0.8, W = 4 kN, F_T = 1.92 kN. Maximum cornering force on the friction circle:",
       "options": [
-        "/tf is for images and /tf_static is for services",
-        "/tf carries changing transforms; /tf_static carries transforms that do not change",
-        "/tf is only for Gazebo",
-        "There is no difference"
+        "2.56 kN",
+        "1.28 kN",
+        "3.20 kN",
+        "2.08 kN"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Friction ellipse: maximum F_C = 3 kN and F_T / F_T,max = 0.8. Available F_C is:",
+      "options": [
+        "0.6 kN",
+        "2.4 kN",
+        "1.8 kN",
+        "1.08 kN"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "As slip angle grows large (about 15°), self-aligning torque:",
+      "options": [
+        "keeps rising linearly",
+        "falls and may become negative",
+        "stays at its peak",
+        "equals μW"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A robot model appears in RViz2 but its movable joints do not update. What should be checked?",
+      "question": "At a fixed load, increasing inflation pressure makes self-aligning torque:",
       "options": [
-        "Whether the visual material is blue",
-        "Whether the workspace has a README",
-        "Whether valid joint states are being published and received",
-        "Whether the camera has autofocus"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which tool is primarily used to visualize robot models, TF frames, and sensor data?",
-      "options": [
-        "rclpy",
-        "colcon",
-        "RViz2",
-        "ros2 bag"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which tool is intended to simulate robot-environment interaction with physics?",
-      "options": [
-        "rqt_graph",
-        "RViz2",
-        "Gazebo",
-        "ros2 interface"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What is the role of ros_gz_bridge in a ROS 2 and Gazebo setup?",
-      "options": [
-        "Translate selected messages between ROS 2 and Gazebo Transport",
-        "Create URDF joint limits",
-        "Generate DH parameters",
-        "Convert Python nodes into C++"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "A robot moves in Gazebo, but RViz2 remains still. Which explanation is most plausible?",
-      "options": [
-        "Gazebo cannot publish joint data",
-        "RViz2 automatically disables all movable joints",
-        "The joint-state data used by RViz2 is not being updated or connected",
-        "The robot has no collision geometry"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What is the main purpose of a JointTrajectory message?",
-      "options": [
-        "Describe a TF tree",
-        "Report a detected face",
-        "Publish a camera image",
-        "Specify desired motion for one or more joints over time"
+        "increase, because trail increases",
+        "stay constant",
+        "reverse sign",
+        "decrease, because trail decreases"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "What does the positions array in a JointTrajectoryPoint represent?",
+      "question": "Tire models based on construction and materials that need numerical techniques are:",
       "options": [
-        "Desired positions corresponding to the listed joint names",
-        "The camera's pixel coordinates",
-        "The ROS node IDs",
-        "The link colors"
+        "physical",
+        "empirical",
+        "linear",
+        "analytical"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "Why must the order of values in a trajectory point match the order of joint_names?",
+      "question": "u = 25 m/s, wheel radius 0.32 m, angular speed 70 rad/s. Longitudinal slip is:",
       "options": [
-        "The message has no field names",
-        "Each position is associated with the joint at the same array index",
-        "ROS 2 sorts the joints alphabetically",
-        "Gazebo ignores joint names"
+        "-0.104",
+        "0.116",
+        "0.104",
+        "-0.116"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "u = 15 m/s, wheel radius 0.3 m, angular speed 60 rad/s. Longitudinal slip is:",
+      "options": [
+        "0.167",
+        "-0.167",
+        "0.200",
+        "-0.200"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "A trajectory point has time_from_start equal to 2 seconds. What does this mean?",
+      "question": "Longitudinal slip s = 1 corresponds to:",
       "options": [
-        "The joint must move at 2 rad/s",
-        "The simulation runs for two seconds total",
-        "The point is scheduled for two seconds after the trajectory begins",
-        "The action server waits two seconds before accepting a goal"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "A robot's joint values are known. Which method calculates the end-effector pose?",
-      "options": [
-        "Image segmentation",
-        "Trajectory interpolation",
-        "Inverse kinematics",
-        "Forward kinematics"
+        "free rolling",
+        "spinning at rest",
+        "peak traction",
+        "a locked sliding wheel"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "A desired end-effector pose is known. Which method finds suitable joint variables?",
+      "question": "Lateral slip S_y equals:",
       "options": [
-        "Inverse kinematics",
-        "Point cloud filtering",
-        "Forward kinematics",
-        "TF broadcasting"
+        "tan α = V_sy / u",
+        "sin α = V_sx / u",
+        "cos α",
+        "V_sy / (r_w ω) - 1"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "For a serial manipulator, how is the overall base-to-end-effector transform obtained?",
+      "question": "Braking with u = 30 m/s, s = 0.1, slip angle 5°. Slip velocity is about:",
       "options": [
-        "By multiplying the successive link transformation matrices in order",
-        "By averaging the link lengths",
-        "By multiplying only the translation vectors",
-        "By adding all joint angles without regard to axes"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What is the dimension of a homogeneous transform for a 3D rigid-body frame?",
-      "options": [
-        "3 × 3",
-        "6 × 6",
-        "4 × 4",
-        "3 × 4"
+        "3.00 m/s",
+        "2.62 m/s",
+        "3.99 m/s",
+        "5.62 m/s"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which part of a 4 × 4 homogeneous transform represents rotation?",
+      "question": "μ0 = 0.85, As = 0.012 s/m, Vs = 6 m/s. μ is:",
       "options": [
-        "Upper-right 1 × 3 block",
-        "Bottom-right scalar only",
-        "Upper-left 3 × 3 block",
-        "Last row"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "Which part of a homogeneous transform contains the translation vector in the common column-vector convention?",
-      "options": [
-        "First row",
-        "Diagonal",
-        "Last row",
-        "Last column, first three entries"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "What is the homogeneous coordinate of a 3D position point when represented as a column vector?",
-      "options": [
-        "[x, y, z]ᵀ only",
-        "[x, y, z, 0, 0]ᵀ",
-        "[x, y, z, 1]ᵀ",
-        "[1, 1, 1]ᵀ"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "In standard DH notation, which parameter is the variable for a revolute joint?",
-      "options": [
-        "θ",
-        "α",
-        "a",
-        "d"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "In standard DH notation, which parameter is typically the variable for a prismatic joint?",
-      "options": [
-        "a",
-        "d",
-        "θ",
-        "α"
+        "0.850",
+        "0.789",
+        "0.778",
+        "0.911"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In standard DH convention, a is measured along which axis?",
+      "question": "The linear tire model is acceptable up to about:",
       "options": [
-        "The tool's approach axis",
-        "The z-axis of the current frame",
-        "The previous x-axis / common normal",
-        "The global y-axis only"
+        "1°",
+        "10°",
+        "15°",
+        "4°"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "The main purpose of the Dugoff tire model is to:",
+      "options": [
+        "represent combined longitudinal and lateral tire forces in a simplified way",
+        "describe the suspension spring and damper",
+        "compute the vehicle critical speed",
+        "select a tire load index"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the Dugoff model curves, as longitudinal slip increases at a fixed slip angle, the lateral force:",
+      "options": [
+        "increases without limit",
+        "stays exactly constant",
+        "decreases",
+        "is always zero"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "In standard DH convention, α describes which quantity?",
+      "question": "Compared with the Dugoff model, the Magic Formula is:",
       "options": [
-        "Rotation about the current y-axis",
-        "Translation along the previous x-axis",
-        "Rotation about the previous x-axis between consecutive z-axes",
-        "Distance along the current z-axis"
+        "a purely physical finite element model",
+        "an empirical model that can be more accurate when fitted to test data",
+        "a linear model valid only below 4°",
+        "a suspension model"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Compared with measurements, the Dugoff model is notably weak at:",
+      "options": [
+        "zero slip",
+        "low load only",
+        "zero camber",
+        "high longitudinal slip"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "The Magic Formula constants are obtained from:",
+      "options": [
+        "curve fitting to experimental data",
+        "tire material theory",
+        "the friction circle",
+        "the bicycle model"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the Magic Formula, the input variable may be:",
+      "options": [
+        "normal load only",
+        "yaw rate",
+        "slip angle, longitudinal slip or camber angle",
+        "steering torque only"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "What does a robot's reachable workspace describe?",
+      "question": "In the simple nonlinear model F_C = Cs α + A α², A equals:",
       "options": [
-        "All positions occupied by the robot base",
-        "All end-effector positions or poses the robot can attain",
-        "The region in which ROS nodes can communicate",
-        "The area covered by the camera image"
+        "Cs / (2 αp)",
+        "-Cs / (2 αp)",
+        "-Cs / αp²",
+        "-μW / αp"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "An IK solver returns no valid solution for a target. What is one possible reason?",
+      "question": "μ = 0.9, W = 4 kN, Cs = 60 kN/rad. The peak slip angle αp is:",
       "options": [
-        "The target is outside the reachable workspace",
-        "The target is expressed in meters",
-        "The robot has a base_link",
-        "The target uses a quaternion"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What is a kinematic singularity?",
-      "options": [
-        "A configuration where the manipulator loses instantaneous motion capability in one or more directions",
-        "A failure to load a camera image",
-        "A point where all links have equal length",
-        "A ROS node name collision"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Why can more than one IK solution exist for the same end-effector pose?",
-      "options": [
-        "The robot has only one joint",
-        "DH parameters cannot describe orientation",
-        "Forward kinematics is random",
-        "Different joint configurations can place the end effector at the same pose"
+        "0.06 rad",
+        "0.24 rad",
+        "0.03 rad",
+        "0.12 rad"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In Lab 1, what is the custom target message required to contain?",
+      "question": "Simple nonlinear model: μ = 0.9, W = 4 kN, Cs = 60 kN/rad, F_T = 0, α = 0.06 rad. Force magnitude:",
       "options": [
-        "x, y, z and RGB",
-        "image width and height",
-        "joint names and torques",
-        "x, y and yaw"
+        "2.7 kN",
+        "3.6 kN",
+        "1.8 kN",
+        "0.9 kN"
       ],
-      "correctOption": 3,
+      "correctOption": 0,
       "points": 1
     },
     {
-      "question": "What is the role of the goToPose action server in Lab 1?",
+      "question": "If F_T = 0.6 μW, the combined-force factor on F_C is:",
       "options": [
-        "Control a physical servo arm",
-        "Publish camera images",
-        "Drive the turtlesim turtle to a requested x, y, yaw pose",
-        "Create a URDF model"
+        "0.4",
+        "0.64",
+        "0.8",
+        "0.6"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Which built-in turtlesim service clears the drawing from the screen?",
+      "question": "For |α| ≥ αp the signed simple nonlinear model gives F_C =",
       "options": [
-        "/teleport_relative",
-        "/clear",
-        "/kill",
-        "/spawn"
+        "-Cs α",
+        "-sign(α) μW √(1 - (F_T/μW)²)",
+        "+sign(α) μW",
+        "zero"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which built-in turtlesim service can move the turtle to a specified absolute pose?",
+      "question": "In the inverse model, a requested force magnitude above μW √(1 - (F_T/μW)²) is:",
       "options": [
-        "/clear",
-        "/teleport_absolute",
-        "/list_parameters",
-        "/reset_parameters"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The Square action server is required to draw a square. How does it achieve this in Lab 1?",
-      "options": [
-        "By publishing one image",
-        "By making four calls to the goToPose action server",
-        "By changing the turtle's color four times",
-        "By spawning four turtles"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "Why is sequential execution important when the Square action calls goToPose four times?",
-      "options": [
-        "Each corner should be reached before the next movement goal is issued",
-        "It makes the action definition shorter",
-        "It removes the need for feedback",
-        "It prevents the turtle from publishing pose"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Which two speed-related ROS parameters are explicitly required in Lab 1?",
-      "options": [
-        "Maximum linear speed and maximum angular speed",
-        "Maximum joint torque and mass",
-        "Maximum link length and radius",
-        "Maximum image width and height"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "Lab 2 describes the robotic arm structure using which sequence?",
-      "options": [
-        "World → plugin → launch → parameter",
-        "Node → topic → service → action",
-        "Camera → image → box → pixel",
-        "Link → joint → link → joint → end effector"
+        "given by the smaller quadratic root",
+        "given by α = 0",
+        "obtained with negative camber",
+        "not achievable by this model"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In the Lab 2 arm, what is the base link?",
+      "question": "In the inverse quadratic, coefficient a equals:",
       "options": [
-        "The final gripper finger",
-        "The root link fixed to the ground or mounting surface",
-        "The camera optical frame",
-        "The link with the longest joint trajectory"
+        "Cs² / (4 μW)",
+        "-Cs",
+        "Cs / (2 μW)",
+        "4 μW / Cs²"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A planar (no-roll) model is usually adequate up to about:",
+      "options": [
+        "0.1 g",
+        "0.3 g",
+        "0.8 g",
+        "1.0 g"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "What is the end effector in the robotic arm assignment?",
+      "question": "The lecture's bicycle model is approximately valid up to about:",
       "options": [
-        "The ROS 2 computer",
-        "The Gazebo world origin",
-        "The part that interacts with the world, such as the gripper",
-        "The root coordinate frame only"
+        "1 m/s²",
+        "10 m/s²",
+        "4 m/s²",
+        "8 m/s²"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "Why does a URDF link include visual, collision and inertial properties?",
+      "question": "The correct expression for the road-frame velocity dX/dt is:",
       "options": [
-        "They define three separate ROS nodes",
-        "They encode the joint trajectory",
-        "They specify camera calibration",
-        "They describe appearance, collision geometry, and physical mass/inertia respectively"
+        "u sin λ + v cos λ",
+        "u cos λ + v sin λ",
+        "u - v λ",
+        "u cos λ - v sin λ"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "In Lab 2, why are joint commands bridged to a microcontroller?",
+      "question": "u = 20 m/s, v = 1 m/s, λ = 30°. dY/dt is about:",
       "options": [
-        "The microcontroller can generate control signals for the real servo motors",
-        "The microcontroller compiles URDF files",
-        "The microcontroller replaces all ROS interfaces",
-        "The microcontroller renders RViz markers"
+        "10.87 m/s",
+        "16.82 m/s",
+        "17.82 m/s",
+        "9.13 m/s"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "Why may a servo command need conversion from radians to degrees?",
+      "question": "Longitudinal acceleration in the body frame is:",
       "options": [
-        "DH parameters are defined in degrees only",
-        "ROS 2 rejects degree values",
-        "Gazebo uses only degrees",
-        "The servo interface commonly expects an angle in degrees while ROS joint values are commonly in radians"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "What is the purpose of limiting or clamping a commanded servo angle?",
-      "options": [
-        "Increase the number of links",
-        "Prevent commands outside the servo's permitted range",
-        "Remove the need for joint states",
-        "Change the camera frame rate"
+        "du/dt + vr",
+        "du/dt - vr",
+        "dv/dt + ur",
+        "du/dt"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "In Lab 3, what is the first major stage of the autonomous pick-and-place cycle?",
+      "question": "dv/dt = 0.4 m/s², u = 20 m/s, r = 0.15 rad/s. Lateral acceleration is:",
       "options": [
-        "Delete the target pose",
-        "Release the object",
-        "Open the gripper at the drop pose",
-        "Move the end effector to the pick pose"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "After the arm reaches the pick pose, what is the next high-level operation?",
-      "options": [
-        "Publish an annotated image",
-        "Move immediately to the home pose",
-        "Reset the TF tree",
-        "Close the gripper to grip the object"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "What does FK provide to the Lab 3 action server during motion?",
-      "options": [
-        "The current end-effector pose, which can be used to calculate distance to the target",
-        "The image bounding box",
-        "The servo's electrical resistance",
-        "The camera exposure"
-      ],
-      "correctOption": 0,
-      "points": 1
-    },
-    {
-      "question": "What can the action server use as feedback during the pick-and-place movement?",
-      "options": [
-        "The color of the Gazebo background",
-        "The computer's RAM usage",
-        "Remaining distance to the target",
-        "The URDF file contents"
+        "0.40 m/s²",
+        "2.60 m/s²",
+        "3.40 m/s²",
+        "3.00 m/s²"
       ],
       "correctOption": 2,
       "points": 1
     },
     {
-      "question": "In Lab 4, what does the Image Publisher Node publish?",
+      "question": "du/dt = 2 m/s², v = 0.5 m/s, r = 0.3 rad/s. Longitudinal acceleration is:",
       "options": [
-        "Bounding boxes only",
-        "TF transforms for the gripper",
-        "Joint trajectories",
-        "Frames from a video file or webcam to an image topic"
+        "2.15 m/s²",
+        "2.00 m/s²",
+        "1.50 m/s²",
+        "1.85 m/s²"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Which topic is the expected input image topic in Lab 4?",
+      "question": "The longitudinal velocity of wheel 1 in the four-wheel model is:",
       "options": [
-        "/image_raw",
-        "/raw_detection",
-        "/joint_states",
-        "/image_with_detection"
+        "u - r tf/2",
+        "u + a r",
+        "v - b r",
+        "u - a r"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "Which topic carries the annotated output image?",
+      "question": "The lateral velocity at the rear wheels is:",
       "options": [
-        "/raw_detection",
-        "/image_with_detection",
-        "/joint_states",
-        "/tf_static"
+        "v + ar",
+        "u - br",
+        "v - br",
+        "v + br"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In the bicycle model, the front axle force F_yf equals:",
+      "options": [
+        "F_y1",
+        "2 F_y1",
+        "4 F_y1",
+        "F_y1 + F_y3"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "Which topic carries structured bounding-box detection data?",
+      "question": "α = -0.01 rad, a = 1.2 m, r = 0.2 rad/s, V = 20 m/s, δ = 0.03 rad. Front slip angle is:",
       "options": [
-        "/image_raw",
-        "/image_with_detection",
-        "/raw_detection",
-        "/cmd_vel"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "What are the required fields in BBox.msg?",
-      "options": [
-        "float64 x, y, w, h",
-        "int32 id, string name",
-        "float32 r, g, b",
-        "geometry_msgs/Pose only"
+        "-0.028 rad",
+        "0.032 rad",
+        "-0.052 rad",
+        "-0.002 rad"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "What do w and h represent in the BBox message?",
+      "question": "Bicycle model: front slip angle -0.028 rad and Cf = 55 kN/rad per tire. Front axle force is:",
       "options": [
-        "Bounding-box width and height",
-        "Image encoding and frame rate",
-        "World-frame position and heading",
-        "Angular velocity and acceleration"
+        "-3080 N",
+        "1540 N",
+        "-1540 N",
+        "3080 N"
       ],
-      "correctOption": 0,
+      "correctOption": 3,
       "points": 1
     },
     {
-      "question": "Why might the Lab 4 node publish a BBox array rather than a single BBox?",
+      "question": "The yaw moment equation of the bicycle model is:",
       "options": [
-        "An image can contain only one pixel",
-        "One image can contain multiple detected objects",
-        "ROS 2 topics cannot publish single messages",
-        "The array converts 2D boxes into 3D poses automatically"
+        "Iz dr/dt = a F_yf + b F_yr",
+        "Iz dr/dt = a F_yf - b F_yr",
+        "Iz dr/dt = b F_yf - a F_yr",
+        "Iz dr/dt = F_yf + F_yr"
       ],
       "correctOption": 1,
       "points": 1
     },
     {
-      "question": "The image publisher is active, but the detection node receives no frames. What should you verify first?",
+      "question": "The two states of the linear bicycle model are:",
       "options": [
-        "The robot's DH table",
-        "The gripper's joint limits",
-        "The Gazebo world lighting",
-        "The publisher and subscriber topic names and message types match"
+        "u and δ",
+        "X and Y",
+        "λ and u",
+        "α and r"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "A detection node publishes boxes but no annotated image. Which part of its pipeline may be missing?",
+      "question": "The transfer functions α(s)/δ(s) and r(s)/δ(s) share the same:",
       "options": [
-        "The /joint_states publisher",
-        "The URDF inertial block",
-        "The action result definition",
-        "Drawing boxes on the frame and publishing the converted output image"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "You want to inspect the annotated camera stream without opening a custom GUI. Which tool is suitable?",
-      "options": [
-        "colcon build",
-        "rqt_image_view",
-        "ros2 param list",
-        "tf2_echo only"
-      ],
-      "correctOption": 1,
-      "points": 1
-    },
-    {
-      "question": "The BBox coordinates appear incorrect after resizing an image. What should the detection node do?",
-      "options": [
-        "Publish the boxes on /tf_static",
-        "Change all coordinates to joint angles",
-        "Convert width and height to quaternion values",
-        "Use coordinates consistent with the image dimensions and account for scaling"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "An action client sends a goal but sees no progress until completion. Which server behavior is likely missing?",
-      "options": [
-        "Publishing the URDF",
-        "Changing the Fixed Frame",
-        "Creating a second node namespace",
-        "Publishing feedback during execution"
-      ],
-      "correctOption": 3,
-      "points": 1
-    },
-    {
-      "question": "A Square action stops after the first corner. Which logic should be checked?",
-      "options": [
-        "Whether /image_raw is available",
-        "Whether the robot has collision geometry",
-        "Whether the server waits for and handles each goToPose result before continuing",
-        "Whether the camera uses RGB"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "A turtle turns the wrong direction while approaching the target. Which calculation is especially important to inspect?",
-      "options": [
-        "Image encoding",
-        "URDF visual material",
-        "Yaw error and its normalization to an appropriate angular range",
-        "Bounding-box width"
-      ],
-      "correctOption": 2,
-      "points": 1
-    },
-    {
-      "question": "The turtle overshoots a target pose. Which control adjustment is most directly relevant?",
-      "options": [
-        "Reduce or regulate linear speed as the remaining distance decreases",
-        "Change the custom message package name",
-        "Increase image resolution",
-        "Disable the pose topic"
+        "denominator",
+        "numerator",
+        "steady gain",
+        "numerator time constant"
       ],
       "correctOption": 0,
       "points": 1
     },
     {
-      "question": "The robot arm reaches the correct joint values in simulation but the real servo does not move as expected. Which issue is plausible?",
+      "question": "For s² + 2Ms + N² = 0 with M > 0, N² < 0 means:",
       "options": [
-        "The camera image topic name",
-        "The BBox array length",
-        "The RViz Fixed Frame color",
-        "Unit conversion, servo limits, or microcontroller command mapping"
+        "stable oscillation",
+        "stable, no oscillation",
+        "divergence without oscillation",
+        "sustained oscillation"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A system has characteristic equation s² + 6s + 25 = 0. The response is:",
+      "options": [
+        "unstable oscillatory",
+        "stable oscillatory",
+        "stable nonoscillatory",
+        "unstable nonoscillatory"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "The roots of s² + 6s + 25 = 0 are:",
+      "options": [
+        "3 ± 4j",
+        "-6 ± 5j",
+        "-4 ± 3j",
+        "-3 ± 4j"
       ],
       "correctOption": 3,
       "points": 1
     },
     {
-      "question": "A real servo arm jitters when receiving trajectory commands. What is a useful system-level check?",
+      "question": "A finite critical speed exists only if:",
       "options": [
-        "Change the /image_with_detection topic",
-        "Verify command timing, update rate, and the mapping from joint values to servo commands",
-        "Remove the inertial element from every link",
-        "Use a different RViz background"
+        "a Cf > b Cr",
+        "a Cf < b Cr",
+        "a Cf = b Cr",
+        "a = b"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "m = 1600 kg, a = 1.4 m, b = 1.2 m, Cf = 60 kN/rad, Cr = 50 kN/rad (per tire). Critical speed is about:",
+      "options": [
+        "14.3 m/s",
+        "28.5 m/s",
+        "20.2 m/s",
+        "40.4 m/s"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The stability factor A is defined as:",
+      "options": [
+        "m(aCf - bCr) / (2L²CfCr)",
+        "m(bCr - aCf) / (2L²CfCr)",
+        "m(bCr - aCf) / (L CfCr)",
+        "(bCr - aCf) / (2mL²)"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "m = 1400 kg, a = 1.2 m, b = 1.4 m, Cf = 50 kN/rad, Cr = 55 kN/rad. The stability factor is about (s²/m²):",
+      "options": [
+        "6.4 × 10^-4",
+        "-6.4 × 10^-4",
+        "1.3 × 10^-3",
+        "3.2 × 10^-4"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "m = 1400 kg, a = 1.2 m, b = 1.4 m, Cf = 50 kN/rad, Cr = 55 kN/rad, V = 22 m/s, δ = 0.03 rad. Steady yaw rate is about:",
+      "options": [
+        "0.254 rad/s",
+        "0.333 rad/s",
+        "0.127 rad/s",
+        "0.194 rad/s"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A car at V = 22 m/s has steady yaw rate 0.194 rad/s. The turning radius is about:",
+      "options": [
+        "86.7 m",
+        "113.5 m",
+        "66.2 m",
+        "173 m"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A stability factor A < 0 indicates:",
+      "options": [
+        "understeer",
+        "neutral steer",
+        "oversteer",
+        "zero sideslip"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Neutral steer, L = 2.6 m, δ = 0.05 rad. Turning radius is:",
+      "options": [
+        "52 m",
+        "13 m",
+        "0.13 m",
+        "dependent on speed"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "For an understeering car at constant steering angle, as speed rises the radius:",
+      "options": [
+        "decreases",
+        "stays constant",
+        "becomes zero at the critical speed",
+        "increases"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "To hold a constant radius, an oversteering car needs a steering angle that, as speed rises:",
+      "options": [
+        "increases",
+        "decreases",
+        "is constant",
+        "always equals L/ρ"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "The yaw rate of an understeering car versus speed:",
+      "options": [
+        "is proportional to V",
+        "grows without limit at Vc",
+        "rises to a maximum then decreases",
+        "is always zero"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.5 m, Cr = 48 kN/rad. Steady sideslip is zero at a speed of about:",
+      "options": [
+        "11.6 m/s",
+        "16.4 m/s",
+        "23.2 m/s",
+        "18.4 m/s"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Steady-state sideslip in terms of turning radius ρ is:",
+      "options": [
+        "[b - maV²/(2LCr)] / ρ",
+        "[a - mbV²/(2LCf)] / ρ",
+        "b/ρ + maV²/(2LCr)",
+        "ρ / [b - maV²/(2LCr)]"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In steady state, the time constants Tr and TB affect:",
+      "options": [
+        "the gains GR and GB",
+        "only the transient, not the steady values",
+        "the critical speed",
+        "the stability factor"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Static load on each front tire is:",
+      "options": [
+        "6240 N",
+        "2880 N",
+        "3000 N",
+        "3120 N"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "m = 1200 kg, a = 1.2 m, b = 1.3 m, g = 10 m/s². Braking shifts 80 kg per tire in pitch and cornering shifts 120 kg per tire in roll. Front outer tire load is:",
+      "options": [
+        "5120 N",
+        "2720 N",
+        "3520 N",
+        "1120 N"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "During acceleration, load transfers:",
+      "options": [
+        "rear to front",
+        "front to rear",
+        "outer to inner",
+        "nowhere"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For fixed Cr and V, a car with a Cf > b Cr is stable only if:",
+      "options": [
+        "V > Vc",
+        "V = Vc",
+        "V < Vc",
+        "A > 0"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which is a primary suspension function?",
+      "options": [
+        "Vertical compliance so wheels follow an uneven road",
+        "Producing engine torque",
+        "Setting the gear ratio",
+        "Reducing rim diameter"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "For handling, the suspension should:",
+      "options": [
+        "maximize load variation",
+        "keep tire contact with minimal load variation and resist roll",
+        "remove all compliance",
+        "maximize body roll"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which part mainly determines the wheel kinematics relative to the chassis?",
+      "options": [
+        "Rubber bushing",
+        "Shock absorber oil",
+        "Control arms",
+        "Tire tread"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The part on which the wheel, braking and steering systems are installed is the:",
+      "options": [
+        "control arm",
+        "ball joint",
+        "bushing",
+        "knuckle"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which belongs to the unsprung mass?",
+      "options": [
+        "Control arms",
+        "Engine",
+        "Chassis",
+        "Passengers"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the quarter-car model, Kt represents:",
+      "options": [
+        "suspension damping",
+        "tire stiffness",
+        "suspension spring",
+        "anti-roll bar"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "The damping value of a passive damper is set by the:",
+      "options": [
+        "spring preload",
+        "oil color",
+        "total orifice area in the piston",
+        "ECU command"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A semi-active damper can:",
+      "options": [
+        "generate external force",
+        "only dissipate at a constant rate",
+        "replace the spring",
+        "dissipate energy at a variable rate"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Spring + passive damper + force generator is called:",
+      "options": [
+        "slow active",
+        "semi-active",
+        "active",
+        "fully active"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A fully active suspension consists of:",
+      "options": [
+        "spring and damper",
+        "force generation device only",
+        "adjustable damper only",
+        "spring and force device"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "MR dampers work by changing fluid viscosity with:",
+      "options": [
+        "an electric field",
+        "temperature",
+        "a magnetic field",
+        "orifice size"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The electrohydraulic technology changes damping by:",
+      "options": [
+        "magnetizing the fluid",
+        "solenoid valves that change orifice size",
+        "changing spring length",
+        "changing tire pressure"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which is an extra component of an active adaptive suspension compared with semi-active?",
+      "options": [
+        "ECU",
+        "Sensor",
+        "Damper",
+        "Actuator"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "An electronically controlled suspension can provide:",
+      "options": [
+        "firm feel when cornering and soft ride when cruising",
+        "soft ride only",
+        "firm ride only",
+        "no change in body roll"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Compared with hydraulic actuation, pneumatic actuation is:",
+      "options": [
+        "costlier and more precise",
+        "identical",
+        "cheaper but harder to control due to springing",
+        "unable to produce force"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In the bumpy-road plots, the active system compared with passive shows:",
+      "options": [
+        "higher acceleration peaks",
+        "lower sprung-mass acceleration and suspension travel peaks",
+        "no difference",
+        "lower acceleration but larger travel peaks"
       ],
       "correctOption": 1,
       "points": 1

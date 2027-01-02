@@ -4,7 +4,12 @@ const template = {
   questions: [
     {
       question: "What does PLC stand for?",
-      options: ["Programmable Logic Controller", "Power Line Control", "Process Loop Counter", "Pulse Level Circuit"],
+      options: [
+        "Programmable Logic Controller",
+        "Power Line Control",
+        "Process Loop Counter",
+        "Pulse Level Circuit",
+      ],
       correctOption: 0,
       points: 1,
     },
@@ -26,11 +31,8 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
   const fileRead = useRef(0);
 
   const options = [
-    { value: "db1", label: "MODEL1_Chatgpt" },
-    { value: "db2", label: "MODEL2_Chatgpt" },
-    { value: "db3", label: "MODEL3_Claude" },
-    { value: "db4", label: "MODEL4_Claude" },
-    { value: "db5", label: "final_lab_2024" }
+    { value: "db1", label: "MODEL1_Claude_Vehicle" },
+    { value: "db2", label: "MODEL2_Claude_Vehicle" },
   ];
 
   const times = [30, 60, 90, 120];
@@ -75,22 +77,35 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
         !data.questions.every(
           (q) =>
             q &&
-            typeof q.question === "string" && q.question.trim() &&
-            Array.isArray(q.options) && q.options.length >= 2 &&
-            q.options.every((option) => typeof option === "string" && option.trim()) &&
-            Number.isInteger(q.correctOption) && q.correctOption >= 0 && q.correctOption < q.options.length &&
-            Number.isFinite(q.points)
+            typeof q.question === "string" &&
+            q.question.trim() &&
+            Array.isArray(q.options) &&
+            q.options.length >= 2 &&
+            q.options.every(
+              (option) => typeof option === "string" && option.trim(),
+            ) &&
+            Number.isInteger(q.correctOption) &&
+            q.correctOption >= 0 &&
+            q.correctOption < q.options.length &&
+            Number.isFinite(q.points),
         )
-      ) throw new Error();
+      )
+        throw new Error();
       setSelectError(false);
-      dispatch({ type: "upload", payload: { name: file.name, questions: data.questions } });
+      dispatch({
+        type: "upload",
+        payload: { name: file.name, questions: data.questions },
+      });
     } catch {
-      if (read === fileRead.current) setFileError("Invalid exam file. Check the file format.");
+      if (read === fileRead.current)
+        setFileError("Invalid exam file. Check the file format.");
     }
   };
 
   const downloadTemplate = () => {
-    const file = new Blob([JSON.stringify(template, null, 2)], { type: "application/json" });
+    const file = new Blob([JSON.stringify(template, null, 2)], {
+      type: "application/json",
+    });
     const url = URL.createObjectURL(file);
     const link = document.createElement("a");
     link.href = url;
@@ -121,14 +136,19 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
     <div className="start">
       <div className="exam-select">
         <div className="exam-row">
-          <div className={`custom-dropdown ${selectError ? "dropdown-error" : ""}`} ref={dropdownRef}>
+          <div
+            className={`custom-dropdown ${selectError ? "dropdown-error" : ""}`}
+            ref={dropdownRef}
+          >
             <button
               className="dropdown-button"
               onClick={() => setIsOpen(!isOpen)}
               type="button"
             >
               <span className="dropdown-label">{selectedOption.label}</span>
-              <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>▼</span>
+              <span className={`dropdown-arrow ${isOpen ? "open" : ""}`}>
+                ▼
+              </span>
             </button>
 
             {isOpen && (
@@ -149,7 +169,13 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
             )}
           </div>
 
-          <input ref={fileRef} type="file" accept=".json,application/json" hidden onChange={handleUpload} />
+          <input
+            ref={fileRef}
+            type="file"
+            accept=".json,application/json"
+            hidden
+            onChange={handleUpload}
+          />
           <button
             className="exam-icon"
             type="button"
@@ -157,7 +183,15 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
             aria-label="Upload exam"
             onClick={() => fileRef.current.click()}
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
               <path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4" />
             </svg>
           </button>
@@ -172,15 +206,26 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
             ?
           </button>
         </div>
-        {selectError && <p className="select-error">Please select an exam first</p>}
+        {selectError && (
+          <p className="select-error">Please select an exam first</p>
+        )}
         <div className="upload-exam">
           {upload && <p className="file-name">{upload.name}</p>}
           {fileError && <p className="select-error">{fileError}</p>}
           {showFormat && (
             <div className="file-format">
-              <p>Use a questions array with question text, options, correctOption and points. correctOption starts from 0.</p>
+              <p>
+                Use a questions array with question text, options, correctOption
+                and points. correctOption starts from 0.
+              </p>
               <pre>{JSON.stringify(template, null, 2)}</pre>
-              <button className="time-btn" type="button" onClick={downloadTemplate}>Download template</button>
+              <button
+                className="time-btn"
+                type="button"
+                onClick={downloadTemplate}
+              >
+                Download template
+              </button>
             </div>
           )}
         </div>
@@ -204,7 +249,9 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
           <input
             type="checkbox"
             checked={showAnswers}
-            onChange={(event) => dispatch({ type: "showAnswers", payload: event.target.checked })}
+            onChange={(event) =>
+              dispatch({ type: "showAnswers", payload: event.target.checked })
+            }
           />
           Hide correct answers during the quiz
         </label>
@@ -213,18 +260,19 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
             <input
               type="checkbox"
               checked={changeAnswer}
-              onChange={(event) => dispatch({ type: "changeAnswer", payload: event.target.checked })}
+              onChange={(event) =>
+                dispatch({
+                  type: "changeAnswer",
+                  payload: event.target.checked,
+                })
+              }
             />
             Allow changing my answer
           </label>
         )}
       </div>
 
-      <button
-        className="btn"
-        onClick={handleStart}
-        type="button"
-      >
+      <button className="btn" onClick={handleStart} type="button">
         lets start
       </button>
     </div>
