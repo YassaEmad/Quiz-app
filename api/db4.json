@@ -1,0 +1,1214 @@
+{
+  "questions": [
+    {
+      "question": "If aCf equals bCr, what happens to the A-based critical-speed condition?",
+      "options": [
+        "No finite critical speed is predicted",
+        "Critical speed is zero",
+        "The vehicle must diverge at any speed",
+        "Critical speed is always 1 m/s"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A simple nonlinear tire at F_T=0 has μ=0.9, W=4400 N and produces |F_C|=1569.886 N at |α|=0.031 rad on the rising branch. Find C_s.",
+      "options": [
+        "50641.5 N/rad",
+        "114000 N/rad",
+        "28500 N/rad",
+        "57000 N/rad"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What limits the usefulness of the simple bicycle approximation in the lecture?",
+      "options": [
+        "A constant steering input alone",
+        "Knowing the wheelbase",
+        "Large lateral acceleration and roll",
+        "Having a positive vehicle mass"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What does the imaginary part of a complex characteristic root describe?",
+      "options": [
+        "Steady steering angle",
+        "Static tire load",
+        "Oscillation frequency",
+        "The sign of normal force"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A tire has the same slip angle in two tests, but the second includes tractive effort. What happens to the lateral force capacity?",
+      "options": [
+        "It increases without limit",
+        "It is reduced",
+        "It becomes equal to normal load",
+        "It is always unchanged"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which pairing correctly separates an output from a driver input?",
+      "options": [
+        "Steering wheel output and road roughness input",
+        "Brake pedal output and position input",
+        "Road surface output and velocity input",
+        "Acceleration output and brake pedal input"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Two oversteering vehicles have identical geometry and tire stiffnesses. Vehicle 2 has four times the mass of vehicle 1. What is V_c2/V_c1?",
+      "options": [
+        "0.25",
+        "0.5",
+        "2",
+        "4"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A tire has u=18 m/s and V_sy=2.4 m/s. Find the slip-angle magnitude in degrees.",
+      "options": [
+        "0.133 degrees",
+        "7.595 degrees",
+        "15.279 degrees",
+        "82.405 degrees"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which set constitutes the main elements of passive suspension?",
+      "options": [
+        "Solenoid, battery and computer only",
+        "Tire, steering wheel and engine",
+        "Elastic element, damper and mechanical linkage",
+        "ECU, actuator and sensor only"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why is pneumatic force control more difficult in the lecture's comparison?",
+      "options": [
+        "It has no force response",
+        "The air introduces a springing effect",
+        "It has no compressible medium",
+        "It is always more costly than hydraulic actuation"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For a steering step, which feature of the response is associated with a time constant?",
+      "options": [
+        "The tire's nominal width",
+        "Only the final gain",
+        "The static axle weight",
+        "The transient approach to steady state"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A technician knows nominal section width and aspect ratio. Which dimension can be calculated from their product?",
+      "options": [
+        "Nominal rim diameter",
+        "Nominal section height",
+        "Speed symbol",
+        "Load index"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "If M is positive and M² exceeds N² while N² is positive, what type of roots results?",
+      "options": [
+        "Two positive real roots",
+        "One positive and one negative root",
+        "A growing complex pair",
+        "Two negative real roots"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A car has a=1.4 m, b=1.6 m and C_r=62000 N/rad per tire. What C_f gives neutral steer?",
+      "options": [
+        "62000 N/rad",
+        "54250 N/rad",
+        "70857.1 N/rad",
+        "141714.3 N/rad"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What distinguishes the Magic Formula from a purely physical tire model?",
+      "options": [
+        "It requires a detailed material mesh",
+        "It contains no adjustable coefficients",
+        "It is determined solely by vehicle mass",
+        "Its coefficients are obtained by fitting experimental data"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A braking wheel has u=27 m/s, s=0.18 and r_w=0.33 m. What is ω?",
+      "options": [
+        "14.727 rad/s",
+        "96.545 rad/s",
+        "81.818 rad/s",
+        "67.091 rad/s"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What is the rear steering assumption in the lecture's standard bicycle model?",
+      "options": [
+        "Equal rear and front steering",
+        "Rear steering twice front steering",
+        "Zero rear steering",
+        "An unspecified steering angle at each rear tire"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "For the bicycle model m=1450 kg, a=1.8 m, b=1.1 m, V=32 m/s and C_r=59000 N/rad per tire. What is the finite upper bound on C_f for asymptotic stability?",
+      "options": [
+        "36055.6 N/rad",
+        "57350.4 N/rad",
+        "114700.7 N/rad",
+        "28675.2 N/rad"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In the Magic Formula, what may the independent variable represent?",
+      "options": [
+        "Only wheelbase",
+        "Only vehicle mass",
+        "Only tire normal load in every formulation",
+        "A slip quantity or camber"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "For an understeering car with A=0.0012 s²/m² and fixed nonzero steer, at what speed does the linear model predict maximum steady yaw rate?",
+      "options": [
+        "14.434 m/s",
+        "57.735 m/s",
+        "28.868 m/s",
+        "833.333 m/s"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A vehicle is tested for acceleration on a grade, constant-speed travel and fuel use over a driving cycle. Which report heading covers all three?",
+      "options": [
+        "Performance",
+        "Passive safety",
+        "Handling",
+        "Ride"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A tire is tilted outward at the top. Which camber sign is used in the lecture?",
+      "options": [
+        "Negative",
+        "Depends only on braking slip",
+        "Always zero",
+        "Positive"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which assembly carries the wheel and braking and steering systems?",
+      "options": [
+        "Road spring alone",
+        "Knuckle",
+        "Rubber bushing",
+        "Spring seat alone"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A team removes road roughness but retains steering commands. Which simplified study does this support?",
+      "options": [
+        "Ride with road excitation",
+        "Handling on a flat road",
+        "A fuel-only test with no steering",
+        "Passive crash protection"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which quantities are sufficient for the steady yaw gain once A is known?",
+      "options": [
+        "Speed and wheelbase",
+        "Only sideslip and acceleration",
+        "Only yaw inertia and damping",
+        "Only tire pressure and mass"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A car has L=2.9 m and A=0.0011 s²/m². What is the ratio of its steady yaw gain at 21 m/s to the neutral-steer gain at the same speed?",
+      "options": [
+        "0.6734",
+        "1.4851",
+        "0.1381",
+        "1.3467"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A laboratory studies response to steering and wind while assuming a flat road. Which two effects have been retained?",
+      "options": [
+        "Directional commands and environmental inputs",
+        "Only vertical road motion and passenger vibration",
+        "Only road roughness and fuel consumption",
+        "Only crash impact and seat belt tension"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A car has A=-0.0007 s²/m². At fixed steering, what is the steady radius at 22 m/s divided by the radius at 10 m/s?",
+      "options": [
+        "0.711",
+        "1.4065",
+        "1",
+        "2.2"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "In the basic cornering description, which direction is the cornering force relative to the tire plane?",
+      "options": [
+        "At right angles to the tire plane",
+        "Along the wheel axle only during braking",
+        "Parallel to the tire plane",
+        "Always vertical"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "An engineer wants to isolate vertical vibration from the driver's steering and pedal commands. Which input should remain in the simplified ride study?",
+      "options": [
+        "Brake pedal command",
+        "Accelerator pedal position",
+        "Steering wheel angle",
+        "Road irregularities"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A tire must sustain F_T=1800 N and F_C=2400 N with W=4000 N. What minimum μ satisfies the friction-circle limit?",
+      "options": [
+        "1.05",
+        "0.6",
+        "0.45",
+        "0.75"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A tire designer wants soft ride and directional stability to be provided by different parts of the carcass. Which construction follows this idea?",
+      "options": [
+        "A solid wheel without pneumatic construction",
+        "Radial ply",
+        "A tire without a carcass",
+        "A single set of purely circumferential cords"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A measured cornering-force curve is being approximated locally by a straight line. At which point is cornering stiffness defined?",
+      "options": [
+        "At zero slip angle",
+        "At 90° slip only",
+        "At the rim diameter",
+        "At maximum normal load only"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A front axle develops F_yf=2080 N at α_f=-0.02 rad. Assuming the lecture's linear model, find per-tire C_f.",
+      "options": [
+        "-52000 N/rad",
+        "104000 N/rad",
+        "52000 N/rad",
+        "26000 N/rad"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What assumption makes the friction circle a special case of the ellipse?",
+      "options": [
+        "Zero coefficient of friction",
+        "Equal maximum longitudinal and lateral forces",
+        "Different tire radii at each wheel",
+        "Zero slip angle at all times"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which sign of bCr minus aCf corresponds to understeer?",
+      "options": [
+        "Positive",
+        "Zero",
+        "Negative",
+        "It is unrelated to A"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A tire has overall nominal diameter 646.6 mm, section width 220 mm and aspect ratio 63%. What is the nominal rim diameter in inches? Use 25.4 mm/in.",
+      "options": [
+        "8.134 in",
+        "20 in",
+        "14.543 in",
+        "25.457 in"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A rear axle has C_r=59000 N/rad per tire and signed axle force F_yr=-1416 N. Find its slip angle in the linear bicycle model.",
+      "options": [
+        "-0.012 rad",
+        "-0.024 rad",
+        "0.012 rad",
+        "0.024 rad"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "What ride behavior can electronically controlled suspension provide during cruising?",
+      "options": [
+        "Always maximum firmness",
+        "No suspension travel under any condition",
+        "A fixed increase in vehicle mass",
+        "A softer ride"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which field acts on electrorheological fluid?",
+      "options": [
+        "Road profile alone",
+        "A constant gravitational field",
+        "Electric field",
+        "Magnetic field"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A sidewall contains DOT identification and treadwear, traction and temperature grades. Which item is the identification marking?",
+      "options": [
+        "Treadwear",
+        "Temperature",
+        "DOT",
+        "Traction"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A car has m=1470 kg, a=1.2 m and b=1.7 m. Its steady sideslip is zero at 20 m/s with nonzero steering and a finite denominator. What rear per-tire stiffness C_r is implied?",
+      "options": [
+        "143123.7 N/rad",
+        "35780.9 N/rad",
+        "143620.7 N/rad",
+        "71561.9 N/rad"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A rolling tire transmits the vehicle load from the wheel to the road. What other function is explicitly assigned to it?",
+      "options": [
+        "Measure vehicle heading",
+        "Provide traction on the surface",
+        "Generate suspension actuator force",
+        "Store crash energy"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Two tires follow the simple nonlinear model with μ=0.85, C_s=52000 N/rad and α=-0.07 rad. Their loads are 3200 and 4800 N and their longitudinal forces are 500 and 1100 N. Find the total signed lateral force.",
+      "options": [
+        "-5104.3 N",
+        "-342.5 N",
+        "5446.8 N",
+        "5104.3 N"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A car has m=1500 kg, a=1.2 m, b=1.6 m, C_r=60000 N/rad per tire and V=19 m/s. If α_ss=-0.0036297 rad, find the steady radius using the small-angle model.",
+      "options": [
+        "92 m",
+        "0 m",
+        "184 m",
+        "46 m"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A braking tire has u=22 m/s, α=5° and V_s=4.3 m/s. Find the longitudinal slip-speed magnitude.",
+      "options": [
+        "6.225 m/s",
+        "4.3 m/s",
+        "3.845 m/s",
+        "2.375 m/s"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A simple nonlinear tire has C_s=56000 N/rad, μ=0.8 and peak slip magnitude 0.14 rad with no traction. Find W.",
+      "options": [
+        "4900 N",
+        "3136 N",
+        "250000 N",
+        "9800 N"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A simple nonlinear tire is saturated laterally and must deliver |F_C|=2500 N while |F_T|=1400 N. For μ=0.8, find the minimum normal load.",
+      "options": [
+        "3581.6 N",
+        "1750 N",
+        "3125 N",
+        "4875 N"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A linear bicycle model reaches its stability boundary at V_c=28 m/s. What stability factor A is implied?",
+      "options": [
+        "-784 s²/m²",
+        "-0.00127551 s²/m²",
+        "-0.00255102 s²/m²",
+        "0.00127551 s²/m²"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For the bicycle model m=1420 kg, a=1.2 m, b=1.6 m, V=25 m/s and C_f=58000 N/rad per tire. What is the lower bound on C_r for asymptotic stability?",
+      "options": [
+        "13258.6 N/rad",
+        "43500 N/rad",
+        "53034.2 N/rad",
+        "26517.1 N/rad"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "In the lecture's friction approximation, what happens to μ as slip speed increases when A_s is positive?",
+      "options": [
+        "It decreases",
+        "It becomes equal to W",
+        "It is always zero",
+        "It increases linearly"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A tire test varies normal load and slip angle while camber and traction are held at zero. Which pair is varied?",
+      "options": [
+        "Only steering wheel diameter",
+        "Camber and traction",
+        "Normal load and slip angle",
+        "Rim size and tire material"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Why does the axle force contain a factor of two in the bicycle model?",
+      "options": [
+        "Two independent vehicles are modeled",
+        "Two tires contribute at each axle",
+        "The force is measured in two unit systems",
+        "The steering angle is doubled"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What condition makes the steady sideslip numerator test meaningful?",
+      "options": [
+        "A zero denominator",
+        "Zero steering in every case",
+        "A finite nonzero steady-state denominator",
+        "Negative normal load"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A driver adjusts steering after observing the vehicle's motion. Which connection closes the man–vehicle loop?",
+      "options": [
+        "Tire dimensions returning to the brake pedal",
+        "Road roughness returning to the rim",
+        "Vehicle mass returning to the road",
+        "Vehicle motion outputs returning to the driver"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "What condition fixes the peak in the simple nonlinear quadratic model?",
+      "options": [
+        "The wheel stops rotating",
+        "The normal load becomes zero",
+        "The slip angle equals the rim diameter",
+        "The derivative of force with respect to slip angle is zero"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A driven wheel has s=-0.12, r_w=0.31 m and ω=72 rad/s. Using the driving slip convention, find u.",
+      "options": [
+        "25.364 m/s",
+        "24.998 m/s",
+        "19.642 m/s",
+        "-2.678 m/s"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "When testing unforced stability of the bicycle model, what input condition is used?",
+      "options": [
+        "Zero steering input",
+        "A prescribed road bump",
+        "Maximum braking at every wheel",
+        "An increasing steering ramp"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A cross-ply design uses cords inclined to the circumferential line. Which value is cited for racing tires?",
+      "options": [
+        "About 25°",
+        "About 90°",
+        "About 120°",
+        "About 0°"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "The lecture groups high-speed vehicles into ground and fluid vehicles. Which group contains the road vehicles studied in this course?",
+      "options": [
+        "Neither group",
+        "Ground vehicles",
+        "Both groups equally in this course",
+        "Fluid vehicles"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Two tire references assign opposite signs to cornering stiffness. How can the same physical lateral force be represented?",
+      "options": [
+        "Reverse the wheel radius",
+        "Make normal load negative",
+        "Set friction to zero",
+        "Use an explicit minus sign with positive stiffness"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which arrangement has a spring and force generator without the passive damper in the classification?",
+      "options": [
+        "Slow active suspension",
+        "Active suspension",
+        "Passive suspension",
+        "Semi-active suspension"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A tire specification lists rubber, fabric and wire. Which additional constituent is named in the lecture?",
+      "options": [
+        "Carbon black",
+        "Hydraulic oil",
+        "Brake fluid",
+        "Aluminum only"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which actuator type is described as more accurate but expensive?",
+      "options": [
+        "Passive mechanical linkage",
+        "Hydraulic",
+        "Rubber bushing",
+        "Pneumatic"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which camber is established by vehicle assembly before a maneuver?",
+      "options": [
+        "Slip angle",
+        "Static camber",
+        "Pneumatic trail",
+        "Dynamic camber"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Suspension must react to braking and driving torques. Which other tire forces are mentioned with them?",
+      "options": [
+        "Longitudinal and lateral forces",
+        "Only gravity at the driver",
+        "Only vertical aerodynamic lift",
+        "Only spring preload"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A braking tire has s=0.09, |α|=7° and combined slip speed V_s=3.64 m/s. Find u.",
+      "options": [
+        "0.554 m/s",
+        "29.645 m/s",
+        "40.444 m/s",
+        "23.91 m/s"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A requested lateral force exceeds the maximum available in the inverse simple nonlinear model. What does the model indicate?",
+      "options": [
+        "Zero slip angle",
+        "Two feasible pre-saturation angles",
+        "A unique angle at saturation",
+        "No feasible slip angle"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "An aligning moment has magnitude 63 N m at a pneumatic trail of 28 mm. What lateral force magnitude acts?",
+      "options": [
+        "22500 N",
+        "225 N",
+        "2250 N",
+        "1.8 N"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which situation most justifies including roll in a vehicle model?",
+      "options": [
+        "Reading a tire size code",
+        "Hard cornering with appreciable lateral acceleration",
+        "A stationary vehicle with no disturbance",
+        "Straight running with negligible lateral acceleration"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What additional ability does an active actuator provide?",
+      "options": [
+        "Only support a static tire code",
+        "Only dissipate energy at a fixed rate",
+        "Eliminate the need for sensor information",
+        "Supply force to oppose unwanted motion"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which tire model class fits measured force data with a mathematical expression?",
+      "options": [
+        "Empirical",
+        "Geometric only",
+        "Physical",
+        "Rigid-body kinematic"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the lecture's racing example, which axle is commonly set to the more negative camber?",
+      "options": [
+        "The axle with no tires",
+        "Both must be exactly zero",
+        "Front axle",
+        "Rear axle"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A handling model includes a disturbance that the driver did not command. Which input is consistent with the lecture?",
+      "options": [
+        "Only the steering wheel",
+        "Only the accelerator pedal",
+        "An environmental disturbance",
+        "Only the brake pedal"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Two saturated simple nonlinear tires have μ=0.9, loads 3600 and 4200 N, and longitudinal force magnitudes 1200 and 1700 N respectively. Find the sum of available lateral-force magnitudes.",
+      "options": [
+        "3192.9 N",
+        "4120 N",
+        "7020 N",
+        "6385.7 N"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "For μ=0.88, W=5100 N, C_s=61000 N/rad and |α|=0.046 rad, the simple nonlinear model must retain 80% of its zero-traction lateral force. Find |F_T|.",
+      "options": [
+        "2692.8 N",
+        "3590.4 N",
+        "1893.9 N",
+        "897.6 N"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "At m=1380 kg, a=1.3 m, b=1.5 m, C_f=57000 and C_r=64000 N/rad per tire, calculate the steady sideslip gain G_B at V=19 m/s using the linear bicycle model.",
+      "options": [
+        "-0.09208",
+        "0.09208",
+        "0.83982",
+        "0.53571"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "At F_T=0 a simple nonlinear tire has μ=0.87, C_s=50000 N/rad, |α|=0.036 rad and |F_C|=1300 N on the rising branch. Find W.",
+      "options": [
+        "931 N",
+        "1862.1 N",
+        "1494.3 N",
+        "3724.1 N"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "At N² equal to zero with M positive, which root appears?",
+      "options": [
+        "A pair of purely imaginary roots",
+        "A positive root equal to 2M",
+        "Two positive roots",
+        "A zero root"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "Which design aim connects the wheels' ability to follow uneven road with reduced chassis disturbance?",
+      "options": [
+        "Removing tire elasticity",
+        "Vertical compliance",
+        "Increasing unsprung mass indefinitely",
+        "Rigidly locking wheel to chassis"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "During a braking turn, a 1500 kg car transfers 95 kg per tire from rear to front and 110 kg per tire from inner to outer. Its CG distances are a=1.1 m and b=1.9 m. Use g=10 m/s². Give the static front and rear loads per tire, followed by the final front-inner, front-outer, rear-inner and rear-outer loads in N.",
+      "options": [
+        "4750 / 2750 / 6800 / 4600 / 2900 / 700",
+        "4750 / 2750 / 4600 / 6800 / 700 / 2900",
+        "4750 / 2750 / 2700 / 4900 / 2600 / 4800",
+        "4750 / 2750 / 5150 / 6250 / 1250 / 2350"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For the linear bicycle model m=1600 kg, a=1.3 m, b=1.5 m, V=22 m/s and C_r=58000 N/rad per tire. Find the yaw numerator time constant T_r.",
+      "options": [
+        "0.14089 s",
+        "0.28177 s",
+        "0.07044 s",
+        "0.16256 s"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A car has A=0.0009 s²/m². At the same nonzero steering angle, what is r_ss at 25 m/s divided by r_ss at 15 m/s?",
+      "options": [
+        "1.2827",
+        "0.7796",
+        "1.6667",
+        "2.7778"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which component meters oil flow in the twin-tube shock absorber illustration?",
+      "options": [
+        "Vehicle chassis",
+        "Control arm",
+        "Valve",
+        "Tire tread"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "At fixed radius, an understeering car requires what change in steering as speed increases?",
+      "options": [
+        "Exactly zero steering",
+        "More steering",
+        "Less steering",
+        "A reversal of tire stiffness"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Which steering class has no positive critical speed from the A-based stability condition?",
+      "options": [
+        "Oversteer",
+        "Every oversteering vehicle",
+        "Understeer",
+        "Only an unstable vehicle"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "In the simple nonlinear inverse model, a force exactly at the plateau corresponds to what set of slip angles?",
+      "options": [
+        "Only the zero angle",
+        "Every angle of either sign",
+        "The onset angle and larger magnitudes of the same sign",
+        "Only one angle regardless of sign"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A safety package combines an airbag and a side-impact beam. Which category describes both?",
+      "options": [
+        "Active safety",
+        "Ride control",
+        "Passive safety",
+        "Performance control"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A lateral force acts behind the projection of the wheel axis on the road. What is the moment's basic tendency?",
+      "options": [
+        "Increase wheel load",
+        "Increase slip angle indefinitely",
+        "Turn the wheel toward straight ahead",
+        "Change the nominal rim code"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "At constant steering, which class has a radius independent of speed in the linear steady model?",
+      "options": [
+        "Neutral steer",
+        "Every steering class",
+        "Oversteer below critical speed",
+        "Understeer"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "What is the purpose of the Dugoff combined-slip treatment?",
+      "options": [
+        "To decode tire size markings",
+        "To account for simultaneous longitudinal and lateral demand",
+        "To specify suspension spring rate",
+        "To compute body heading from steering"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "A test records roll, pitch and yaw. How many of these are rotations of the vehicle body?",
+      "options": [
+        "Three",
+        "Two",
+        "Six",
+        "One"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which part links the knuckle to the control arms?",
+      "options": [
+        "Seat belts",
+        "Ball joints",
+        "Tire belts",
+        "The ECU"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Why does a linear tire law become inadequate at large slip angle?",
+      "options": [
+        "It gives only vertical force",
+        "It predicts zero force at every angle",
+        "It cannot represent saturation",
+        "It includes too many material layers"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "The vehicle block has steering, accelerator and brake inputs. Which additional input pair belongs on the vehicle side of the lecture diagram?",
+      "options": [
+        "Velocity and acceleration",
+        "Position and velocity",
+        "Driver and feedback only",
+        "Road surface and environment"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A four-wheel model has u=21 m/s, v=-0.31 m/s, r=0.22 rad/s, a=1.35 m, b=1.65 m, t_f=1.62 m, t_r=1.58 m, δ_f=0.035 rad and δ_r=-0.004 rad. Find (α1, α2, α3, α4) in rad. Wheels 1 and 3 use the minus track term in the longitudinal denominator.",
+      "options": [
+        "-0.03561 / -0.03562 / -0.02777 / -0.0283",
+        "-0.03562 / -0.0325 / 0.00654 / 0.0065",
+        "-0.03562 / -0.03561 / -0.0283 / -0.02777",
+        "-0.00062 / -0.00061 / -0.0323 / -0.03177"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A test records fore-aft translation, side slip and bounce. How many are translational motions?",
+      "options": [
+        "One",
+        "Two",
+        "Six",
+        "Three"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A tire follows the simple nonlinear model with μ=0.86, W=4600 N, C_s=54000 N/rad and |α|=0.054 rad. By how many newtons does lateral-force magnitude fall when |F_T| rises from zero to 1700 N?",
+      "options": [
+        "230.8 N",
+        "2378.6 N",
+        "2147.8 N",
+        "1700 N"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "In the quarter-car diagram, where is the unsprung mass located?",
+      "options": [
+        "Between suspension elements and tire spring",
+        "Below the road surface",
+        "Above the sprung mass",
+        "Inside the driver's seat only"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A tire has a 16 in rim, nominal overall diameter 680 mm and aspect ratio 65%. Find its section width. Use 25.4 mm/in.",
+      "options": [
+        "136.8 mm",
+        "210.46 mm",
+        "420.92 mm",
+        "1046.15 mm"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "Why can a semi-active suspension not produce an arbitrary active force?",
+      "options": [
+        "Its damper dissipates energy without generating it",
+        "Its spring has no stiffness",
+        "Its damper can create energy independently",
+        "It has no adjustable element"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "Which set contains the main adaptive suspension components?",
+      "options": [
+        "Tire tread, bead and rim",
+        "ECU, sensors, damper and an actuator for active systems",
+        "Only springs and fixed dampers",
+        "Only a steering wheel and brake pedal"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "What does a negative real part of a characteristic root imply?",
+      "options": [
+        "A necessarily constant response",
+        "An infinite steering angle",
+        "Decay of its associated mode",
+        "Growth of its associated mode"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "Which sensing technology is listed for measuring vehicle height or road level?",
+      "options": [
+        "A passive piston orifice",
+        "A tire bead",
+        "Infrared sensing",
+        "A fixed spring"
+      ],
+      "correctOption": 2,
+      "points": 1
+    },
+    {
+      "question": "A tire has section height 133 mm and width 190 mm. Find its aspect ratio as a percentage.",
+      "options": [
+        "35 %",
+        "70 %",
+        "30 %",
+        "142.86 %"
+      ],
+      "correctOption": 1,
+      "points": 1
+    },
+    {
+      "question": "For an oversteering vehicle approaching its critical speed from below, what happens to steady yaw gain?",
+      "options": [
+        "It remains V/L exactly",
+        "It falls to zero",
+        "It becomes independent of steering",
+        "It grows sharply"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "A tire designation ends in a load index followed by H. What does H identify?",
+      "options": [
+        "Rim diameter",
+        "Nominal section height",
+        "Section width",
+        "Speed capability"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "The bicycle model has characteristic polynomial s²+6s+34=0. What is the damped oscillation angular frequency?",
+      "options": [
+        "5.831 rad/s",
+        "34 rad/s",
+        "3 rad/s",
+        "5 rad/s"
+      ],
+      "correctOption": 3,
+      "points": 1
+    },
+    {
+      "question": "For a simple nonlinear tire with μ=0.82, W=4300 N, C_s=51000 N/rad and F_T=0, what is the ratio |F_C(2α)|/|F_C(α)| for |α|=0.023 rad?",
+      "options": [
+        "1.8186",
+        "4",
+        "1",
+        "2"
+      ],
+      "correctOption": 0,
+      "points": 1
+    },
+    {
+      "question": "A saturated simple nonlinear tire produces |F_C|=3000 N with F_T=2000 N and W=5000 N. Find μ.",
+      "options": [
+        "0.7211",
+        "0.6",
+        "1",
+        "0.4"
+      ],
+      "correctOption": 0,
+      "points": 1
+    }
+  ]
+}

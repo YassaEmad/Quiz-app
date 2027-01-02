@@ -33,6 +33,8 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
   const options = [
     { value: "db1", label: "MODEL1_Claude_Vehicle" },
     { value: "db2", label: "MODEL2_Claude_Vehicle" },
+    { value: "db3", label: "MODEL3_Chatgbt_Vehicle" },
+    { value: "db4", label: "MODEL4_Chatgbt_Vehicle" },
   ];
 
   const times = [30, 60, 90, 120];
@@ -54,6 +56,10 @@ function StartScreen({ dispatch, showAnswers, changeAnswer, upload }) {
     setSelectError(false);
     setFileError("");
     dispatch({ type: "changeApi", payload: option.value });
+    if (option.value === "db3" || option.value === "db4") {
+      setMins(120);
+      dispatch({ type: "changeTime", payload: 120 });
+    }
     setIsOpen(false);
   };
 

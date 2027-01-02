@@ -13,6 +13,8 @@ import Progress from "./components/Progress";
 import Finish from "./components/Finish";
 import Timer from "./components/Timer";
 
+const examFiles = import.meta.glob("../api/db*.json", { import: "default" });
+
 const total = 30 * 60;
 const inital = {
   questions: [],
@@ -154,10 +156,12 @@ function App() {
   useEffect(
     function () {
       if (status !== "loading" || !api) return;
-      fetch(
-        `https://raw.githubusercontent.com/YassaEmad/Quiz-app/main/api/${api}.json`
-      )
-        .then((res) => res.json())
+      const loadExam = examFiles[`../api/${api}.json`];
+      if (!loadExam) {
+        dispatch({ type: "daFa" });
+        return;
+      }
+      loadExam()
         .then((data) => dispatch({ type: "daRe", payload: data.questions }))
         .catch((error) => dispatch({ type: "daFa", payload: error }));
     },
