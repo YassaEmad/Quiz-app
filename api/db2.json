@@ -13,23 +13,13 @@
     },
     {
       "question": "A study of how quickly a car accelerates up a slope belongs to:",
-      "options": [
-        "handling",
-        "ride",
-        "passive safety",
-        "performance"
-      ],
+      "options": ["handling", "ride", "passive safety", "performance"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "A passenger complains of vibration on a rough road. This concerns:",
-      "options": [
-        "performance",
-        "ride",
-        "active steering",
-        "handling"
-      ],
+      "options": ["performance", "ride", "active steering", "handling"],
       "correctOption": 1,
       "points": 1
     },
@@ -123,45 +113,25 @@
     },
     {
       "question": "Rotation about the vertical axis of the vehicle is called:",
-      "options": [
-        "heave",
-        "roll",
-        "pitch",
-        "yaw"
-      ],
+      "options": ["heave", "roll", "pitch", "yaw"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "For a 205/55R16 tire, the section height is about:",
-      "options": [
-        "373 mm",
-        "205 mm",
-        "113 mm",
-        "55 mm"
-      ],
+      "options": ["373 mm", "205 mm", "113 mm", "55 mm"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "For a 205/55R16 tire (25.4 mm per inch), the overall diameter is about:",
-      "options": [
-        "519 mm",
-        "816 mm",
-        "632 mm",
-        "406 mm"
-      ],
+      "options": ["519 mm", "816 mm", "632 mm", "406 mm"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "A tire has NSH = 117 mm and NSW = 195 mm. Its aspect ratio is:",
-      "options": [
-        "55%",
-        "167%",
-        "65%",
-        "60%"
-      ],
+      "options": ["55%", "167%", "65%", "60%"],
       "correctOption": 3,
       "points": 1
     },
@@ -189,12 +159,7 @@
     },
     {
       "question": "Which is listed among the materials of a modern pneumatic tire?",
-      "options": [
-        "Lead",
-        "Carbon black",
-        "Cast iron",
-        "Glass ceramic"
-      ],
+      "options": ["Lead", "Carbon black", "Cast iron", "Glass ceramic"],
       "correctOption": 1,
       "points": 1
     },
@@ -211,12 +176,7 @@
     },
     {
       "question": "The bias angle in racing cross-ply tires can be as low as about:",
-      "options": [
-        "75°",
-        "5°",
-        "60°",
-        "25°"
-      ],
+      "options": ["75°", "5°", "60°", "25°"],
       "correctOption": 3,
       "points": 1
     },
@@ -255,34 +215,19 @@
     },
     {
       "question": "In the lecture convention, cornering stiffness Cs multiplies which quantity in the linear model?",
-      "options": [
-        "Longitudinal slip",
-        "Slip angle",
-        "Normal load",
-        "Yaw rate"
-      ],
+      "options": ["Longitudinal slip", "Slip angle", "Normal load", "Yaw rate"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Cornering force changes by 2.4 kN for a 3° change in slip angle (linear range). Stiffness is about:",
-      "options": [
-        "22.9 kN/rad",
-        "45.8 kN/rad",
-        "0.8 kN/rad",
-        "137.5 kN/rad"
-      ],
+      "options": ["22.9 kN/rad", "45.8 kN/rad", "0.8 kN/rad", "137.5 kN/rad"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Stiffness magnitude 40 kN/rad and slip angle 2.5° give a linear force of about:",
-      "options": [
-        "3.49 kN",
-        "100 kN",
-        "0.87 kN",
-        "1.75 kN"
-      ],
+      "options": ["3.49 kN", "100 kN", "0.87 kN", "1.75 kN"],
       "correctOption": 3,
       "points": 1
     },
@@ -321,23 +266,13 @@
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. The peak slip angle is:",
-      "options": [
-        "0.075 rad",
-        "0.05 rad",
-        "0.15 rad",
-        "0.30 rad"
-      ],
+      "options": ["0.075 rad", "0.05 rad", "0.15 rad", "0.30 rad"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Negative camber means the top of the wheel leans:",
-      "options": [
-        "backward",
-        "outward",
-        "forward",
-        "inward"
-      ],
+      "options": ["backward", "outward", "forward", "inward"],
       "correctOption": 3,
       "points": 1
     },
@@ -365,23 +300,13 @@
     },
     {
       "question": "At the same slip angle, applying a large braking force makes the lateral force:",
-      "options": [
-        "increase",
-        "double",
-        "decrease",
-        "unchanged"
-      ],
+      "options": ["increase", "double", "decrease", "unchanged"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = +0.05 rad. Cornering force with sign is:",
-      "options": [
-        "-2.00 kN",
-        "+2.00 kN",
-        "+1.67 kN",
-        "-1.67 kN"
-      ],
+      "options": ["-2.00 kN", "+2.00 kN", "+1.67 kN", "-1.67 kN"],
       "correctOption": 3,
       "points": 1
     },
@@ -398,12 +323,7 @@
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = -0.05 rad. Cornering force with sign is:",
-      "options": [
-        "-2.33 kN",
-        "+1.67 kN",
-        "-1.67 kN",
-        "+2.33 kN"
-      ],
+      "options": ["-2.33 kN", "+1.67 kN", "-1.67 kN", "+2.33 kN"],
       "correctOption": 1,
       "points": 1
     },
@@ -420,45 +340,25 @@
     },
     {
       "question": "u = 20 m/s, wheel radius 0.31 m, angular speed 58 rad/s. Longitudinal slip is about:",
-      "options": [
-        "0.101",
-        "-0.101",
-        "0.112",
-        "-0.112"
-      ],
+      "options": ["0.101", "-0.101", "0.112", "-0.112"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "u = 18 m/s, wheel radius 0.28 m, angular speed 75 rad/s. Longitudinal slip is about:",
-      "options": [
-        "-0.143",
-        "-0.167",
-        "0.167",
-        "0.143"
-      ],
+      "options": ["-0.143", "-0.167", "0.167", "0.143"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "Braking at u = 22 m/s with slip 0.15 and wheel radius 0.3 m. Wheel angular speed is about:",
-      "options": [
-        "62.3 rad/s",
-        "84.3 rad/s",
-        "73.3 rad/s",
-        "11.0 rad/s"
-      ],
+      "options": ["62.3 rad/s", "84.3 rad/s", "73.3 rad/s", "11.0 rad/s"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "A wheel spinning while the vehicle is at rest corresponds to slip:",
-      "options": [
-        "1",
-        "0.5",
-        "-1",
-        "0"
-      ],
+      "options": ["1", "0.5", "-1", "0"],
       "correctOption": 2,
       "points": 1
     },
@@ -475,56 +375,31 @@
     },
     {
       "question": "Braking with u = 25 m/s, s = 0.08, slip angle 6°. Slip velocity is about:",
-      "options": [
-        "2.63 m/s",
-        "4.63 m/s",
-        "3.30 m/s",
-        "2.00 m/s"
-      ],
+      "options": ["2.63 m/s", "4.63 m/s", "3.30 m/s", "2.00 m/s"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 1.8 kN, α = 0.05 rad. Force magnitude is:",
-      "options": [
-        "1.67 kN",
-        "2.40 kN",
-        "1.07 kN",
-        "1.33 kN"
-      ],
+      "options": ["1.67 kN", "2.40 kN", "1.07 kN", "1.33 kN"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, α = 0.20 rad. Cornering force with sign is:",
-      "options": [
-        "0 kN",
-        "+3.0 kN",
-        "-3.0 kN",
-        "-8.0 kN"
-      ],
+      "options": ["0 kN", "+3.0 kN", "-3.0 kN", "-8.0 kN"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "μ = 0.9, W = 5 kN, lateral force 3.6 kN on the friction circle. Maximum braking force is:",
-      "options": [
-        "2.7 kN",
-        "0.9 kN",
-        "8.1 kN",
-        "4.5 kN"
-      ],
+      "options": ["2.7 kN", "0.9 kN", "8.1 kN", "4.5 kN"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "Simple nonlinear model: μ = 1.0, W = 3 kN, Cs = 40 kN/rad. FT = 0, required force magnitude 1.667 kN. Slip angle magnitude is:",
-      "options": [
-        "0.05 rad",
-        "0.10 rad",
-        "0.042 rad",
-        "0.25 rad"
-      ],
+      "options": ["0.05 rad", "0.10 rad", "0.042 rad", "0.25 rad"],
       "correctOption": 0,
       "points": 1
     },
@@ -563,23 +438,13 @@
     },
     {
       "question": "Simple nonlinear model: μ = 0.7, W = 5 kN, Cs = 70 kN/rad. Peak slip angle is:",
-      "options": [
-        "0.05 rad",
-        "0.20 rad",
-        "0.01 rad",
-        "0.10 rad"
-      ],
+      "options": ["0.05 rad", "0.20 rad", "0.01 rad", "0.10 rad"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "Simple nonlinear model: μ = 0.7, W = 5 kN, Cs = 70 kN/rad, FT = 0, α = 0.04 rad. Force magnitude is:",
-      "options": [
-        "3.36 kN",
-        "2.24 kN",
-        "0.56 kN",
-        "2.80 kN"
-      ],
+      "options": ["3.36 kN", "2.24 kN", "0.56 kN", "2.80 kN"],
       "correctOption": 1,
       "points": 1
     },
@@ -596,23 +461,13 @@
     },
     {
       "question": "μ = 0.7, W = 5 kN, FT = 0.8 μW. The maximum cornering force magnitude is:",
-      "options": [
-        "2.80 kN",
-        "0.70 kN",
-        "3.50 kN",
-        "2.10 kN"
-      ],
+      "options": ["2.80 kN", "0.70 kN", "3.50 kN", "2.10 kN"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "Signed model: μ = 0.7, W = 5 kN, αp = 0.10 rad, α = +0.15 rad, FT = 0. Cornering force is:",
-      "options": [
-        "-10.5 kN",
-        "0 kN",
-        "+3.5 kN",
-        "-3.5 kN"
-      ],
+      "options": ["-10.5 kN", "0 kN", "+3.5 kN", "-3.5 kN"],
       "correctOption": 3,
       "points": 1
     },
@@ -640,56 +495,31 @@
     },
     {
       "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of front wheel 1 (u - r tf/2 side) is about:",
-      "options": [
-        "-0.0065 rad",
-        "0.0335 rad",
-        "-0.0465 rad",
-        "-0.0400 rad"
-      ],
+      "options": ["-0.0065 rad", "0.0335 rad", "-0.0465 rad", "-0.0400 rad"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Body roll becomes significant, so spring rates and roll axis must be considered, from about:",
-      "options": [
-        "0.05 g",
-        "1.5 g",
-        "0.3 g",
-        "2 g"
-      ],
+      "options": ["0.05 g", "1.5 g", "0.3 g", "2 g"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of front wheel 2 (u + r tf/2 side) is about:",
-      "options": [
-        "0.0463 rad",
-        "-0.0463 rad",
-        "-0.0063 rad",
-        "0.0337 rad"
-      ],
+      "options": ["0.0463 rad", "-0.0463 rad", "-0.0063 rad", "0.0337 rad"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of rear wheel 3 (u - r tr/2 side) is about:",
-      "options": [
-        "-0.0886 rad",
-        "-0.0486 rad",
-        "0.0486 rad",
-        "-0.0065 rad"
-      ],
+      "options": ["-0.0886 rad", "-0.0486 rad", "0.0486 rad", "-0.0065 rad"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Car: u = 25 m/s, v = -0.6 m/s, r = 0.4 rad/s, a = 1.1 m, b = 1.5 m, front and rear track 1.6 m, front steer 0.04 rad, no rear steer. Slip angle of rear wheel 4 (u + r tr/2 side) is about:",
-      "options": [
-        "0.0474 rad",
-        "-0.0063 rad",
-        "-0.0474 rad",
-        "-0.0874 rad"
-      ],
+      "options": ["0.0474 rad", "-0.0063 rad", "-0.0474 rad", "-0.0874 rad"],
       "correctOption": 2,
       "points": 1
     },
@@ -728,45 +558,25 @@
     },
     {
       "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Pitch shift 90 kg per tire and roll shift 130 kg per tire. The load difference between the front outer and front inner tire is:",
-      "options": [
-        "1300 N",
-        "2600 N",
-        "1800 N",
-        "4400 N"
-      ],
+      "options": ["1300 N", "2600 N", "1800 N", "4400 N"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Front wheel 1: v = 0.6 m/s, a = 1.1 m, r = 0.4 rad/s, u = 20 m/s, tf = 1.5 m, steer 0.05 rad. Slip angle is about:",
-      "options": [
-        "0.003 rad",
-        "0.053 rad",
-        "0.103 rad",
-        "-0.050 rad"
-      ],
+      "options": ["0.003 rad", "0.053 rad", "0.103 rad", "-0.050 rad"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "α = 0.02 rad, b = 1.5 m, r = 0.3 rad/s, V = 18 m/s. Rear slip angle is:",
-      "options": [
-        "0.005 rad",
-        "-0.005 rad",
-        "-0.025 rad",
-        "0.045 rad"
-      ],
+      "options": ["0.005 rad", "-0.005 rad", "-0.025 rad", "0.045 rad"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Rear slip angle -0.005 rad and Cr = 50 kN/rad per tire. Rear axle force is:",
-      "options": [
-        "250 N",
-        "500 N",
-        "-250 N",
-        "-500 N"
-      ],
+      "options": ["250 N", "500 N", "-250 N", "-500 N"],
       "correctOption": 1,
       "points": 1
     },
@@ -805,45 +615,25 @@
     },
     {
       "question": "Car X (A = 0.001387 s²/m², L = 2.5 m) at 20 m/s with steer 0.035 rad. Steady yaw rate is about:",
-      "options": [
-        "0.090 rad/s",
-        "0.435 rad/s",
-        "0.280 rad/s",
-        "0.180 rad/s"
-      ],
+      "options": ["0.090 rad/s", "0.435 rad/s", "0.280 rad/s", "0.180 rad/s"],
       "correctOption": 3,
       "points": 1
     },
     {
       "question": "Car X at 20 m/s has steady yaw rate 0.180 rad/s. Turning radius is about:",
-      "options": [
-        "222 m",
-        "71 m",
-        "111 m",
-        "55 m"
-      ],
+      "options": ["222 m", "71 m", "111 m", "55 m"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Car X (m = 1300, a = 1.0, b = 1.5, Cr = 50 kN/rad). Steady sideslip is zero at about:",
-      "options": [
-        "17.0 m/s",
-        "12.0 m/s",
-        "24.0 m/s",
-        "20.8 m/s"
-      ],
+      "options": ["17.0 m/s", "12.0 m/s", "24.0 m/s", "20.8 m/s"],
       "correctOption": 0,
       "points": 1
     },
     {
       "question": "Car Y: m = 1500 kg, a = 1.5 m, b = 1.1 m, Cf = 55, Cr = 60 kN/rad per tire. Critical speed is about:",
-      "options": [
-        "18.6 m/s",
-        "13.2 m/s",
-        "26.3 m/s",
-        "37.2 m/s"
-      ],
+      "options": ["18.6 m/s", "13.2 m/s", "42.5 m/s", "37.2 m/s"],
       "correctOption": 2,
       "points": 1
     },
@@ -871,12 +661,7 @@
     },
     {
       "question": "The roots of s² + 2s + 10 = 0 are:",
-      "options": [
-        "1 ± 3j",
-        "-1 ± 3j",
-        "-2 ± 6j",
-        "-3 ± 1j"
-      ],
+      "options": ["1 ± 3j", "-1 ± 3j", "-2 ± 6j", "-3 ± 1j"],
       "correctOption": 1,
       "points": 1
     },
@@ -904,56 +689,31 @@
     },
     {
       "question": "Which characteristic keeps the same radius at a fixed steering angle at any speed?",
-      "options": [
-        "Understeer",
-        "Neutral steer",
-        "Oversteer",
-        "Critical steer"
-      ],
+      "options": ["Understeer", "Neutral steer", "Oversteer", "Critical steer"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Which characteristic has a critical speed?",
-      "options": [
-        "Neutral steer",
-        "Understeer",
-        "Oversteer",
-        "All three"
-      ],
+      "options": ["Neutral steer", "Understeer", "Oversteer", "All three"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "m = 1600 kg, a = 1.1 m, b = 1.4 m, g = 10 m/s². Static load on each rear tire is:",
-      "options": [
-        "4000 N",
-        "4480 N",
-        "3520 N",
-        "7040 N"
-      ],
+      "options": ["4000 N", "4480 N", "3520 N", "7040 N"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Static front tire load 4480 N. Braking shifts 90 kg and cornering 130 kg per tire (g = 10). Front inner load is:",
-      "options": [
-        "2280 N",
-        "4080 N",
-        "6680 N",
-        "4520 N"
-      ],
+      "options": ["2280 N", "4080 N", "6680 N", "4520 N"],
       "correctOption": 1,
       "points": 1
     },
     {
       "question": "Static rear tire load 3520 N. Braking shifts 90 kg and cornering 130 kg per tire (g = 10). Rear inner load is:",
-      "options": [
-        "5720 N",
-        "3120 N",
-        "1320 N",
-        "3920 N"
-      ],
+      "options": ["5720 N", "3120 N", "1320 N", "3920 N"],
       "correctOption": 2,
       "points": 1
     },
@@ -970,12 +730,7 @@
     },
     {
       "question": "For M > 0, which condition marks the boundary of stability in s² + 2Ms + N² = 0?",
-      "options": [
-        "N² = 0",
-        "M² = 0",
-        "N² = 1",
-        "M² = N²"
-      ],
+      "options": ["N² = 0", "M² = 0", "N² = 1", "M² = N²"],
       "correctOption": 0,
       "points": 1
     },
@@ -1014,12 +769,7 @@
     },
     {
       "question": "In the bicycle model, lateral acceleration is written as:",
-      "options": [
-        "dα/dt + r",
-        "V² r",
-        "V(dα/dt + r)",
-        "V(dα/dt - r)"
-      ],
+      "options": ["dα/dt + r", "V² r", "V(dα/dt + r)", "V(dα/dt - r)"],
       "correctOption": 2,
       "points": 1
     },
@@ -1091,12 +841,7 @@
     },
     {
       "question": "Which belongs to the sprung mass?",
-      "options": [
-        "Tire",
-        "Control arm",
-        "Brake assembly",
-        "Engine"
-      ],
+      "options": ["Tire", "Control arm", "Brake assembly", "Engine"],
       "correctOption": 3,
       "points": 1
     },
@@ -1135,23 +880,13 @@
     },
     {
       "question": "Which arrangement is a spring in parallel with an adjustable damper?",
-      "options": [
-        "Active",
-        "Fully active",
-        "Semi-active",
-        "Passive"
-      ],
+      "options": ["Active", "Fully active", "Semi-active", "Passive"],
       "correctOption": 2,
       "points": 1
     },
     {
       "question": "Spring in parallel with a force generation device, without a passive damper, is:",
-      "options": [
-        "semi-active",
-        "slow active",
-        "passive",
-        "active"
-      ],
+      "options": ["semi-active", "slow active", "passive", "active"],
       "correctOption": 3,
       "points": 1
     },
