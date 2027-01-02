@@ -34,9 +34,21 @@ function Finish({ points, max, highScore, dispatch, questions, answers }) {
           return (
             <div className="report-question" key={index}>
               <h3>{index + 1}. {question.question}</h3>
-              <p>Your answer: {answer == null ? "Unanswered" : question.options[answer]}</p>
               <p>Result: {answer == null ? "Unanswered" : correct ? "Right" : "Wrong"}</p>
-              {!correct && <p>Correct answer: {question.options[question.correctOption]}</p>}
+              <div className="report-options">
+                {question.options.map((option, optionIndex) => {
+                  const chosen = optionIndex === answer;
+                  const right = optionIndex === question.correctOption;
+                  return (
+                    <p className={`report-option ${chosen ? correct ? "chosen" : "missed" : right ? "right" : ""}`} key={optionIndex}>
+                      <span>
+                        {optionIndex + 1}. {option}
+                        {chosen ? " (Your answer)" : right ? " (Correct answer)" : ""}
+                      </span>
+                    </p>
+                  );
+                })}
+              </div>
             </div>
           );
         })}

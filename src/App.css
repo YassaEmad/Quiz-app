@@ -340,4 +340,26 @@ select option {
   .app .report-question p {
     margin-bottom: 3pt;
   }
+
+  .app .report-options {
+    margin-top: 6pt;
+    padding-left: 10pt;
+  }
+
+  .app .report .report-option span {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .app .report .report-option.chosen span {
+    background: linear-gradient(transparent 10%, #ffe66b 10%, #ffe66b 90%, transparent 90%) !important;
+  }
+
+  .app .report .report-option.missed span {
+    background: linear-gradient(transparent 10%, #ff9999 10%, #ff9999 90%, transparent 90%) !important;
+  }
+
+  .app .report .report-option.right span {
+    background: linear-gradient(transparent 10%, #91c9ff 10%, #91c9ff 90%, transparent 90%) !important;
+  }
 }
